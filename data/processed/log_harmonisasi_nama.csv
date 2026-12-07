@@ -1,0 +1,13 @@
+nama_varian,kunci_baku,alasan
+kotabaru,kota baru,Kab. Kotabaru (Kalsel) ditulis 'Kota Baru' di tabel P0
+kota makasar,kota makassar,"salah ejaan di tabel RLS, TPT, UHH"
+bireun,bireuen,ejaan di publikasi PDRB per kapita
+kota padang sidempuan,kota padangsidimpuan,ejaan di publikasi PDRB per kapita
+kota pekan baru,kota pekanbaru,ejaan di publikasi PDRB per kapita
+batanghari,batang hari,ejaan di publikasi PDRB per kapita
+banyuasin,banyu asin,ejaan di publikasi PDRB per kapita
+kota lubuk linggau,kota lubuklinggau,ejaan di publikasi PDRB per kapita
+tulang bawang,tulangbawang,ejaan di publikasi PDRB per kapita
+pasang kayu,mamuju utara,nama baru Kab. Mamuju Utara (Pasangkayu) di publikasi PDRB
+kepulauan tanimbar,maluku tenggara barat,nama baru Kab. Maluku Tenggara Barat di publikasi PDRB
+fak-fak,fakfak,ejaan di publikasi PDRB per kapita

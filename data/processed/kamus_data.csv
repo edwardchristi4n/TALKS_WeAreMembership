@@ -1,0 +1,16 @@
+kolom,definisi,satuan,peran,sumber
+kab_kota,Nama kabupaten/kota sesuai tabel P0 BPS,teks,identitas,"BPS, tabel P0"
+provinsi,Provinsi resmi (struktur 38 provinsi),teks,identitas,"BPS, tabel P0"
+kawasan,Kelompok pulau besar,kategori,fitur kategorikal,Dibentuk dari provinsi (Bagian 9)
+tahun,Tahun data,tahun,identitas,
+p0,Persentase penduduk miskin,persen,target,"BPS, Susenas Maret"
+rls,Rata rata lama sekolah penduduk 25 tahun ke atas,tahun,fitur,"BPS, metode baru"
+tpt,Tingkat pengangguran terbuka,persen,fitur,"BPS, Sakernas Agustus"
+pdrb_per_kapita,PDRB per kapita atas dasar harga berlaku,ribu rupiah,fitur (log saat pemodelan),"BPS, publikasi PDRB Kab/Kota 2021 sampai 2025, Tabel 153 sampai 190"
+pangsa_sektor_primer,PDRB sektor primer dibagi PDRB total,persen,fitur,"Dihitung dari BPS, PDRB triwulanan ADHB menurut lapangan usaha"
+sanitasi_layak,Rumah tangga dengan akses sanitasi layak,persen,fitur,"BPS, SDGs 6.2.1"
+air_minum_layak,Rumah tangga dengan akses air minum layak,persen,fitur,BPS
+uhh,Umur harapan hidup saat lahir,tahun,fitur,"BPS, hasil Long Form SP2020"
+garis_kemiskinan,Garis kemiskinan,rupiah/kapita/bulan,pendukung (bukan fitur),BPS
+sumber_pdrb_per_kapita,Nomor tabel dan halaman PDF sumber PDRB per kapita,teks,jejak audit,
+imp_<variabel>,1 jika nilai variabel hasil imputasi KNN,biner,penanda,"Notebook 01, Bagian 12"

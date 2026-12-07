@@ -1,0 +1,6 @@
+tahun,kab_kota,provinsi,var,knn_k5_dipakai,knn_k3,knn_k10,iteratif_bayesridge,median_provinsi,skenario_nihil_0,min_provinsi,max_provinsi,tetangga_knn_k5,rentang_antar_metode
+2023,Tolikara,PAPUA PEGUNUNGAN,sanitasi_layak,19.64,3.31,30.28,21.58,12.15,0.0,1.59,29.07,"Lanny Jaya, Puncak, Nduga, Yahukimo, Tambrauw",26.97
+2023,Mamberamo Tengah,PAPUA PEGUNUNGAN,sanitasi_layak,18.71,3.31,35.14,20.21,12.15,0.0,1.59,29.07,"Lanny Jaya, Puncak, Nduga, Teluk Wondama, Jayawijaya",31.83
+2023,Yalimo,PAPUA PEGUNUNGAN,sanitasi_layak,24.59,13.45,26.3,28.04,12.15,0.0,1.59,29.07,"Puncak, Yahukimo, Dogiyai, Tambrauw, Nduga",15.89
+2025,Puncak,PAPUA TENGAH,sanitasi_layak,9.83,10.27,25.39,22.14,23.59,0.0,10.94,92.65,"Yalimo, Tolikara, Yahukimo, Nduga, Mamberamo Tengah",15.56
+2025,Lanny Jaya,PAPUA PEGUNUNGAN,air_minum_layak,44.91,35.89,49.85,53.4,31.88,0.0,14.93,76.8,"Tolikara, Yahukimo, Puncak Jaya, Yalimo, Dogiyai",21.52
