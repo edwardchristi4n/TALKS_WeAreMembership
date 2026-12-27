@@ -1,0 +1,15 @@
+klaim,bukti,terbukti,bagian
+Model terpilih jauh lebih baik dari dummy,"RMSE 4.17 vs 6.86, p 0.0027",True,6
+Model terpilih tidak berbeda signifikan dari regresi linear,"selisih -0.255, p 0.197",True,6
+"R2 per lipatan berkorelasi positif dengan sebaran P0 lipatan uji (semua model, kedua tahun)",rho terkecil 0.42,True,5
+Model dari 2023 tetap berlaku untuk provinsi yang belum dilihat di 2025 (selisih RMSE < 1 SD antar lipatan),"4.23 vs 4.17, SD 1.06",True,8
+Uji temporal saja lebih optimis dari uji spasial temporal,3.42 vs 4.23,True,8
+Validasi acak terlalu optimis,10.5 persen,True,9
+Galat terbesar di Maluku dan Papua serta Nusa Tenggara,"Nusa Tenggara, Maluku dan Papua",True,10
+Ada wilayah yang menjadi outlier residual di kedua tahun,"Kepulauan Sula, Pulau Morotai, Supiori",True,10
+UHH dan RLS negatif signifikan di kedua tahun,lihat tabel Bagian 11,True,11
+Titik koefisien pangsa primer berlawanan dengan hipotesis,-0.115,True,11
+Dugaan campuran agraris dan ekstraktif: efek primer lebih positif di wilayah PDRB rendah,-0.488 vs -0.094,False,11b
+Dugaan terjelaskan fitur lain: koefisien primer positif sendirian lalu negatif setelah semua fitur masuk,+0.911 menjadi -0.115,True,11b
+"Pilihan imputasi tidak mengubah kesimpulan performa (rentang < 0,25 × SD lipatan)",rasio maksimum 0.09,True,12
+Log tidak mengubah prediksi model pohon,prediksi identik,True,4

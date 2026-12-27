@@ -1,0 +1,3 @@
+fitur,korelasi_ale_shap,rentang_ale,rentang_shap,ambang,kemiringan_bawah_ambang,kemiringan_atas_ambang,rasio_kemiringan,interval_80_bawah,interval_80_atas
+uhh,0.982,7.986,10.784,72.43,-0.722,-0.277,2.604,70.398,73.714
+pdrb_per_kapita,0.971,5.371,6.688,,,,,7521.0,53988.0

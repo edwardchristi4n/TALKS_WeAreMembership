@@ -1,0 +1,5 @@
+metode,siluet,DBCV,ARI dengan DBSCAN
+K Means,0.539,-0.241,0.597
+Ward,0.479,-0.368,0.212
+Campuran Gauss,0.533,0.001,0.617
+DBSCAN (terpilih),0.597,0.303,1.0

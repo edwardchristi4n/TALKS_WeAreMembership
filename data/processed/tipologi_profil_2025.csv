@@ -1,0 +1,4 @@
+status,n,rata_p0,median_p0,min_p0,maks_p0,rls,tpt,pdrb_per_kapita,pangsa_sektor_primer,sanitasi_layak,air_minum_layak,uhh
+Dominan kesehatan (UHH),108,19.43,16.64,4.81,42.56,0.0,0.01,0.05,0.06,0.0,0.01,0.75
+Dominan output ekonomi (PDRB per kapita),37,13.75,12.79,8.03,23.51,0.0,0.07,0.7,0.12,0.0,0.01,0.0
+Profil campuran (noise),30,13.08,12.74,4.49,20.61,0.0,0.05,0.28,0.21,0.02,0.03,0.0

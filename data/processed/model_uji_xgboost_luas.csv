@@ -1,0 +1,4 @@
+tahun,model_a,model_b,selisih_rmse,t_terkoreksi,p_nilai,a_lebih_baik_di_lipatan,jumlah_lipatan
+2025,xgboost_luas,xgboost,-0.0864,-1.3377,0.2023,10,15
+2025,xgboost_luas,random_forest,0.0538,0.5218,0.61,6,15
+2025,xgboost_luas,linear,-0.2011,-1.1485,0.27,10,15

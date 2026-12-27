@@ -1,0 +1,5 @@
+metode,ari_dengan_dbscan,dbcv,n_klaster,proporsi_noise
+HDBSCAN (min_cluster_size = minPts),0.452,0.359,3,0.32
+"K Means komposisi (k = 2, silhouette)",0.597,-0.241,2,0.0
+Atribusi regresi linear (153 wilayah irisan),0.708,0.429,2,0.235
+K Means fitur mentah (k = 2),-0.078,,2,0.0

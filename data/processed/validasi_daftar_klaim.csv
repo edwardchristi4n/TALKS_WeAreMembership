@@ -1,0 +1,19 @@
+klaim,bukti,terbukti,bagian
+Semua 62 daerah tertinggal Perpres 63/2020 cocok dengan data,62 cocok,True,3
+"Daerah tertinggal lebih miskin dari kabupaten lain (Mann Whitney p < 0,05)",p = 1.7e-29,True,4
+Semua daerah tertinggal berada di atas nilai dasar model,0 daerah tertinggal di bawah nilai dasar,True,4
+Persentase tertinggal tipe kesehatan lebih tinggi dari tipe ekonomi,50.0 vs 16.2 persen,True,4
+H1 tetap searah di semua uji ketahanan (rasio odds > 1),"utama (2025, P0): 1.97, P0 dalam log: 2.10, tanpa Maluku dan Papua: 1.76, tipologi 2023: 2.82",True,5
+"H1 signifikan di semua uji ketahanan (p permutasi < 0,05)","utama (2025, P0): 0.189, P0 dalam log: 0.189, tanpa Maluku dan Papua: 0.224, tipologi 2023: 0.071",False,5
+"H2 signifikan di semua uji ketahanan (p LR < 0,05)","utama (2025, P0): 0.153, P0 dalam log: 0.143, tanpa Maluku dan Papua: 0.599, tipologi 2023: 0.030",False,6
+Tidak ada separasi pada model logistik,"H1: 0, H2: 0 skenario bermasalah",True,"5, 6"
+Mayoritas outlier residual di atas prediksi adalah daerah tertinggal,7 dari 9,True,7
+"UHH dan P0 berkorelasi negatif di dalam provinsi (p < 0,05)",r = -0.536,True,8
+Mengganti UHH dengan simpangan dalam kawasan tidak memperburuk model secara signifikan,"selisih +0.257, p 0.126",True,9
+Membuang kawasan tidak memperburuk model secara signifikan,"selisih +0.069, p 0.686",True,9
+Membuang UHH dan kawasan bersamaan memperburuk model secara signifikan,"selisih +0.888, p 0.054",False,9
+Efek utama mencakup lebih dari separuh SHAP UHH di kedua tahun,"2023: 109.4%, 2025: 110.5%",True,10
+"ALE dan SHAP UHH sejalan (r > 0,9)",0.982,True,11
+ALE UHH jauh lebih curam di bawah ambang (rasio kemiringan > 2),"ambang 72.43, rasio 2.60",True,11
+"ALE dan SHAP PDRB per kapita sejalan (r > 0,9)",0.971,True,11
+Semua 514 wilayah tergambar di peta,514 wilayah di 497 poligon,True,12

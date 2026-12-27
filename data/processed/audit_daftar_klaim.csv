@@ -1,0 +1,15 @@
+bagian,klaim,terbukti
+2,"Dengan dasar hitung yang sama, R2 uji ruang waktu hampir sama dengan R2 uji ruang (selisih di bawah 0,02)",True
+2,"Nilai dasar sama dengan rata rata P0 antarwilayah sekitar 10,6 persen, bukan angka kemiskinan nasional",True
+3,Dua tipe yang sama muncul dari SHAP luar lipatan,True
+3,Tipe kesehatan bertahan lebih baik daripada tipe ekonomi pada SHAP luar lipatan,True
+4,"Tipe kesehatan stabil (rata rata Jaccard minimal 0,75)",True
+4,"Tipe ekonomi TIDAK stabil (rata rata Jaccard di bawah 0,6)",True
+5,Aturan dua cabang pada UHH dan PDRB meniru tipologi dengan akurasi di atas 90 persen,True
+5,DBCV teramati TIDAK lebih tinggi daripada acuan acak,True
+6,"Residual masih berautokorelasi spasial (Moran's I positif, p < 0,001)",True
+7,"Tidak ada ambang yang terbukti di kedua tahun (selang tidak memuat nol dan p validasi < 0,05)",True
+8,"Tanpa Maluku dan Papua, PDRB per kapita menggeser UHH dari peringkat pertama di kedua tahun",True
+8,"UHH tetap menambah informasi di luar Maluku dan Papua pada 2025 (p < 0,05)",True
+9,Tidak ada model alternatif dengan galat lebih rendah daripada random forest,True
+9,"H4 bertahan setelah model tanpa UHH disetel ulang (p < 0,05 sebelum koreksi Holm)",True

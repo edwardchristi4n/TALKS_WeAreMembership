@@ -1,0 +1,14 @@
+klaim,bukti,terbukti,bagian
+Implementasi DBCV berperilaku benar pada data sintetis,0.86 vs -0.38,True,2
+SHAP bertanda didominasi satu klaster besar (> 70 persen wilayah),83.7 persen,True,4
+Noise SHAP bertanda berisi wilayah P0 tinggi (rata rata noise > 2 kali klaster terbesar),23.2 vs 8.4,True,4
+Proporsi mutlak mencampur arah lebih dari 10 persen anggota,25.1 persen,True,4
+Tipologi akhir valid (DBCV > 0) dengan noise paling banyak 30 persen,"DBCV 0.303, noise 17.1%",True,5
+Keterkaitan tipe dengan P0 jauh lebih lemah daripada SHAP bertanda (eta kuadrat kurang dari separuhnya),0.142 vs 0.534,True,4
+Rentang P0 antar tipe saling tumpang tindih,lihat min dan maks P0 per tipe,True,5
+"Semua klaster stabil pada bootstrap (Jaccard rata rata >= 0,75)","Dominan kesehatan (UHH): 0.87, Dominan output ekonomi (PDRB per kapita): 0.97",True,6
+"Tipologi stabil antar tahun (ARI > 0,8)",0.889,True,6
+"HDBSCAN memberi pengelompokan yang mirip (ARI > 0,5)",0.452,False,6
+"Tipologi berbeda dari pengelompokan fitur mentah (ARI < 0,5)",-0.078,True,6
+"Tipe berkaitan kuat dengan kawasan walaupun kawasan bukan input (Cramer V > 0,3)",0.567,True,7
+Ada wilayah yang sekaligus outlier profil dan outlier residual,Pulau Morotai,True,8

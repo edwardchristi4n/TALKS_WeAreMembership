@@ -1,0 +1,6 @@
+tahun,kab_kota,var,shap_min,shap_maks,rentang
+2023,Mamberamo Tengah,sanitasi_layak,0.854,1.452,0.598
+2023,Tolikara,sanitasi_layak,0.878,1.452,0.574
+2023,Yalimo,sanitasi_layak,0.9,1.435,0.535
+2025,Lanny Jaya,air_minum_layak,0.284,0.576,0.292
+2025,Puncak,sanitasi_layak,2.168,2.461,0.293

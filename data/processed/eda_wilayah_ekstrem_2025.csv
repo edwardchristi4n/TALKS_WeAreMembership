@@ -1,0 +1,67 @@
+kab_kota,provinsi,kawasan,p0,variabel_ekstrem,catatan_kualitas_nb01
+Supiori,PAPUA,Maluku dan Papua,42.56,p0,2
+Intan Jaya,PAPUA TENGAH,Maluku dan Papua,39.21,"rls, sanitasi_layak, uhh, p0",1
+Deiyai,PAPUA TENGAH,Maluku dan Papua,37.29,"rls, sanitasi_layak, uhh, p0",2
+Puncak,PAPUA TENGAH,Maluku dan Papua,36.94,"rls, sanitasi_layak, air_minum_layak, uhh, p0",0
+Paniai,PAPUA TENGAH,Maluku dan Papua,36.31,"sanitasi_layak, p0",2
+Puncak Jaya,PAPUA TENGAH,Maluku dan Papua,35.46,"pdrb_per_kapita, sanitasi_layak, uhh, p0",0
+Mamberamo Raya,PAPUA,Maluku dan Papua,35.09,"sanitasi_layak, p0",3
+Nduga,PAPUA PEGUNUNGAN,Maluku dan Papua,32.89,"rls, sanitasi_layak, air_minum_layak, uhh, p0",2
+Waropen,PAPUA,Maluku dan Papua,32.6,p0,1
+Mamberamo Tengah,PAPUA PEGUNUNGAN,Maluku dan Papua,32.2,"rls, sanitasi_layak, air_minum_layak, p0",3
+Lanny Jaya,PAPUA PEGUNUNGAN,Maluku dan Papua,31.59,"rls, sanitasi_layak, air_minum_layak, uhh, p0",1
+Pegunungan Arfak,PAPUA BARAT,Maluku dan Papua,30.88,"uhh, p0",1
+Yahukimo,PAPUA PEGUNUNGAN,Maluku dan Papua,30.61,"sanitasi_layak, air_minum_layak, uhh, p0",1
+Dogiyai,PAPUA TENGAH,Maluku dan Papua,29.34,"sanitasi_layak, uhh, p0",1
+Sumba Tengah,NUSA TENGGARA TIMUR,Nusa Tenggara,29.23,p0,0
+Jayawijaya,PAPUA PEGUNUNGAN,Maluku dan Papua,29.08,"sanitasi_layak, air_minum_layak, p0",2
+Maybrat,PAPUA BARAT DAYA,Maluku dan Papua,29.0,"air_minum_layak, uhh, p0",0
+Tambrauw,PAPUA BARAT DAYA,Maluku dan Papua,28.94,"air_minum_layak, uhh, p0",1
+Tolikara,PAPUA PEGUNUNGAN,Maluku dan Papua,28.75,"rls, sanitasi_layak, air_minum_layak, uhh, p0",0
+Asmat,PAPUA SELATAN,Maluku dan Papua,28.47,"sanitasi_layak, p0",2
+Mappi,PAPUA SELATAN,Maluku dan Papua,28.46,"sanitasi_layak, air_minum_layak, uhh, p0",1
+Kepulauan Yapen,PAPUA,Maluku dan Papua,28.0,p0,2
+Maluku Barat Daya,MALUKU,Maluku dan Papua,27.65,p0,0
+Teluk Wondama,PAPUA BARAT,Maluku dan Papua,27.57,"air_minum_layak, uhh, p0",0
+Yalimo,PAPUA PEGUNUNGAN,Maluku dan Papua,27.35,"rls, sanitasi_layak, air_minum_layak, uhh, p0",2
+Sabu Raijua,NUSA TENGGARA TIMUR,Nusa Tenggara,27.18,"uhh, p0",0
+Manokwari Selatan,PAPUA BARAT,Maluku dan Papua,26.52,p0,0
+Sumba Barat,NUSA TENGGARA TIMUR,Nusa Tenggara,26.47,p0,0
+Pegunungan Bintang,PAPUA PEGUNUNGAN,Maluku dan Papua,25.87,"rls, sanitasi_layak, uhh, p0",1
+Biak Numfor,PAPUA,Maluku dan Papua,25.73,p0,2
+Sumba Barat Daya,NUSA TENGGARA TIMUR,Nusa Tenggara,25.66,p0,0
+Sumba Timur,NUSA TENGGARA TIMUR,Nusa Tenggara,25.64,p0,1
+Teluk Bintuni,PAPUA BARAT,Maluku dan Papua,25.34,pdrb_per_kapita,1
+Kepulauan Aru,MALUKU,Maluku dan Papua,23.1,sanitasi_layak,0
+Nias Barat,SUMATERA UTARA,Sumatera,22.47,sanitasi_layak,0
+Sorong Selatan,PAPUA BARAT DAYA,Maluku dan Papua,17.66,"sanitasi_layak, air_minum_layak, uhh",0
+Raja Ampat,PAPUA BARAT DAYA,Maluku dan Papua,16.57,uhh,1
+Nias Selatan,SUMATERA UTARA,Sumatera,16.16,sanitasi_layak,0
+Seluma,BENGKULU,Sumatera,15.98,air_minum_layak,1
+Nias,SUMATERA UTARA,Sumatera,14.51,"sanitasi_layak, air_minum_layak",0
+Mimika,PAPUA TENGAH,Maluku dan Papua,13.7,pdrb_per_kapita,2
+Mamasa,SULAWESI BARAT,Sulawesi,13.66,air_minum_layak,1
+Kota Sorong,PAPUA BARAT DAYA,Maluku dan Papua,13.55,tpt,0
+Banjarnegara,JAWA TENGAH,Jawa dan Bali,13.28,sanitasi_layak,0
+Rejang Lebong,BENGKULU,Sumatera,11.71,air_minum_layak,1
+Banggai Kepulauan,SULAWESI TENGAH,Sulawesi,11.49,uhh,0
+Melawi,KALIMANTAN BARAT,Kalimantan,10.51,air_minum_layak,0
+Kepahiang,BENGKULU,Sumatera,10.38,air_minum_layak,1
+Morowali,SULAWESI TENGAH,Sulawesi,10.38,pdrb_per_kapita,0
+Kota Sibolga,SUMATERA UTARA,Sumatera,10.28,sanitasi_layak,0
+Lebong,BENGKULU,Sumatera,10.1,"sanitasi_layak, air_minum_layak",1
+Mahakam Ulu,KALIMANTAN TIMUR,Kalimantan,10.09,air_minum_layak,1
+Bengkulu Tengah,BENGKULU,Sumatera,9.74,air_minum_layak,1
+Halmahera Tengah,MALUKU UTARA,Maluku dan Papua,9.16,pdrb_per_kapita,2
+Mandailing Natal,SUMATERA UTARA,Sumatera,7.91,sanitasi_layak,0
+Kota Sukabumi,JAWA BARAT,Jawa dan Bali,6.9,sanitasi_layak,0
+Pulau Taliabu,MALUKU UTARA,Maluku dan Papua,6.63,uhh,0
+Kepulauan Anambas,KEPULAUAN RIAU,Sumatera,6.35,"pdrb_per_kapita, sanitasi_layak, air_minum_layak",1
+Kota Jakarta Utara,DKI JAKARTA,Jawa dan Bali,6.33,pdrb_per_kapita,0
+Kota Kediri,JAWA TIMUR,Jawa dan Bali,6.04,pdrb_per_kapita,0
+Gunung Mas,KALIMANTAN TENGAH,Kalimantan,5.48,air_minum_layak,0
+Kota Banda Aceh,ACEH,Sumatera,5.45,rls,0
+Kota Jakarta Pusat,DKI JAKARTA,Jawa dan Bali,4.7,pdrb_per_kapita,0
+Kota Ambon,MALUKU,Maluku dan Papua,4.34,tpt,0
+Barito Kuala,KALIMANTAN SELATAN,Kalimantan,4.31,air_minum_layak,0
+Kota Jakarta Selatan,DKI JAKARTA,Jawa dan Bali,3.23,pdrb_per_kapita,0

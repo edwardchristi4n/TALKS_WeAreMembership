@@ -1,0 +1,3 @@
+tipe,n,jaccard_rata,jaccard_median,porsi_jaccard_min_075,porsi_jaccard_min_05,rata_frekuensi_tipe_sama,anggota_frek_min_08,anggota_frek_min_05
+kesehatan,108,0.7649572096281357,0.8333333333333334,0.64,0.91,0.8407600308641975,69,102
+ekonomi,37,0.4244350131534,0.47221269296741,0.015,0.445,0.5422297297297298,0,23

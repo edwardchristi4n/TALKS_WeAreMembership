@@ -1,0 +1,3 @@
+varian,rmse,mae,r2
+P0 skala asli (utama),4.244,3.056,0.624
+"log P0, dikembalikan ke persen",4.526,3.167,0.572

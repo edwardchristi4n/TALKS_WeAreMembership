@@ -1,0 +1,3 @@
+uji,RMSE rata rata lipatan,R2 rata rata lipatan,R2 per ulangan
+"ruang waktu (latih 2023, uji 2025)",4.229,0.502,0.614
+ruang (latih dan uji 2025),4.152,0.515,0.624

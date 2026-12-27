@@ -1,0 +1,17 @@
+fitur,tahun,rata_mutlak_shap,ik95_bawah,ik95_atas
+rls,2023,0.351,0.147,0.819
+tpt,2023,0.145,0.083,0.581
+pdrb_per_kapita,2023,1.504,0.669,2.004
+pangsa_sektor_primer,2023,0.472,0.298,0.779
+sanitasi_layak,2023,0.079,0.073,0.259
+air_minum_layak,2023,0.163,0.122,0.302
+uhh,2023,1.136,0.478,1.872
+kawasan,2023,0.503,0.167,1.119
+rls,2025,0.325,0.2,0.598
+tpt,2025,0.307,0.109,0.678
+pdrb_per_kapita,2025,1.028,0.583,1.239
+pangsa_sektor_primer,2025,0.475,0.331,0.659
+sanitasi_layak,2025,0.143,0.085,0.362
+air_minum_layak,2025,0.134,0.098,0.253
+uhh,2025,0.777,0.462,1.119
+kawasan,2025,0.427,0.211,0.782

@@ -1,0 +1,515 @@
+kab_kota,provinsi,kawasan,p0,prediksi,status,label,komposisi_rls,komposisi_tpt,komposisi_pdrb_per_kapita,komposisi_pangsa_sektor_primer,komposisi_sanitasi_layak,komposisi_air_minum_layak,komposisi_uhh
+Simeulue,ACEH,Sumatera,15.52,16.32436099252145,Dominan kesehatan (UHH),0.0,0.0,0.0,0.050971856135803996,0.0,0.0,0.0,0.949028143864196
+Aceh Singkil,ACEH,Sumatera,17.07,17.3678183624049,Dominan kesehatan (UHH),0.0,0.0,0.0,0.19981260351965927,0.00564573051417442,0.0,0.01640891575215966,0.7781327502140067
+Aceh Selatan,ACEH,Sumatera,9.89,12.498967965936997,Dominan kesehatan (UHH),0.0,0.0,0.0,0.16587846740789292,0.059504838703382384,0.0,0.0,0.7746166938887247
+Aceh Tenggara,ACEH,Sumatera,9.78,10.990645424482722,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.0,0.8349045120794113,0.1513828760784475,0.0,0.013712611842141238,0.0
+Aceh Timur,ACEH,Sumatera,11.24,10.918715098370551,Profil campuran (noise),-1.0,0.0,0.0,0.5818178666748622,0.4181821333251377,0.0,0.0,0.0
+Aceh Tengah,ACEH,Sumatera,12.29,11.112248730306735,Profil campuran (noise),-1.0,0.0,0.0,0.3170576357138518,0.44539329991779675,0.1088448321727141,0.12870423219563726,0.0
+Aceh Barat,ACEH,Sumatera,15.5,11.602054975049311,Profil campuran (noise),-1.0,0.0,0.011784551939928539,0.0,0.4019324235168013,0.0,0.1673367529993082,0.418946271543962
+Aceh Besar,ACEH,Sumatera,11.05,10.056035533752736,Di bawah nilai dasar,,,,,,,,
+Pidie,ACEH,Sumatera,16.46,16.616522950385576,Dominan kesehatan (UHH),0.0,0.0,0.00016394875927219551,0.041236853576332694,0.0,0.03582499871633831,0.0033493070386690915,0.9194248919093877
+Bireuen,ACEH,Sumatera,10.3,9.658927056438348,Di bawah nilai dasar,,,,,,,,
+Aceh Utara,ACEH,Sumatera,14.27,11.396439675184,Profil campuran (noise),-1.0,0.0,0.0,0.15685496949794936,0.6913098554543039,0.04102428740929727,0.11081088763844943,0.0
+Aceh Barat Daya,ACEH,Sumatera,13.3,13.036085759261518,Dominan kesehatan (UHH),0.0,0.0,0.002591026963450724,0.10862660312918218,0.08398661922667428,0.0,0.024052862806883426,0.7807428878738094
+Gayo Lues,ACEH,Sumatera,16.77,16.024701722657905,Dominan kesehatan (UHH),0.0,0.0,0.019638903906754285,0.032271522152230496,0.0,0.039396498445985535,0.0,0.9086930754950296
+Aceh Tamiang,ACEH,Sumatera,10.84,10.547108448068231,Profil campuran (noise),-1.0,0.0,0.0,0.5157175834974049,0.40865796015679545,0.025724108822494852,0.04990034752330479,0.0
+Nagan Raya,ACEH,Sumatera,15.42,10.405430793462028,Di bawah nilai dasar,,,,,,,,
+Aceh Jaya,ACEH,Sumatera,10.37,12.501902776945556,Dominan kesehatan (UHH),0.0,0.0,0.030305262050342792,0.13268747063015415,0.058719092829197676,0.0,0.007960108422990627,0.7703280660673147
+Bener Meriah,ACEH,Sumatera,16.2,11.97769424732783,Profil campuran (noise),-1.0,0.0,0.12725673896775774,0.38949253974393294,0.41637491751426675,0.015396306045748324,0.05147949772829409,0.0
+Pidie Jaya,ACEH,Sumatera,16.12,12.53488181186704,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.025910855351946947,0.7311017584728527,0.21681274226114278,0.012495797286261509,0.013678846627796106,0.0
+Kota Banda Aceh,ACEH,Sumatera,5.45,4.676685023947359,Di bawah nilai dasar,,,,,,,,
+Kota Sabang,ACEH,Sumatera,12.75,8.878780352029581,Di bawah nilai dasar,,,,,,,,
+Kota Langsa,ACEH,Sumatera,8.59,8.248720706148676,Di bawah nilai dasar,,,,,,,,
+Kota Lhokseumawe,ACEH,Sumatera,9.01,7.270716674551083,Di bawah nilai dasar,,,,,,,,
+Kota Subulussalam,ACEH,Sumatera,13.88,18.190408499499043,Dominan kesehatan (UHH),0.0,0.0,0.0,0.12652456684521687,0.06788903013195541,0.0,0.026170650367471866,0.7794157526553559
+Nias,SUMATERA UTARA,Sumatera,14.51,16.342804487731996,Profil campuran (noise),-1.0,0.34459810447364636,0.04793869933985487,0.08590810844757338,0.09205239735387649,0.3614018407749095,0.013486509164006441,0.054614340446133065
+Mandailing Natal,SUMATERA UTARA,Sumatera,7.91,10.235401450495091,Di bawah nilai dasar,,,,,,,,
+Tapanuli Selatan,SUMATERA UTARA,Sumatera,6.16,9.496581078552898,Di bawah nilai dasar,,,,,,,,
+Tapanuli Tengah,SUMATERA UTARA,Sumatera,11.03,10.259989758117127,Di bawah nilai dasar,,,,,,,,
+Tapanuli Utara,SUMATERA UTARA,Sumatera,7.47,8.710223109661326,Di bawah nilai dasar,,,,,,,,
+Toba Samosir,SUMATERA UTARA,Sumatera,7.21,7.976758186572487,Di bawah nilai dasar,,,,,,,,
+Labuhan Batu,SUMATERA UTARA,Sumatera,7.37,8.209703194189998,Di bawah nilai dasar,,,,,,,,
+Asahan,SUMATERA UTARA,Sumatera,7.18,7.345415934540605,Di bawah nilai dasar,,,,,,,,
+Simalungun,SUMATERA UTARA,Sumatera,6.91,7.262202138745902,Di bawah nilai dasar,,,,,,,,
+Dairi,SUMATERA UTARA,Sumatera,6.98,8.3518889609696,Di bawah nilai dasar,,,,,,,,
+Karo,SUMATERA UTARA,Sumatera,6.66,8.071996633505679,Di bawah nilai dasar,,,,,,,,
+Deli Serdang,SUMATERA UTARA,Sumatera,3.11,5.725757901467585,Di bawah nilai dasar,,,,,,,,
+Langkat,SUMATERA UTARA,Sumatera,8.42,8.257731146395171,Di bawah nilai dasar,,,,,,,,
+Nias Selatan,SUMATERA UTARA,Sumatera,16.16,18.290026567280748,Profil campuran (noise),-1.0,0.12653887736657576,0.022636975912743537,0.3275738012860012,0.052134339546184585,0.3021984834187205,0.02615413661481099,0.14276338585496326
+Humbang Hasundutan,SUMATERA UTARA,Sumatera,7.8,8.451905581028253,Di bawah nilai dasar,,,,,,,,
+Pakpak Bharat,SUMATERA UTARA,Sumatera,6.4,11.043539517600792,Profil campuran (noise),-1.0,0.0,0.045480801616430575,0.5215194733543354,0.4195530013076684,0.0,0.0134467237215656,0.0
+Samosir,SUMATERA UTARA,Sumatera,10.79,9.49609587557766,Di bawah nilai dasar,,,,,,,,
+Serdang Bedagai,SUMATERA UTARA,Sumatera,6.18,7.157859395789681,Di bawah nilai dasar,,,,,,,,
+Batu Bara,SUMATERA UTARA,Sumatera,10.1,8.516743565888019,Di bawah nilai dasar,,,,,,,,
+Padang Lawas Utara,SUMATERA UTARA,Sumatera,8.04,9.539218390068635,Di bawah nilai dasar,,,,,,,,
+Padang Lawas,SUMATERA UTARA,Sumatera,7.32,10.764058317975705,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.19587108429056893,0.02393106485639283,0.0,0.7801978508530384
+Labuhan Batu Selatan,SUMATERA UTARA,Sumatera,6.8,8.06921956710496,Di bawah nilai dasar,,,,,,,,
+Labuhan Batu Utara,SUMATERA UTARA,Sumatera,8.42,7.800298083808751,Di bawah nilai dasar,,,,,,,,
+Nias Utara,SUMATERA UTARA,Sumatera,20.79,14.979096348060976,Dominan output ekonomi (PDRB per kapita),1.0,0.17879700048429148,0.09861127215552905,0.41290962821378,0.18642115004874238,0.06651247151222892,0.03230897008198665,0.024439507503441617
+Nias Barat,SUMATERA UTARA,Sumatera,22.47,15.993140107404344,Dominan output ekonomi (PDRB per kapita),1.0,0.10152218276098554,0.08272044015633341,0.5479374519972348,0.1522750218507878,0.08693966504166635,0.028605238192992294,0.0
+Kota Sibolga,SUMATERA UTARA,Sumatera,10.28,7.886043505919704,Di bawah nilai dasar,,,,,,,,
+Kota Tanjung Balai,SUMATERA UTARA,Sumatera,10.67,8.654131329057652,Di bawah nilai dasar,,,,,,,,
+Kota Pematang Siantar,SUMATERA UTARA,Sumatera,6.24,5.84037924302005,Di bawah nilai dasar,,,,,,,,
+Kota Tebing Tinggi,SUMATERA UTARA,Sumatera,8.74,6.721490371905211,Di bawah nilai dasar,,,,,,,,
+Kota Medan,SUMATERA UTARA,Sumatera,7.25,5.559734726879872,Di bawah nilai dasar,,,,,,,,
+Kota Binjai,SUMATERA UTARA,Sumatera,4.71,5.593534346028926,Di bawah nilai dasar,,,,,,,,
+Kota Padangsidimpuan,SUMATERA UTARA,Sumatera,5.61,7.9044071235820415,Di bawah nilai dasar,,,,,,,,
+Kota Gunungsitoli,SUMATERA UTARA,Sumatera,13.85,10.340203236557386,Di bawah nilai dasar,,,,,,,,
+Kepulauan Mentawai,SUMATERA BARAT,Sumatera,13.22,11.460567664177068,Dominan kesehatan (UHH),0.0,0.0,0.054038504858470324,0.0,0.09617117808253198,0.009614602793599587,0.0,0.840175714265398
+Pesisir Selatan,SUMATERA BARAT,Sumatera,6.52,9.088884265237164,Di bawah nilai dasar,,,,,,,,
+Solok,SUMATERA BARAT,Sumatera,6.52,8.245798120334115,Di bawah nilai dasar,,,,,,,,
+Sijunjung,SUMATERA BARAT,Sumatera,5.15,7.4833688857563505,Di bawah nilai dasar,,,,,,,,
+Tanah Datar,SUMATERA BARAT,Sumatera,3.59,7.570712751683888,Di bawah nilai dasar,,,,,,,,
+Padang Pariaman,SUMATERA BARAT,Sumatera,5.86,7.341795803866756,Di bawah nilai dasar,,,,,,,,
+Agam,SUMATERA BARAT,Sumatera,5.97,7.94908997265769,Di bawah nilai dasar,,,,,,,,
+Lima Puluh Kota,SUMATERA BARAT,Sumatera,6.1,7.762817127872043,Di bawah nilai dasar,,,,,,,,
+Pasaman,SUMATERA BARAT,Sumatera,6.02,8.961102476139839,Di bawah nilai dasar,,,,,,,,
+Solok Selatan,SUMATERA BARAT,Sumatera,6.0,9.294495163378786,Di bawah nilai dasar,,,,,,,,
+Dharmasraya,SUMATERA BARAT,Sumatera,4.61,6.666308996789341,Di bawah nilai dasar,,,,,,,,
+Pasaman Barat,SUMATERA BARAT,Sumatera,6.3,8.413520915272892,Di bawah nilai dasar,,,,,,,,
+Kota Padang,SUMATERA BARAT,Sumatera,3.63,5.81604701349118,Di bawah nilai dasar,,,,,,,,
+Kota Solok,SUMATERA BARAT,Sumatera,2.91,5.412347272059009,Di bawah nilai dasar,,,,,,,,
+Kota Sawah Lunto,SUMATERA BARAT,Sumatera,2.72,5.649300026541374,Di bawah nilai dasar,,,,,,,,
+Kota Padang Panjang,SUMATERA BARAT,Sumatera,4.97,5.17703197046217,Di bawah nilai dasar,,,,,,,,
+Kota Bukittinggi,SUMATERA BARAT,Sumatera,3.78,4.574072628739084,Di bawah nilai dasar,,,,,,,,
+Kota Payakumbuh,SUMATERA BARAT,Sumatera,4.95,5.607940621686677,Di bawah nilai dasar,,,,,,,,
+Kota Pariaman,SUMATERA BARAT,Sumatera,3.83,6.505970619289934,Di bawah nilai dasar,,,,,,,,
+Kuantan Singingi,RIAU,Sumatera,6.99,8.531583215401156,Di bawah nilai dasar,,,,,,,,
+Indragiri Hulu,RIAU,Sumatera,5.83,7.100439813188289,Di bawah nilai dasar,,,,,,,,
+Indragiri Hilir,RIAU,Sumatera,4.95,8.39370072094066,Di bawah nilai dasar,,,,,,,,
+Pelalawan,RIAU,Sumatera,7.24,7.672524956902977,Di bawah nilai dasar,,,,,,,,
+Siak,RIAU,Sumatera,4.4,6.36268707670182,Di bawah nilai dasar,,,,,,,,
+Kampar,RIAU,Sumatera,6.29,7.146827548488665,Di bawah nilai dasar,,,,,,,,
+Rokan Hulu,RIAU,Sumatera,8.71,8.573261007421229,Di bawah nilai dasar,,,,,,,,
+Bengkalis,RIAU,Sumatera,6.08,7.434179666349019,Di bawah nilai dasar,,,,,,,,
+Rokan Hilir,RIAU,Sumatera,7.16,7.7748560157131665,Di bawah nilai dasar,,,,,,,,
+Kepulauan Meranti,RIAU,Sumatera,20.51,11.16625676816042,Profil campuran (noise),-1.0,0.0,0.03714222838633813,0.0,0.4257997012731165,0.11749128817502369,0.15564163802005127,0.26392514414547036
+Kota Pekanbaru,RIAU,Sumatera,3.19,4.087005967554404,Di bawah nilai dasar,,,,,,,,
+Kota Dumai,RIAU,Sumatera,3.08,5.106385770989274,Di bawah nilai dasar,,,,,,,,
+Kerinci,JAMBI,Sumatera,7.48,8.56988854811039,Di bawah nilai dasar,,,,,,,,
+Merangin,JAMBI,Sumatera,8.07,7.738038538867642,Di bawah nilai dasar,,,,,,,,
+Sarolangun,JAMBI,Sumatera,8.74,7.650877553746662,Di bawah nilai dasar,,,,,,,,
+Batang Hari,JAMBI,Sumatera,8.27,8.098072140620966,Di bawah nilai dasar,,,,,,,,
+Muaro Jambi,JAMBI,Sumatera,4.32,6.816590276378967,Di bawah nilai dasar,,,,,,,,
+Tanjung Jabung Timur,JAMBI,Sumatera,9.96,9.367476482730234,Di bawah nilai dasar,,,,,,,,
+Tanjung Jabung Barat,JAMBI,Sumatera,9.67,9.180748540557122,Di bawah nilai dasar,,,,,,,,
+Tebo,JAMBI,Sumatera,5.97,8.407411223781672,Di bawah nilai dasar,,,,,,,,
+Bungo,JAMBI,Sumatera,5.17,6.386718700047615,Di bawah nilai dasar,,,,,,,,
+Kota Jambi,JAMBI,Sumatera,7.69,6.1953103662763045,Di bawah nilai dasar,,,,,,,,
+Kota Sungai Penuh,JAMBI,Sumatera,3.23,5.316364206139007,Di bawah nilai dasar,,,,,,,,
+Ogan Komering Ulu,SUMATERA SELATAN,Sumatera,10.08,8.540822963913213,Di bawah nilai dasar,,,,,,,,
+Ogan Komering Ilir,SUMATERA SELATAN,Sumatera,11.84,9.372528848150136,Di bawah nilai dasar,,,,,,,,
+Muara Enim,SUMATERA SELATAN,Sumatera,9.45,8.374287885199893,Di bawah nilai dasar,,,,,,,,
+Lahat,SUMATERA SELATAN,Sumatera,13.69,9.86143702632516,Di bawah nilai dasar,,,,,,,,
+Musi Rawas,SUMATERA SELATAN,Sumatera,12.67,10.050336561956556,Di bawah nilai dasar,,,,,,,,
+Musi Banyuasin,SUMATERA SELATAN,Sumatera,9.97,8.494043211200573,Di bawah nilai dasar,,,,,,,,
+Banyu Asin,SUMATERA SELATAN,Sumatera,8.48,9.424027299342004,Di bawah nilai dasar,,,,,,,,
+Ogan Komering Ulu Selatan,SUMATERA SELATAN,Sumatera,9.17,11.267594734294828,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.12626401504615375,0.7860816022482089,0.0876543827056373,0.0,0.0,0.0
+Ogan Komering Ulu Timur,SUMATERA SELATAN,Sumatera,8.86,9.607943343329705,Di bawah nilai dasar,,,,,,,,
+Ogan Ilir,SUMATERA SELATAN,Sumatera,11.69,10.359088117236777,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.2435297612079868,0.45073467513327564,0.21517799884396616,0.0,0.09055756481477141,0.0
+Empat Lawang,SUMATERA SELATAN,Sumatera,10.48,14.468903872382493,Dominan kesehatan (UHH),0.0,0.0,0.0208742415850048,0.5353234533600236,0.027928316271494773,0.0,0.02527247501453773,0.3906015137689392
+Penukal Abab Lematang Ilir,SUMATERA SELATAN,Sumatera,9.27,9.627093937925531,Di bawah nilai dasar,,,,,,,,
+Musi Rawas Utara,SUMATERA SELATAN,Sumatera,15.25,10.864278316840192,Profil campuran (noise),-1.0,0.07450928666344991,0.0,0.22298646442735515,0.6115191651569709,0.058437331646021384,0.03254775210620256,0.0
+Kota Palembang,SUMATERA SELATAN,Sumatera,9.04,6.032025774422374,Di bawah nilai dasar,,,,,,,,
+Kota Prabumulih,SUMATERA SELATAN,Sumatera,9.75,7.868991871508133,Di bawah nilai dasar,,,,,,,,
+Kota Pagar Alam,SUMATERA SELATAN,Sumatera,7.7,10.265736839194243,Di bawah nilai dasar,,,,,,,,
+Kota Lubuklinggau,SUMATERA SELATAN,Sumatera,10.49,8.353662522314464,Di bawah nilai dasar,,,,,,,,
+Bengkulu Selatan,BENGKULU,Sumatera,15.72,10.906670792483656,Profil campuran (noise),-1.0,0.0,0.3577707477829314,0.30801265142564993,0.21882917414898054,0.05336647286793681,0.06202095377450143,0.0
+Rejang Lebong,BENGKULU,Sumatera,11.71,10.513904758638244,Profil campuran (noise),-1.0,0.0,0.2946809510511525,0.3135854886088471,0.20944233639188162,0.03582929965058875,0.14646192429753008,0.0
+Bengkulu Utara,BENGKULU,Sumatera,10.07,10.443962405886449,Di bawah nilai dasar,,,,,,,,
+Kaur,BENGKULU,Sumatera,15.82,11.825827825552436,Profil campuran (noise),-1.0,0.0,0.012994435214749526,0.5025228495086228,0.4163665179556949,0.034300029759538934,0.03381616756139383,0.0
+Seluma,BENGKULU,Sumatera,15.98,13.298971771005707,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.12664631003825627,0.6299539605192184,0.21885100412306321,0.0,0.024548725319462176,0.0
+Mukomuko,BENGKULU,Sumatera,10.05,10.39558186033394,Di bawah nilai dasar,,,,,,,,
+Lebong,BENGKULU,Sumatera,10.1,10.797366594139516,Profil campuran (noise),-1.0,0.0,0.21854389226858054,0.05687969074932056,0.21811818599171628,0.0,0.5064582309903827,0.0
+Kepahiang,BENGKULU,Sumatera,10.38,10.138883154315728,Di bawah nilai dasar,,,,,,,,
+Bengkulu Tengah,BENGKULU,Sumatera,9.74,9.891240162900251,Di bawah nilai dasar,,,,,,,,
+Kota Bengkulu,BENGKULU,Sumatera,11.91,7.043292687693574,Di bawah nilai dasar,,,,,,,,
+Lampung Barat,LAMPUNG,Sumatera,9.93,10.200428285063166,Di bawah nilai dasar,,,,,,,,
+Tanggamus,LAMPUNG,Sumatera,10.1,10.24489600703375,Di bawah nilai dasar,,,,,,,,
+Lampung Selatan,LAMPUNG,Sumatera,12.05,8.64590651077806,Di bawah nilai dasar,,,,,,,,
+Lampung Timur,LAMPUNG,Sumatera,12.15,10.44214705578392,Di bawah nilai dasar,,,,,,,,
+Lampung Tengah,LAMPUNG,Sumatera,9.59,8.571938240921252,Di bawah nilai dasar,,,,,,,,
+Lampung Utara,LAMPUNG,Sumatera,15.78,9.92997263502098,Di bawah nilai dasar,,,,,,,,
+Way Kanan,LAMPUNG,Sumatera,9.36,9.615341790767042,Di bawah nilai dasar,,,,,,,,
+Tulangbawang,LAMPUNG,Sumatera,7.54,8.037191165465748,Di bawah nilai dasar,,,,,,,,
+Pesawaran,LAMPUNG,Sumatera,10.93,9.469353210742415,Di bawah nilai dasar,,,,,,,,
+Pringsewu,LAMPUNG,Sumatera,7.6,8.742437945027616,Di bawah nilai dasar,,,,,,,,
+Mesuji,LAMPUNG,Sumatera,5.92,7.976210562179858,Di bawah nilai dasar,,,,,,,,
+Tulang Bawang Barat,LAMPUNG,Sumatera,6.72,7.999464279528698,Di bawah nilai dasar,,,,,,,,
+Pesisir Barat,LAMPUNG,Sumatera,12.13,10.84249581555284,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.11150260887148984,0.5132471100590915,0.2654216576312493,0.0,0.10982862343816926,0.0
+Kota Bandar Lampung,LAMPUNG,Sumatera,6.95,6.246481306655589,Di bawah nilai dasar,,,,,,,,
+Kota Metro,LAMPUNG,Sumatera,6.44,6.292982172760022,Di bawah nilai dasar,,,,,,,,
+Bangka,KEP. BANGKA BELITUNG,Sumatera,4.71,6.591604677814163,Di bawah nilai dasar,,,,,,,,
+Belitung,KEP. BANGKA BELITUNG,Sumatera,6.44,7.472505808431904,Di bawah nilai dasar,,,,,,,,
+Bangka Barat,KEP. BANGKA BELITUNG,Sumatera,2.92,7.773637206102859,Di bawah nilai dasar,,,,,,,,
+Bangka Tengah,KEP. BANGKA BELITUNG,Sumatera,6.7,7.638220594941265,Di bawah nilai dasar,,,,,,,,
+Bangka Selatan,KEP. BANGKA BELITUNG,Sumatera,4.17,9.36613916330402,Di bawah nilai dasar,,,,,,,,
+Belitung Timur,KEP. BANGKA BELITUNG,Sumatera,6.69,7.021890851332766,Di bawah nilai dasar,,,,,,,,
+Kota Pangkal Pinang,KEP. BANGKA BELITUNG,Sumatera,4.5,4.717219173368623,Di bawah nilai dasar,,,,,,,,
+Karimun,KEPULAUAN RIAU,Sumatera,5.16,6.6543843281658175,Di bawah nilai dasar,,,,,,,,
+Bintan,KEPULAUAN RIAU,Sumatera,4.77,6.133124297763067,Di bawah nilai dasar,,,,,,,,
+Natuna,KEPULAUAN RIAU,Sumatera,4.81,7.645081994064399,Di bawah nilai dasar,,,,,,,,
+Lingga,KEPULAUAN RIAU,Sumatera,9.12,8.546774193808313,Di bawah nilai dasar,,,,,,,,
+Kepulauan Anambas,KEPULAUAN RIAU,Sumatera,6.35,11.197889238851204,Profil campuran (noise),-1.0,0.0,0.06974049616560757,0.0,0.12792175672210224,0.6461591378461086,0.15617860926618163,0.0
+Kota Batam,KEPULAUAN RIAU,Sumatera,3.81,5.25710304975798,Di bawah nilai dasar,,,,,,,,
+Kota Tanjung Pinang,KEPULAUAN RIAU,Sumatera,5.96,5.393444703998988,Di bawah nilai dasar,,,,,,,,
+Kepulauan Seribu,DKI JAKARTA,Jawa dan Bali,12.37,8.954700865657392,Di bawah nilai dasar,,,,,,,,
+Kota Jakarta Selatan,DKI JAKARTA,Jawa dan Bali,3.23,4.404253533724622,Di bawah nilai dasar,,,,,,,,
+Kota Jakarta Timur,DKI JAKARTA,Jawa dan Bali,3.94,4.197714675047893,Di bawah nilai dasar,,,,,,,,
+Kota Jakarta Pusat,DKI JAKARTA,Jawa dan Bali,4.7,4.619485995059582,Di bawah nilai dasar,,,,,,,,
+Kota Jakarta Barat,DKI JAKARTA,Jawa dan Bali,3.91,4.550296589780764,Di bawah nilai dasar,,,,,,,,
+Kota Jakarta Utara,DKI JAKARTA,Jawa dan Bali,6.33,5.068027016621008,Di bawah nilai dasar,,,,,,,,
+Bogor,JAWA BARAT,Jawa dan Bali,6.26,7.138235114402321,Di bawah nilai dasar,,,,,,,,
+Sukabumi,JAWA BARAT,Jawa dan Bali,6.41,9.291799898331783,Di bawah nilai dasar,,,,,,,,
+Cianjur,JAWA BARAT,Jawa dan Bali,9.82,11.102220598137093,Dominan output ekonomi (PDRB per kapita),1.0,0.032121178096964194,0.0,0.8521502263210781,0.10145064704575545,0.013613301915927408,0.0006646466202748959,0.0
+Bandung,JAWA BARAT,Jawa dan Bali,6.04,7.10982572873638,Di bawah nilai dasar,,,,,,,,
+Garut,JAWA BARAT,Jawa dan Bali,9.39,10.012980328908712,Di bawah nilai dasar,,,,,,,,
+Tasikmalaya,JAWA BARAT,Jawa dan Bali,10.15,10.605207365328596,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.0,0.8368223360796445,0.15026078757808187,0.012916876342273684,0.0,0.0
+Ciamis,JAWA BARAT,Jawa dan Bali,7.19,8.659143269751922,Di bawah nilai dasar,,,,,,,,
+Kuningan,JAWA BARAT,Jawa dan Bali,10.74,9.827727841624586,Di bawah nilai dasar,,,,,,,,
+Cirebon,JAWA BARAT,Jawa dan Bali,10.23,9.891833641193951,Di bawah nilai dasar,,,,,,,,
+Majalengka,JAWA BARAT,Jawa dan Bali,10.31,9.650751514405014,Di bawah nilai dasar,,,,,,,,
+Sumedang,JAWA BARAT,Jawa dan Bali,8.81,8.894254218506061,Di bawah nilai dasar,,,,,,,,
+Indramayu,JAWA BARAT,Jawa dan Bali,11.02,9.412401416731958,Di bawah nilai dasar,,,,,,,,
+Subang,JAWA BARAT,Jawa dan Bali,9.23,9.621744118914544,Di bawah nilai dasar,,,,,,,,
+Purwakarta,JAWA BARAT,Jawa dan Bali,7.87,7.267174254580701,Di bawah nilai dasar,,,,,,,,
+Karawang,JAWA BARAT,Jawa dan Bali,7.08,6.673860784058846,Di bawah nilai dasar,,,,,,,,
+Bekasi,JAWA BARAT,Jawa dan Bali,4.36,5.794470176950815,Di bawah nilai dasar,,,,,,,,
+Bandung Barat,JAWA BARAT,Jawa dan Bali,9.87,8.975256018889361,Di bawah nilai dasar,,,,,,,,
+Pangandaran,JAWA BARAT,Jawa dan Bali,8.03,10.02082415567295,Di bawah nilai dasar,,,,,,,,
+Kota Bogor,JAWA BARAT,Jawa dan Bali,5.89,5.671435427375631,Di bawah nilai dasar,,,,,,,,
+Kota Sukabumi,JAWA BARAT,Jawa dan Bali,6.9,7.353916982600876,Di bawah nilai dasar,,,,,,,,
+Kota Bandung,JAWA BARAT,Jawa dan Bali,3.78,4.822400655094537,Di bawah nilai dasar,,,,,,,,
+Kota Cirebon,JAWA BARAT,Jawa dan Bali,8.66,5.888733824337432,Di bawah nilai dasar,,,,,,,,
+Kota Bekasi,JAWA BARAT,Jawa dan Bali,3.96,4.915809583097358,Di bawah nilai dasar,,,,,,,,
+Kota Depok,JAWA BARAT,Jawa dan Bali,2.31,5.283073439573125,Di bawah nilai dasar,,,,,,,,
+Kota Cimahi,JAWA BARAT,Jawa dan Bali,4.2,5.237768153600928,Di bawah nilai dasar,,,,,,,,
+Kota Tasikmalaya,JAWA BARAT,Jawa dan Bali,10.84,8.134341506339736,Di bawah nilai dasar,,,,,,,,
+Kota Banjar,JAWA BARAT,Jawa dan Bali,5.73,8.625224846419,Di bawah nilai dasar,,,,,,,,
+Cilacap,JAWA TENGAH,Jawa dan Bali,9.41,8.200634743462452,Di bawah nilai dasar,,,,,,,,
+Banyumas,JAWA TENGAH,Jawa dan Bali,11.15,9.395446641900492,Di bawah nilai dasar,,,,,,,,
+Purbalingga,JAWA TENGAH,Jawa dan Bali,12.55,10.42360465592182,Di bawah nilai dasar,,,,,,,,
+Banjarnegara,JAWA TENGAH,Jawa dan Bali,13.28,11.366501150281302,Dominan output ekonomi (PDRB per kapita),1.0,0.27155991452183187,0.0,0.5531627647843269,0.13327800717322075,0.037734585695883775,0.004264727824736811,0.0
+Kebumen,JAWA TENGAH,Jawa dan Bali,13.58,10.865562439354436,Dominan output ekonomi (PDRB per kapita),1.0,0.031053445421464747,0.0,0.7906915912669588,0.12456622210311369,0.0,0.05368874120846288,0.0
+Purworejo,JAWA TENGAH,Jawa dan Bali,10.06,9.53218678902422,Di bawah nilai dasar,,,,,,,,
+Wonosobo,JAWA TENGAH,Jawa dan Bali,13.34,11.67621358334702,Dominan output ekonomi (PDRB per kapita),1.0,0.2809897985887999,0.0,0.543911145026843,0.11781285133280077,0.027838136175571022,0.029448068875985195,0.0
+Magelang,JAWA TENGAH,Jawa dan Bali,9.9,9.45986267934832,Di bawah nilai dasar,,,,,,,,
+Boyolali,JAWA TENGAH,Jawa dan Bali,8.71,9.009330907464223,Di bawah nilai dasar,,,,,,,,
+Klaten,JAWA TENGAH,Jawa dan Bali,11.0,8.324966988530116,Di bawah nilai dasar,,,,,,,,
+Sukoharjo,JAWA TENGAH,Jawa dan Bali,6.83,6.679978686145512,Di bawah nilai dasar,,,,,,,,
+Wonogiri,JAWA TENGAH,Jawa dan Bali,9.59,9.862911979844416,Di bawah nilai dasar,,,,,,,,
+Karanganyar,JAWA TENGAH,Jawa dan Bali,8.48,6.954393272667517,Di bawah nilai dasar,,,,,,,,
+Sragen,JAWA TENGAH,Jawa dan Bali,11.22,8.436514125285239,Di bawah nilai dasar,,,,,,,,
+Grobogan,JAWA TENGAH,Jawa dan Bali,10.63,11.508849836401192,Dominan output ekonomi (PDRB per kapita),1.0,0.06761531974972937,0.047687342861297756,0.78216353550123,0.09650356836459456,0.0,0.006030233523148494,0.0
+Blora,JAWA TENGAH,Jawa dan Bali,10.58,10.345816359442509,Di bawah nilai dasar,,,,,,,,
+Rembang,JAWA TENGAH,Jawa dan Bali,13.01,10.468489671453892,Di bawah nilai dasar,,,,,,,,
+Pati,JAWA TENGAH,Jawa dan Bali,8.24,8.768548771818365,Di bawah nilai dasar,,,,,,,,
+Kudus,JAWA TENGAH,Jawa dan Bali,6.59,5.903707906854212,Di bawah nilai dasar,,,,,,,,
+Jepara,JAWA TENGAH,Jawa dan Bali,5.79,8.096942706405022,Di bawah nilai dasar,,,,,,,,
+Demak,JAWA TENGAH,Jawa dan Bali,10.87,9.845375807242128,Di bawah nilai dasar,,,,,,,,
+Semarang,JAWA TENGAH,Jawa dan Bali,6.3,6.76834321452248,Di bawah nilai dasar,,,,,,,,
+Temanggung,JAWA TENGAH,Jawa dan Bali,7.78,9.599053627006958,Di bawah nilai dasar,,,,,,,,
+Kendal,JAWA TENGAH,Jawa dan Bali,8.4,7.971839123210953,Di bawah nilai dasar,,,,,,,,
+Batang,JAWA TENGAH,Jawa dan Bali,7.79,8.735619122142454,Di bawah nilai dasar,,,,,,,,
+Pekalongan,JAWA TENGAH,Jawa dan Bali,8.05,9.610407393793546,Di bawah nilai dasar,,,,,,,,
+Pemalang,JAWA TENGAH,Jawa dan Bali,13.32,12.815771232098072,Dominan output ekonomi (PDRB per kapita),1.0,0.24911342570060932,0.0,0.650849161980498,0.07943319195827349,0.0,0.020604220360619225,0.0
+Tegal,JAWA TENGAH,Jawa dan Bali,6.16,9.229737081100993,Di bawah nilai dasar,,,,,,,,
+Brebes,JAWA TENGAH,Jawa dan Bali,14.15,12.083317191863724,Profil campuran (noise),-1.0,0.41593939824640197,0.0,0.42945697207184463,0.14462518223001922,0.009978447451734184,0.0,0.0
+Kota Magelang,JAWA TENGAH,Jawa dan Bali,5.68,4.943464981228647,Di bawah nilai dasar,,,,,,,,
+Kota Surakarta,JAWA TENGAH,Jawa dan Bali,7.69,5.226750773290616,Di bawah nilai dasar,,,,,,,,
+Kota Salatiga,JAWA TENGAH,Jawa dan Bali,4.2,4.631687618106442,Di bawah nilai dasar,,,,,,,,
+Kota Semarang,JAWA TENGAH,Jawa dan Bali,3.8,4.109942809304703,Di bawah nilai dasar,,,,,,,,
+Kota Pekalongan,JAWA TENGAH,Jawa dan Bali,6.14,6.880581244978395,Di bawah nilai dasar,,,,,,,,
+Kota Tegal,JAWA TENGAH,Jawa dan Bali,7.28,6.491842951169486,Di bawah nilai dasar,,,,,,,,
+Kulon Progo,D I YOGYAKARTA,Jawa dan Bali,14.53,10.44374902491808,Di bawah nilai dasar,,,,,,,,
+Bantul,D I YOGYAKARTA,Jawa dan Bali,11.54,9.645651932629994,Di bawah nilai dasar,,,,,,,,
+Gunung Kidul,D I YOGYAKARTA,Jawa dan Bali,14.15,10.7382968454541,Dominan output ekonomi (PDRB per kapita),1.0,0.15003575066524202,0.1854048972002291,0.4388474992933945,0.2135615513669531,0.0,0.012150301474181361,0.0
+Sleman,D I YOGYAKARTA,Jawa dan Bali,6.71,6.0635228018066085,Di bawah nilai dasar,,,,,,,,
+Kota Yogyakarta,D I YOGYAKARTA,Jawa dan Bali,6.14,4.7932528507491865,Di bawah nilai dasar,,,,,,,,
+Pacitan,JAWA TIMUR,Jawa dan Bali,12.97,10.546636119550246,Dominan output ekonomi (PDRB per kapita),1.0,0.003148338640682021,0.1436075772056562,0.5251364788959821,0.23975767141464982,0.0,0.08834993384303003,0.0
+Ponorogo,JAWA TIMUR,Jawa dan Bali,8.86,10.16348619441659,Di bawah nilai dasar,,,,,,,,
+Trenggalek,JAWA TIMUR,Jawa dan Bali,10.29,10.156629151966108,Di bawah nilai dasar,,,,,,,,
+Tulungagung,JAWA TIMUR,Jawa dan Bali,5.96,8.01217871227479,Di bawah nilai dasar,,,,,,,,
+Blitar,JAWA TIMUR,Jawa dan Bali,7.57,9.06447286736682,Di bawah nilai dasar,,,,,,,,
+Kediri,JAWA TIMUR,Jawa dan Bali,9.81,9.617032494217824,Di bawah nilai dasar,,,,,,,,
+Malang,JAWA TIMUR,Jawa dan Bali,8.78,8.373174013773006,Di bawah nilai dasar,,,,,,,,
+Lumajang,JAWA TIMUR,Jawa dan Bali,8.6,10.109251119390722,Di bawah nilai dasar,,,,,,,,
+Jember,JAWA TIMUR,Jawa dan Bali,8.67,10.608328759326293,Profil campuran (noise),-1.0,0.6840704460715055,0.08417370755054095,0.1098500833460652,0.12190576303188845,0.0,0.0,0.0
+Banyuwangi,JAWA TIMUR,Jawa dan Bali,6.13,7.948540688530126,Di bawah nilai dasar,,,,,,,,
+Bondowoso,JAWA TIMUR,Jawa dan Bali,12.2,12.839592957241376,Profil campuran (noise),-1.0,0.5103861885218393,0.1012509384277548,0.23106711095353394,0.11205132429658672,0.01524989051900798,0.02999454728127713,0.0
+Situbondo,JAWA TIMUR,Jawa dan Bali,11.17,11.388979727974656,Profil campuran (noise),-1.0,0.43318194654366005,0.11143927598010538,0.2486311383280445,0.17988319930430552,0.0,0.02686443984388452,0.0
+Probolinggo,JAWA TIMUR,Jawa dan Bali,16.31,13.371087262455957,Profil campuran (noise),-1.0,0.6230212387990878,0.09986082989049624,0.16277105056029145,0.0987403434534312,0.015606537296693306,0.0,0.0
+Pasuruan,JAWA TIMUR,Jawa dan Bali,8.21,7.181025202048416,Di bawah nilai dasar,,,,,,,,
+Sidoarjo,JAWA TIMUR,Jawa dan Bali,4.4,4.329166227487109,Di bawah nilai dasar,,,,,,,,
+Mojokerto,JAWA TIMUR,Jawa dan Bali,8.79,7.490000442768877,Di bawah nilai dasar,,,,,,,,
+Jombang,JAWA TIMUR,Jawa dan Bali,8.36,9.003844469682791,Di bawah nilai dasar,,,,,,,,
+Nganjuk,JAWA TIMUR,Jawa dan Bali,10.06,9.36555362914112,Di bawah nilai dasar,,,,,,,,
+Madiun,JAWA TIMUR,Jawa dan Bali,10.4,9.96226111824882,Di bawah nilai dasar,,,,,,,,
+Magetan,JAWA TIMUR,Jawa dan Bali,9.14,9.440427222132834,Di bawah nilai dasar,,,,,,,,
+Ngawi,JAWA TIMUR,Jawa dan Bali,13.62,11.324384273980655,Dominan output ekonomi (PDRB per kapita),1.0,0.01686970822882619,0.15994617106987588,0.6490897174271915,0.15938113982089105,0.0,0.014713263453215523,0.0
+Bojonegoro,JAWA TIMUR,Jawa dan Bali,11.49,9.22826203156164,Di bawah nilai dasar,,,,,,,,
+Tuban,JAWA TIMUR,Jawa dan Bali,14.13,9.429189101906442,Di bawah nilai dasar,,,,,,,,
+Lamongan,JAWA TIMUR,Jawa dan Bali,12.03,10.26857984908352,Di bawah nilai dasar,,,,,,,,
+Gresik,JAWA TIMUR,Jawa dan Bali,9.95,6.903135192961496,Di bawah nilai dasar,,,,,,,,
+Bangkalan,JAWA TIMUR,Jawa dan Bali,18.25,16.00175152455654,Profil campuran (noise),-1.0,0.5651605853558356,0.0,0.3533257047722439,0.06443747052358426,0.0,0.017076239348336415,0.0
+Sampang,JAWA TIMUR,Jawa dan Bali,20.61,17.45238283351585,Profil campuran (noise),-1.0,0.5387414041923267,0.038985142934384716,0.3569402293322292,0.05551929227046632,0.0,0.009813931270592989,0.0
+Pamekasan,JAWA TIMUR,Jawa dan Bali,12.77,13.247484066762697,Dominan output ekonomi (PDRB per kapita),1.0,0.15105872545446122,0.09143825446436919,0.6305215973464987,0.09646671694062045,0.010195444426447969,0.02031926136760253,0.0
+Sumenep,JAWA TIMUR,Jawa dan Bali,17.02,13.739899472726307,Profil campuran (noise),-1.0,0.6237737208191558,0.08194002408613947,0.10914878313841828,0.16347135562434495,0.02166611633194147,0.0,0.0
+Kota Kediri,JAWA TIMUR,Jawa dan Bali,6.04,4.347620524089921,Di bawah nilai dasar,,,,,,,,
+Kota Blitar,JAWA TIMUR,Jawa dan Bali,6.6,5.743771144424456,Di bawah nilai dasar,,,,,,,,
+Kota Malang,JAWA TIMUR,Jawa dan Bali,3.85,4.93093628718476,Di bawah nilai dasar,,,,,,,,
+Kota Probolinggo,JAWA TIMUR,Jawa dan Bali,5.69,6.449531768932396,Di bawah nilai dasar,,,,,,,,
+Kota Pasuruan,JAWA TIMUR,Jawa dan Bali,6.18,6.45915892320062,Di bawah nilai dasar,,,,,,,,
+Kota Mojokerto,JAWA TIMUR,Jawa dan Bali,5.05,4.571415453352263,Di bawah nilai dasar,,,,,,,,
+Kota Madiun,JAWA TIMUR,Jawa dan Bali,3.89,4.096865477790901,Di bawah nilai dasar,,,,,,,,
+Kota Surabaya,JAWA TIMUR,Jawa dan Bali,3.56,4.081872429251751,Di bawah nilai dasar,,,,,,,,
+Kota Batu,JAWA TIMUR,Jawa dan Bali,2.86,6.0204209999563565,Di bawah nilai dasar,,,,,,,,
+Pandeglang,BANTEN,Jawa dan Bali,8.51,10.178603196324376,Di bawah nilai dasar,,,,,,,,
+Lebak,BANTEN,Jawa dan Bali,8.03,11.270905530690904,Dominan output ekonomi (PDRB per kapita),1.0,0.2950804170529817,0.0,0.5837298805294162,0.12118970241760209,0.0,0.0,0.0
+Tangerang,BANTEN,Jawa dan Bali,6.42,6.73430994766535,Di bawah nilai dasar,,,,,,,,
+Serang,BANTEN,Jawa dan Bali,4.48,6.517220828207883,Di bawah nilai dasar,,,,,,,,
+Kota Tangerang,BANTEN,Jawa dan Bali,5.19,4.476933393178321,Di bawah nilai dasar,,,,,,,,
+Kota Cilegon,BANTEN,Jawa dan Bali,3.44,4.840485167705391,Di bawah nilai dasar,,,,,,,,
+Kota Serang,BANTEN,Jawa dan Bali,5.51,6.226858403847394,Di bawah nilai dasar,,,,,,,,
+Kota Tangerang Selatan,BANTEN,Jawa dan Bali,2.39,3.980196629754408,Di bawah nilai dasar,,,,,,,,
+Jembrana,BALI,Jawa dan Bali,4.33,7.074005154393174,Di bawah nilai dasar,,,,,,,,
+Tabanan,BALI,Jawa dan Bali,4.23,6.243912427583028,Di bawah nilai dasar,,,,,,,,
+Badung,BALI,Jawa dan Bali,1.9,4.18711410261651,Di bawah nilai dasar,,,,,,,,
+Gianyar,BALI,Jawa dan Bali,3.71,5.468481037671339,Di bawah nilai dasar,,,,,,,,
+Klungkung,BALI,Jawa dan Bali,5.18,6.7714051253757095,Di bawah nilai dasar,,,,,,,,
+Bangli,BALI,Jawa dan Bali,4.83,8.946959420283843,Di bawah nilai dasar,,,,,,,,
+Karangasem,BALI,Jawa dan Bali,6.4,9.022718241361751,Di bawah nilai dasar,,,,,,,,
+Buleleng,BALI,Jawa dan Bali,5.2,7.71715631586221,Di bawah nilai dasar,,,,,,,,
+Kota Denpasar,BALI,Jawa dan Bali,2.16,3.9675693268847065,Di bawah nilai dasar,,,,,,,,
+Lombok Barat,NUSA TENGGARA BARAT,Nusa Tenggara,11.9,14.482174044780052,Dominan output ekonomi (PDRB per kapita),1.0,0.1430895676502869,0.07132836959045262,0.7108290702046721,0.0747529925545884,0.0,0.0,0.0
+Lombok Tengah,NUSA TENGGARA BARAT,Nusa Tenggara,10.68,16.17954545909615,Dominan kesehatan (UHH),0.0,0.11060225204285432,0.012349241191901431,0.5105136733342445,0.08069859233555084,0.0,0.0,0.285836241095449
+Lombok Timur,NUSA TENGGARA BARAT,Nusa Tenggara,13.53,16.00511338578476,Dominan output ekonomi (PDRB per kapita),1.0,0.022052352488117512,0.055372299098158426,0.8025247901246344,0.09399432612664482,0.0,0.0,0.026056232162444987
+Sumbawa,NUSA TENGGARA BARAT,Nusa Tenggara,11.79,12.43903701147035,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.27787761642185344,0.4749631880782339,0.24715919549991264,0.0,0.0,0.0
+Dompu,NUSA TENGGARA BARAT,Nusa Tenggara,11.15,12.809378590700522,Profil campuran (noise),-1.0,0.0,0.2074075308615783,0.3590261237962862,0.23969551714992243,0.00248037941016688,0.0,0.19139044878204614
+Bima,NUSA TENGGARA BARAT,Nusa Tenggara,12.59,14.225989293902552,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.12359133118217183,0.6253294366795776,0.1421979531326789,0.0,0.0,0.10888127900557157
+Sumbawa Barat,NUSA TENGGARA BARAT,Nusa Tenggara,10.98,9.955491418324396,Di bawah nilai dasar,,,,,,,,
+Lombok Utara,NUSA TENGGARA BARAT,Nusa Tenggara,20.74,16.816650918125422,Dominan kesehatan (UHH),0.0,0.1582536084051677,0.04289135047379681,0.44454499789390456,0.079796342356703,0.0,0.0,0.274513700870428
+Kota Mataram,NUSA TENGGARA BARAT,Nusa Tenggara,7.15,7.041717397904025,Di bawah nilai dasar,,,,,,,,
+Kota Bima,NUSA TENGGARA BARAT,Nusa Tenggara,7.33,9.051681607564502,Di bawah nilai dasar,,,,,,,,
+Sumba Barat,NUSA TENGGARA TIMUR,Nusa Tenggara,26.47,19.860976001959006,Dominan kesehatan (UHH),0.0,0.07160433959291367,0.02173961870523102,0.43475671118493003,0.06671425479714954,0.06782189725013898,0.0317153044721617,0.305647873997475
+Sumba Timur,NUSA TENGGARA TIMUR,Nusa Tenggara,25.64,17.24731848422316,Dominan kesehatan (UHH),0.0,0.0018851589131478996,0.0324026982880806,0.2993079366490167,0.13528276503609452,0.06499224075039595,0.05965138431923993,0.40647781604402444
+Kupang,NUSA TENGGARA TIMUR,Nusa Tenggara,20.32,18.85822972645608,Dominan kesehatan (UHH),0.0,0.0,0.01100860799959083,0.17383254725906216,0.0,0.0,0.015339392544380276,0.7998194521969667
+Timor Tengah Selatan,NUSA TENGGARA TIMUR,Nusa Tenggara,24.5,19.14988293762409,Dominan kesehatan (UHH),0.0,0.09294556463790071,0.008176621994562877,0.39343349930087207,0.06031580260553561,0.03512371527686818,0.06326566343844219,0.3467391327458183
+Timor Tengah Utara,NUSA TENGGARA TIMUR,Nusa Tenggara,20.17,17.494088579315562,Dominan kesehatan (UHH),0.0,0.0,0.034363826933168404,0.5741791457173813,0.05875964923774403,0.0,0.0,0.3326973781117063
+Belu,NUSA TENGGARA TIMUR,Nusa Tenggara,12.79,12.699231205878473,Dominan output ekonomi (PDRB per kapita),1.0,0.023557157672889805,0.0,0.821607821102445,0.0946778906725543,0.0,0.06015713055211079,0.0
+Alor,NUSA TENGGARA TIMUR,Nusa Tenggara,18.29,17.733861556789584,Dominan kesehatan (UHH),0.0,0.0,0.034149665169905884,0.557480043930548,0.07513183096001705,0.0,0.0,0.333238459939529
+Lembata,NUSA TENGGARA TIMUR,Nusa Tenggara,23.27,16.229361485125793,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.0658319057400858,0.8547461018726383,0.07820105706928357,0.0,0.0012209353179922756,0.0
+Flores Timur,NUSA TENGGARA TIMUR,Nusa Tenggara,10.88,12.093899422313314,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.0,0.8874789863497795,0.11252101365022059,0.0,0.0,0.0
+Sikka,NUSA TENGGARA TIMUR,Nusa Tenggara,11.25,13.623508632137977,Dominan output ekonomi (PDRB per kapita),1.0,0.13280324480378844,0.06472801567442239,0.6996771443881536,0.1027915951336355,0.0,0.0,0.0
+Ende,NUSA TENGGARA TIMUR,Nusa Tenggara,21.31,14.29487474273147,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.12100051887016165,0.6981125139589752,0.1654033942723403,0.0,0.015483572898522723,0.0
+Ngada,NUSA TENGGARA TIMUR,Nusa Tenggara,11.22,12.361568588341484,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.09484706569973017,0.7622439043130887,0.14290902998718105,0.0,0.0,0.0
+Manggarai,NUSA TENGGARA TIMUR,Nusa Tenggara,18.1,17.022460637511205,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.08025367241820407,0.8132804723643263,0.062481160478637346,0.04398469473883224,0.0,0.0
+Rote Ndao,NUSA TENGGARA TIMUR,Nusa Tenggara,24.37,19.02027614084649,Dominan kesehatan (UHH),0.0,0.0,0.0325794319717562,0.1925112495349604,0.0015421816922643976,0.0,0.017752466051657527,0.7556146707493614
+Manggarai Barat,NUSA TENGGARA TIMUR,Nusa Tenggara,16.09,15.945698575677428,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.010980028859425239,0.8967921359082764,0.09222783523229842,0.0,0.0,0.0
+Sumba Tengah,NUSA TENGGARA TIMUR,Nusa Tenggara,29.23,24.086612806354765,Dominan kesehatan (UHH),0.0,0.06445311551164438,0.018224942295621882,0.3069270020205433,0.0012462070822191146,0.02554563952789888,0.033488837336424895,0.5501142562256475
+Sumba Barat Daya,NUSA TENGGARA TIMUR,Nusa Tenggara,25.66,24.43422066923531,Dominan kesehatan (UHH),0.0,0.15261688194969397,0.014563773366921929,0.29617106071024585,0.015296545368301464,0.019294213120809856,0.002709700137936103,0.49934782534609073
+Nagekeo,NUSA TENGGARA TIMUR,Nusa Tenggara,12.18,16.09326295763749,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.07364141006487263,0.8072106946953895,0.11914789523973784,0.0,0.0,0.0
+Manggarai Timur,NUSA TENGGARA TIMUR,Nusa Tenggara,23.51,18.46370191049232,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.06891348021776526,0.7791859621744808,0.07561766987718893,0.04611856885840024,0.030164318872164753,0.0
+Sabu Raijua,NUSA TENGGARA TIMUR,Nusa Tenggara,27.18,23.641811336693976,Dominan kesehatan (UHH),0.0,0.08370186792649521,0.011403543166453043,0.26586802583487584,0.027694184189260562,0.0,0.03346324588359528,0.5778691329993201
+Malaka,NUSA TENGGARA TIMUR,Nusa Tenggara,13.52,17.40484491076189,Dominan kesehatan (UHH),0.0,0.0862227826100692,0.044529624368590405,0.47598083035582267,0.06201526984984442,0.01281378107252108,0.0,0.31843771174315233
+Kota Kupang,NUSA TENGGARA TIMUR,Nusa Tenggara,7.57,6.733822760429283,Di bawah nilai dasar,,,,,,,,
+Sambas,KALIMANTAN BARAT,Kalimantan,6.37,6.923242971817485,Di bawah nilai dasar,,,,,,,,
+Bengkayang,KALIMANTAN BARAT,Kalimantan,5.83,6.609153023972131,Di bawah nilai dasar,,,,,,,,
+Landak,KALIMANTAN BARAT,Kalimantan,8.9,8.006933786012945,Di bawah nilai dasar,,,,,,,,
+Mempawah,KALIMANTAN BARAT,Kalimantan,4.49,6.503208276606629,Di bawah nilai dasar,,,,,,,,
+Sanggau,KALIMANTAN BARAT,Kalimantan,4.61,6.023509796962063,Di bawah nilai dasar,,,,,,,,
+Ketapang,KALIMANTAN BARAT,Kalimantan,8.44,6.304641230735067,Di bawah nilai dasar,,,,,,,,
+Sintang,KALIMANTAN BARAT,Kalimantan,7.93,7.086502111894438,Di bawah nilai dasar,,,,,,,,
+Kapuas Hulu,KALIMANTAN BARAT,Kalimantan,6.86,6.364870497361688,Di bawah nilai dasar,,,,,,,,
+Sekadau,KALIMANTAN BARAT,Kalimantan,5.61,6.969273100166376,Di bawah nilai dasar,,,,,,,,
+Melawi,KALIMANTAN BARAT,Kalimantan,10.51,8.585392351483708,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.1231325174168417,0.6664440127093935,0.10090121871347306,0.0,0.10952225116029186,0.0
+Kayong Utara,KALIMANTAN BARAT,Kalimantan,8.75,8.484487048908983,Profil campuran (noise),-1.0,0.8562444363658621,0.0,0.0,0.1437555636341378,0.0,0.0,0.0
+Kubu Raya,KALIMANTAN BARAT,Kalimantan,3.99,5.959696306971466,Di bawah nilai dasar,,,,,,,,
+Kota Pontianak,KALIMANTAN BARAT,Kalimantan,4.0,4.786360988174199,Di bawah nilai dasar,,,,,,,,
+Kota Singkawang,KALIMANTAN BARAT,Kalimantan,4.28,5.475299242057536,Di bawah nilai dasar,,,,,,,,
+Kotawaringin Barat,KALIMANTAN TENGAH,Kalimantan,4.27,5.497260477126649,Di bawah nilai dasar,,,,,,,,
+Kotawaringin Timur,KALIMANTAN TENGAH,Kalimantan,5.83,5.341152800807152,Di bawah nilai dasar,,,,,,,,
+Kapuas,KALIMANTAN TENGAH,Kalimantan,5.48,6.050068835368134,Di bawah nilai dasar,,,,,,,,
+Barito Selatan,KALIMANTAN TENGAH,Kalimantan,4.94,5.927616216543744,Di bawah nilai dasar,,,,,,,,
+Barito Utara,KALIMANTAN TENGAH,Kalimantan,5.52,5.696344489287662,Di bawah nilai dasar,,,,,,,,
+Sukamara,KALIMANTAN TENGAH,Kalimantan,4.02,5.321862035798739,Di bawah nilai dasar,,,,,,,,
+Lamandau,KALIMANTAN TENGAH,Kalimantan,3.33,5.5800412490150055,Di bawah nilai dasar,,,,,,,,
+Seruyan,KALIMANTAN TENGAH,Kalimantan,6.72,6.043766001751087,Di bawah nilai dasar,,,,,,,,
+Katingan,KALIMANTAN TENGAH,Kalimantan,5.3,5.355177248233509,Di bawah nilai dasar,,,,,,,,
+Pulang Pisau,KALIMANTAN TENGAH,Kalimantan,4.79,6.156824617823559,Di bawah nilai dasar,,,,,,,,
+Gunung Mas,KALIMANTAN TENGAH,Kalimantan,5.48,5.776863003069194,Di bawah nilai dasar,,,,,,,,
+Barito Timur,KALIMANTAN TENGAH,Kalimantan,6.1,7.0011943422447285,Di bawah nilai dasar,,,,,,,,
+Murung Raya,KALIMANTAN TENGAH,Kalimantan,6.19,6.235237449168056,Di bawah nilai dasar,,,,,,,,
+Kota Palangka Raya,KALIMANTAN TENGAH,Kalimantan,3.62,4.712790794000747,Di bawah nilai dasar,,,,,,,,
+Tanah Laut,KALIMANTAN SELATAN,Kalimantan,3.0,5.302521123889296,Di bawah nilai dasar,,,,,,,,
+Kota Baru,KALIMANTAN SELATAN,Kalimantan,4.39,5.911179491502075,Di bawah nilai dasar,,,,,,,,
+Banjar,KALIMANTAN SELATAN,Kalimantan,2.74,6.597662888468514,Di bawah nilai dasar,,,,,,,,
+Barito Kuala,KALIMANTAN SELATAN,Kalimantan,4.31,7.440077706455448,Di bawah nilai dasar,,,,,,,,
+Tapin,KALIMANTAN SELATAN,Kalimantan,2.91,5.025083144673952,Di bawah nilai dasar,,,,,,,,
+Hulu Sungai Selatan,KALIMANTAN SELATAN,Kalimantan,3.12,6.53480779039588,Di bawah nilai dasar,,,,,,,,
+Hulu Sungai Tengah,KALIMANTAN SELATAN,Kalimantan,5.03,6.999229848610247,Di bawah nilai dasar,,,,,,,,
+Hulu Sungai Utara,KALIMANTAN SELATAN,Kalimantan,4.81,8.081492556009088,Di bawah nilai dasar,,,,,,,,
+Tabalong,KALIMANTAN SELATAN,Kalimantan,4.67,5.373735117978856,Di bawah nilai dasar,,,,,,,,
+Tanah Bumbu,KALIMANTAN SELATAN,Kalimantan,3.13,5.649493322546332,Di bawah nilai dasar,,,,,,,,
+Balangan,KALIMANTAN SELATAN,Kalimantan,4.64,6.000294596060832,Di bawah nilai dasar,,,,,,,,
+Kota Banjarmasin,KALIMANTAN SELATAN,Kalimantan,4.52,5.158979700079044,Di bawah nilai dasar,,,,,,,,
+Kota Banjar Baru,KALIMANTAN SELATAN,Kalimantan,3.44,5.237945044766753,Di bawah nilai dasar,,,,,,,,
+Paser,KALIMANTAN TIMUR,Kalimantan,8.13,6.7349156529766265,Di bawah nilai dasar,,,,,,,,
+Kutai Barat,KALIMANTAN TIMUR,Kalimantan,8.72,6.321648381253393,Di bawah nilai dasar,,,,,,,,
+Kutai Kartanegara,KALIMANTAN TIMUR,Kalimantan,6.72,6.249675981953206,Di bawah nilai dasar,,,,,,,,
+Kutai Timur,KALIMANTAN TIMUR,Kalimantan,8.07,6.479938603911992,Di bawah nilai dasar,,,,,,,,
+Berau,KALIMANTAN TIMUR,Kalimantan,4.44,6.099035377791425,Di bawah nilai dasar,,,,,,,,
+Penajam Paser Utara,KALIMANTAN TIMUR,Kalimantan,5.78,5.549511790852772,Di bawah nilai dasar,,,,,,,,
+Mahakam Ulu,KALIMANTAN TIMUR,Kalimantan,10.09,7.019867794043908,Di bawah nilai dasar,,,,,,,,
+Kota Balikpapan,KALIMANTAN TIMUR,Kalimantan,1.97,4.02724990383055,Di bawah nilai dasar,,,,,,,,
+Kota Samarinda,KALIMANTAN TIMUR,Kalimantan,3.45,4.7746802452211865,Di bawah nilai dasar,,,,,,,,
+Kota Bontang,KALIMANTAN TIMUR,Kalimantan,3.21,4.459416824084787,Di bawah nilai dasar,,,,,,,,
+Malinau,KALIMANTAN UTARA,Kalimantan,5.56,6.360798838878413,Di bawah nilai dasar,,,,,,,,
+Bulungan,KALIMANTAN UTARA,Kalimantan,7.26,6.135993834346193,Di bawah nilai dasar,,,,,,,,
+Tana Tidung,KALIMANTAN UTARA,Kalimantan,4.56,5.898968575109529,Di bawah nilai dasar,,,,,,,,
+Nunukan,KALIMANTAN UTARA,Kalimantan,5.27,7.047838863067764,Di bawah nilai dasar,,,,,,,,
+Kota Tarakan,KALIMANTAN UTARA,Kalimantan,5.03,5.548348371807073,Di bawah nilai dasar,,,,,,,,
+Bolaang Mongondow,SULAWESI UTARA,Sulawesi,6.98,9.17081372318987,Di bawah nilai dasar,,,,,,,,
+Minahasa,SULAWESI UTARA,Sulawesi,5.88,6.638444639483562,Di bawah nilai dasar,,,,,,,,
+Kepulauan Sangihe,SULAWESI UTARA,Sulawesi,10.91,9.596593947957109,Di bawah nilai dasar,,,,,,,,
+Kepulauan Talaud,SULAWESI UTARA,Sulawesi,8.34,9.616949630197956,Di bawah nilai dasar,,,,,,,,
+Minahasa Selatan,SULAWESI UTARA,Sulawesi,8.26,8.142526855611333,Di bawah nilai dasar,,,,,,,,
+Minahasa Utara,SULAWESI UTARA,Sulawesi,6.05,6.888556610384324,Di bawah nilai dasar,,,,,,,,
+Bolaang Mongondow Utara,SULAWESI UTARA,Sulawesi,7.15,8.919276407308345,Di bawah nilai dasar,,,,,,,,
+Siau Tagulandang Biaro,SULAWESI UTARA,Sulawesi,8.32,9.154324046562866,Di bawah nilai dasar,,,,,,,,
+Minahasa Tenggara,SULAWESI UTARA,Sulawesi,10.31,8.79600520849044,Di bawah nilai dasar,,,,,,,,
+Bolaang Mongondow Selatan,SULAWESI UTARA,Sulawesi,10.52,12.101845026514448,Dominan kesehatan (UHH),0.0,0.0,0.060262767611115334,0.020000973697081807,0.038100796993042876,0.0,0.0,0.8816354616987601
+Bolaang Mongondow Timur,SULAWESI UTARA,Sulawesi,5.32,8.557473906401336,Di bawah nilai dasar,,,,,,,,
+Kota Manado,SULAWESI UTARA,Sulawesi,4.99,5.4694026914942375,Di bawah nilai dasar,,,,,,,,
+Kota Bitung,SULAWESI UTARA,Sulawesi,5.81,6.986926385615446,Di bawah nilai dasar,,,,,,,,
+Kota Tomohon,SULAWESI UTARA,Sulawesi,4.86,6.201520508654144,Di bawah nilai dasar,,,,,,,,
+Kota Kotamobagu,SULAWESI UTARA,Sulawesi,5.14,7.122117995217538,Di bawah nilai dasar,,,,,,,,
+Banggai Kepulauan,SULAWESI TENGAH,Sulawesi,11.49,14.414904544198524,Dominan kesehatan (UHH),0.0,0.0,0.008491166726130976,0.0,0.0,0.0,0.0,0.991508833273869
+Banggai,SULAWESI TENGAH,Sulawesi,6.23,8.26094161610214,Di bawah nilai dasar,,,,,,,,
+Morowali,SULAWESI TENGAH,Sulawesi,10.38,12.001163865902708,Dominan kesehatan (UHH),0.0,0.0,0.049296731768476515,0.0,0.17985587178274354,0.0,0.01919277608571141,0.7516546203630685
+Poso,SULAWESI TENGAH,Sulawesi,12.9,10.607986596789582,Profil campuran (noise),-1.0,0.009312591631318314,0.3374717131224358,0.0,0.38991209988691705,0.023663773248278317,0.23963982211105056,0.0
+Donggala,SULAWESI TENGAH,Sulawesi,14.66,13.002016664607892,Dominan kesehatan (UHH),0.0,0.0,0.04573038947707464,0.0,0.14181662494314728,0.04429387561152491,0.028981757877067593,0.7391773520911855
+Toli-Toli,SULAWESI TENGAH,Sulawesi,12.2,12.119184451161304,Dominan kesehatan (UHH),0.0,0.0,0.057444819968890996,0.0,0.06960915491795272,0.01349364133754618,0.0058611905532415685,0.8535911932223685
+Buol,SULAWESI TENGAH,Sulawesi,12.48,11.496804600117231,Dominan kesehatan (UHH),0.0,0.0,0.05731601447274898,0.0,0.13659889955511956,0.0,0.0,0.8060850859721315
+Parigi Moutong,SULAWESI TENGAH,Sulawesi,13.51,14.586223051686767,Dominan kesehatan (UHH),0.0,0.0,0.017402222084347944,0.0,0.0,0.0,0.0,0.9825977779156521
+Tojo Una-Una,SULAWESI TENGAH,Sulawesi,14.67,13.088611792453904,Dominan kesehatan (UHH),0.0,0.0,0.05649766942875062,0.023371901651843163,0.06955596450351176,0.012165043030290819,0.045766863997524145,0.7926425573880795
+Sigi,SULAWESI TENGAH,Sulawesi,10.47,11.278587512597907,Dominan kesehatan (UHH),0.0,0.0,0.05335396357084698,0.0,0.08508906065467514,0.0,0.0,0.8615569757744779
+Banggai Laut,SULAWESI TENGAH,Sulawesi,12.71,12.536353796255494,Dominan kesehatan (UHH),0.0,0.0,0.0,0.027796464899959003,0.15199440557496643,0.0,0.0,0.8202091295250744
+Morowali Utara,SULAWESI TENGAH,Sulawesi,10.38,9.00717260303379,Di bawah nilai dasar,,,,,,,,
+Kota Palu,SULAWESI TENGAH,Sulawesi,5.26,6.257668426672228,Di bawah nilai dasar,,,,,,,,
+Kepulauan Selayar,SULAWESI SELATAN,Sulawesi,10.61,9.297308052402682,Di bawah nilai dasar,,,,,,,,
+Bulukumba,SULAWESI SELATAN,Sulawesi,6.06,8.813357176680013,Di bawah nilai dasar,,,,,,,,
+Bantaeng,SULAWESI SELATAN,Sulawesi,7.68,8.995927731778693,Di bawah nilai dasar,,,,,,,,
+Jeneponto,SULAWESI SELATAN,Sulawesi,11.42,10.981022726179043,Profil campuran (noise),-1.0,0.3602253503807688,0.12488727008520766,0.32391726358914524,0.16953831042562473,0.0,0.02143180551925366,0.0
+Takalar,SULAWESI SELATAN,Sulawesi,7.27,8.94520610388293,Di bawah nilai dasar,,,,,,,,
+Gowa,SULAWESI SELATAN,Sulawesi,6.64,8.369699180860277,Di bawah nilai dasar,,,,,,,,
+Sinjai,SULAWESI SELATAN,Sulawesi,7.41,9.23143832004181,Di bawah nilai dasar,,,,,,,,
+Maros,SULAWESI SELATAN,Sulawesi,8.9,7.633475634491351,Di bawah nilai dasar,,,,,,,,
+Pangkajene Dan Kepulauan,SULAWESI SELATAN,Sulawesi,11.6,8.898457419297822,Di bawah nilai dasar,,,,,,,,
+Barru,SULAWESI SELATAN,Sulawesi,8.0,8.654507571238824,Di bawah nilai dasar,,,,,,,,
+Bone,SULAWESI SELATAN,Sulawesi,9.13,8.919120503914588,Di bawah nilai dasar,,,,,,,,
+Soppeng,SULAWESI SELATAN,Sulawesi,6.65,7.594784435287362,Di bawah nilai dasar,,,,,,,,
+Wajo,SULAWESI SELATAN,Sulawesi,5.86,7.951961360454851,Di bawah nilai dasar,,,,,,,,
+Sidenreng Rappang,SULAWESI SELATAN,Sulawesi,4.91,7.010584425440399,Di bawah nilai dasar,,,,,,,,
+Pinrang,SULAWESI SELATAN,Sulawesi,8.38,8.440223454192013,Di bawah nilai dasar,,,,,,,,
+Enrekang,SULAWESI SELATAN,Sulawesi,10.73,9.623142681205149,Di bawah nilai dasar,,,,,,,,
+Luwu,SULAWESI SELATAN,Sulawesi,10.97,9.04110445845405,Di bawah nilai dasar,,,,,,,,
+Tana Toraja,SULAWESI SELATAN,Sulawesi,10.54,10.329162736259793,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.06427381649898666,0.5375238327394148,0.26338526366514076,0.0,0.1348170870964577,0.0
+Luwu Utara,SULAWESI SELATAN,Sulawesi,10.74,9.182658836061742,Di bawah nilai dasar,,,,,,,,
+Luwu Timur,SULAWESI SELATAN,Sulawesi,5.79,7.777753635768215,Di bawah nilai dasar,,,,,,,,
+Toraja Utara,SULAWESI SELATAN,Sulawesi,10.05,9.564754648319315,Di bawah nilai dasar,,,,,,,,
+Kota Makassar,SULAWESI SELATAN,Sulawesi,4.43,4.932031806605707,Di bawah nilai dasar,,,,,,,,
+Kota Parepare,SULAWESI SELATAN,Sulawesi,4.44,5.372969285712569,Di bawah nilai dasar,,,,,,,,
+Kota Palopo,SULAWESI SELATAN,Sulawesi,7.18,7.006228366789296,Di bawah nilai dasar,,,,,,,,
+Buton,SULAWESI TENGGARA,Sulawesi,13.46,13.128285227549078,Dominan kesehatan (UHH),0.0,0.0,0.021826406214778823,0.05050438195373072,0.10537710130206636,0.0,0.03940843886770673,0.7828836716617174
+Muna,SULAWESI TENGGARA,Sulawesi,12.4,12.33125950950208,Dominan kesehatan (UHH),0.0,0.0,0.0,0.07147550259311505,0.08451737823739386,0.0,0.04982977260286226,0.7941773465666289
+Konawe,SULAWESI TENGGARA,Sulawesi,12.78,9.836899275625052,Di bawah nilai dasar,,,,,,,,
+Kolaka,SULAWESI TENGGARA,Sulawesi,10.19,8.672523345754124,Di bawah nilai dasar,,,,,,,,
+Konawe Selatan,SULAWESI TENGGARA,Sulawesi,11.18,11.290250388124806,Dominan kesehatan (UHH),0.0,0.0,0.0703104955117434,0.0,0.28303143235757877,0.0,0.14797352621603813,0.4986845459146397
+Bombana,SULAWESI TENGGARA,Sulawesi,10.14,11.892474440386612,Dominan kesehatan (UHH),0.0,0.0,0.028076740222459817,0.0,0.15944591432580177,0.0,0.04094733417939621,0.7715300112723422
+Wakatobi,SULAWESI TENGGARA,Sulawesi,13.4,12.317588068134274,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.08757128685725536,0.0,0.0,0.9124287131427448
+Kolaka Utara,SULAWESI TENGGARA,Sulawesi,12.94,11.747362403054751,Dominan kesehatan (UHH),0.0,0.0,0.013706120224247356,0.0,0.14402531500203175,0.0,0.0825953899110027,0.7596731748627182
+Buton Utara,SULAWESI TENGGARA,Sulawesi,13.22,12.0900123655388,Dominan kesehatan (UHH),0.0,0.0,0.03846080770100946,0.0,0.08411866558400863,0.0,0.07218480159736812,0.8052357251176138
+Konawe Utara,SULAWESI TENGGARA,Sulawesi,11.89,11.566860607736588,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.13271702025664328,0.0,0.0,0.8672829797433568
+Kolaka Timur,SULAWESI TENGGARA,Sulawesi,12.57,10.906652710978538,Profil campuran (noise),-1.0,0.0,0.2515460714446099,0.1725932264321543,0.46116361510759935,0.0,0.11469708701563648,0.0
+Konawe Kepulauan,SULAWESI TENGGARA,Sulawesi,14.42,15.042889604676695,Dominan kesehatan (UHH),0.0,0.0,0.0139725357125028,0.0,0.0,0.0,0.007630819280032085,0.978396645007465
+Muna Barat,SULAWESI TENGGARA,Sulawesi,12.83,12.722988677317687,Dominan kesehatan (UHH),0.0,0.0,0.0528492209016822,0.08316210789940824,0.08657298698070606,0.0,0.052745749824160075,0.7246699343940435
+Buton Tengah,SULAWESI TENGGARA,Sulawesi,13.4,14.986761830581274,Dominan kesehatan (UHH),0.0,0.11232644347209976,0.024846720538399314,0.2904941844150935,0.05373493031971739,0.0,0.010232368687149156,0.5083653525675409
+Buton Selatan,SULAWESI TENGGARA,Sulawesi,13.64,15.069298421663795,Dominan kesehatan (UHH),0.0,0.0,0.02472694939755155,0.015560282184157085,0.0,0.0,0.0,0.9597127684182913
+Kota Kendari,SULAWESI TENGGARA,Sulawesi,4.18,5.850021962289653,Di bawah nilai dasar,,,,,,,,
+Kota Baubau,SULAWESI TENGGARA,Sulawesi,6.83,6.259403876691191,Di bawah nilai dasar,,,,,,,,
+Boalemo,GORONTALO,Sulawesi,16.37,14.090346864669698,Dominan kesehatan (UHH),0.0,0.15614967028798135,0.04112198272211446,0.011415101962802826,0.13615629237980356,0.004942018871181019,0.045223035989021235,0.6049918977870955
+Gorontalo,GORONTALO,Sulawesi,14.89,13.57145212364791,Dominan kesehatan (UHH),0.0,0.0,0.03380497573512357,0.05816425869329594,0.061968340473250394,0.0,0.05319128486016464,0.7928711402381655
+Pohuwato,GORONTALO,Sulawesi,15.24,15.710649154099295,Dominan kesehatan (UHH),0.0,0.0,0.02402749747959535,0.0,0.0,0.0,0.011191734785036014,0.9647807677353686
+Bone Bolango,GORONTALO,Sulawesi,13.16,12.913913027144,Dominan kesehatan (UHH),0.0,0.0,0.0,0.12131357478754248,0.0737709351066452,0.0,0.029225522678868913,0.7756899674269433
+Gorontalo Utara,GORONTALO,Sulawesi,15.89,16.61449593663322,Dominan kesehatan (UHH),0.0,0.08232540294474827,0.010742337596108851,0.022580368491600843,0.0,0.0,0.0,0.884351890967542
+Kota Gorontalo,GORONTALO,Sulawesi,5.31,5.868496850175251,Di bawah nilai dasar,,,,,,,,
+Majene,SULAWESI BARAT,Sulawesi,12.98,13.274605895896894,Dominan kesehatan (UHH),0.0,0.0,0.0,0.13266076583746989,0.04639262763192961,0.0,0.039527085995121315,0.7814195205354791
+Polewali Mandar,SULAWESI BARAT,Sulawesi,14.02,13.157947584199713,Dominan kesehatan (UHH),0.0,0.03203903918491724,0.03061858998218147,0.14467547240518325,0.0890643388413793,0.0,0.0,0.7036025595863388
+Mamasa,SULAWESI BARAT,Sulawesi,13.66,13.967951856424888,Dominan output ekonomi (PDRB per kapita),1.0,0.0,0.06875168144297683,0.7832542234289772,0.07779039252878563,0.0009264736888098461,0.04779105210833205,0.021486176802118378
+Mamuju,SULAWESI BARAT,Sulawesi,6.99,8.758060153132469,Di bawah nilai dasar,,,,,,,,
+Mamuju Utara,SULAWESI BARAT,Sulawesi,4.96,10.422602099925786,Dominan kesehatan (UHH),0.0,0.0,0.02062436743528087,0.0,0.08316998172070482,0.0,0.0,0.8962056508440144
+Mamuju Tengah,SULAWESI BARAT,Sulawesi,7.22,13.233360839469164,Dominan kesehatan (UHH),0.0,0.0,0.0,0.019790402344005933,0.0,0.0,0.0,0.980209597655994
+Maluku Tenggara Barat,MALUKU,Maluku dan Papua,23.38,20.18837040920041,Dominan kesehatan (UHH),0.0,0.0,0.0,0.1036166156167145,0.12026705674086931,0.0,0.0,0.7761163276424161
+Maluku Tenggara,MALUKU,Maluku dan Papua,21.16,17.867539307143375,Dominan kesehatan (UHH),0.0,0.07032993942261297,0.05532962496699732,0.11011734463793438,0.14022179822054176,0.0,0.0,0.6240012927519136
+Maluku Tengah,MALUKU,Maluku dan Papua,16.71,17.56053292731963,Dominan kesehatan (UHH),0.0,0.010517514447061444,0.023994726427438485,0.26980386396075506,0.1583025065605484,0.0,0.0,0.5373813886041966
+Buru,MALUKU,Maluku dan Papua,15.11,16.697753327442864,Dominan kesehatan (UHH),0.0,0.0,0.0,0.2699849031523106,0.04130017552132432,0.0,0.0,0.6887149213263649
+Kepulauan Aru,MALUKU,Maluku dan Papua,23.1,19.053582449040647,Dominan kesehatan (UHH),0.0,0.0,0.02353757604321954,0.008792793808155038,0.0,0.32542514630508795,0.0,0.6422444838435374
+Seram Bagian Barat,MALUKU,Maluku dan Papua,21.85,17.250677648432713,Dominan kesehatan (UHH),0.0,0.0,0.0,0.5646672392479908,0.09370119535171766,0.0,0.0,0.34163156540029166
+Seram Bagian Timur,MALUKU,Maluku dan Papua,20.9,18.978906745572576,Dominan kesehatan (UHH),0.0,0.0,0.005661959446764516,0.2051765607936465,0.0,0.0,0.03161949678800946,0.7575419829715796
+Maluku Barat Daya,MALUKU,Maluku dan Papua,27.65,20.78852623452746,Dominan kesehatan (UHH),0.0,0.0,0.02484846651542287,0.023046270437835095,0.06269919509550625,0.0,0.0,0.8894060679512358
+Buru Selatan,MALUKU,Maluku dan Papua,14.84,16.93835698262226,Dominan kesehatan (UHH),0.0,0.0,0.02799214938312369,0.2942548309694878,0.0087645522212237,0.0,0.0,0.6689884674261648
+Kota Ambon,MALUKU,Maluku dan Papua,4.34,8.805955898235036,Di bawah nilai dasar,,,,,,,,
+Kota Tual,MALUKU,Maluku dan Papua,19.39,14.807884763806472,Dominan kesehatan (UHH),0.0,0.0,0.03962416233656281,0.42679999715672523,0.215458365836554,0.016954205014349123,0.056775391250239705,0.24438787840556914
+Halmahera Barat,MALUKU UTARA,Maluku dan Papua,7.9,13.798167120479564,Dominan kesehatan (UHH),0.0,0.0,0.0,0.5358430309989172,0.006653011542271235,0.0,0.0,0.45750395745881167
+Halmahera Tengah,MALUKU UTARA,Maluku dan Papua,9.16,13.975483301650328,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.18441498064464779,0.0,0.0,0.8155850193553522
+Kepulauan Sula,MALUKU UTARA,Maluku dan Papua,7.65,17.13561122255086,Dominan kesehatan (UHH),0.0,0.0,0.0003524112559879818,0.007305664773278004,0.0,0.0,0.0,0.9923419239707341
+Halmahera Selatan,MALUKU UTARA,Maluku dan Papua,4.81,13.441585655219676,Dominan kesehatan (UHH),0.0,0.0,0.017688298297803558,0.0,0.18250850882569095,0.0,0.0,0.7998031928765056
+Halmahera Utara,MALUKU UTARA,Maluku dan Papua,4.35,11.049908194721656,Di bawah nilai dasar,,,,,,,,
+Halmahera Timur,MALUKU UTARA,Maluku dan Papua,10.54,11.909882053049008,Di bawah nilai dasar,,,,,,,,
+Pulau Morotai,MALUKU UTARA,Maluku dan Papua,4.49,12.991939722762472,Profil campuran (noise),-1.0,0.0,0.0,0.5426261141952999,0.0,0.0,0.0,0.4573738858047002
+Pulau Taliabu,MALUKU UTARA,Maluku dan Papua,6.63,16.21940203280542,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+Kota Ternate,MALUKU UTARA,Maluku dan Papua,3.34,7.700752735420183,Di bawah nilai dasar,,,,,,,,
+Kota Tidore Kepulauan,MALUKU UTARA,Maluku dan Papua,6.54,11.645603945334392,Di bawah nilai dasar,,,,,,,,
+Fakfak,PAPUA BARAT,Maluku dan Papua,19.86,15.190113493148438,Dominan kesehatan (UHH),0.0,0.0,0.0800064092643586,0.0,0.1827730506360161,0.0,0.0,0.7372205400996252
+Kaimana,PAPUA BARAT,Maluku dan Papua,13.83,20.940308691265734,Dominan kesehatan (UHH),0.0,0.0,0.002985313636697154,0.0,0.1303281314970229,0.0,0.0,0.8666865548662798
+Teluk Wondama,PAPUA BARAT,Maluku dan Papua,27.57,24.94110815734752,Dominan kesehatan (UHH),0.0,0.06309482840061616,0.006771673930009532,0.011396075670130415,0.052076265574422104,0.019663136324875128,0.10389049802258328,0.7431075220773633
+Teluk Bintuni,PAPUA BARAT,Maluku dan Papua,25.34,19.244595109321832,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.011866601490033407,0.0,0.005093501938652664,0.9830398965713139
+Manokwari,PAPUA BARAT,Maluku dan Papua,17.38,12.15195577512386,Di bawah nilai dasar,,,,,,,,
+Manokwari Selatan,PAPUA BARAT,Maluku dan Papua,26.52,22.992166007708796,Dominan kesehatan (UHH),0.0,0.11181323817966345,0.021733026625179886,0.15539020470330323,0.0,0.0,0.037478846106727984,0.6735846843851254
+Pegunungan Arfak,PAPUA BARAT,Maluku dan Papua,30.88,29.07520968283392,Dominan kesehatan (UHH),0.0,0.23948574218590896,0.014042679751258854,0.20070080115077796,0.05123520767210707,0.006890247582626996,0.02544839344862552,0.4621969282086946
+Raja Ampat,PAPUA BARAT DAYA,Maluku dan Papua,16.57,17.42459738174125,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+Sorong,PAPUA BARAT DAYA,Maluku dan Papua,25.1,20.505945938328708,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.12846861524195688,0.0,0.0,0.8715313847580431
+Sorong Selatan,PAPUA BARAT DAYA,Maluku dan Papua,17.66,22.276032204046285,Dominan kesehatan (UHH),0.0,0.0,0.005032717269082894,0.005639581750386854,0.08772563862482417,0.03754028859437237,0.05729013645810871,0.806771637303225
+Maybrat,PAPUA BARAT DAYA,Maluku dan Papua,29.0,26.05562454951055,Dominan kesehatan (UHH),0.0,0.04248982173994433,0.0,0.19514299488756667,0.0746098018612098,0.0,0.08114589449250283,0.6066114870187763
+Tambrauw,PAPUA BARAT DAYA,Maluku dan Papua,28.94,27.93377088532566,Dominan kesehatan (UHH),0.0,0.23331432673902064,0.00986261425941089,0.21583934684616934,0.03519837095543191,0.0,0.04375298362969832,0.462032357570269
+Kota Sorong,PAPUA BARAT DAYA,Maluku dan Papua,13.55,10.531663598204908,Di bawah nilai dasar,,,,,,,,
+Jayapura,PAPUA,Maluku dan Papua,13.03,16.463418099122535,Dominan kesehatan (UHH),0.0,0.0,0.0560939584400814,0.0,0.1829614919362851,0.0,0.04341569513309184,0.7175288544905417
+Kepulauan Yapen,PAPUA,Maluku dan Papua,28.0,19.58543366661157,Dominan kesehatan (UHH),0.0,0.039736958547235704,0.05473065373481523,0.07985557912406972,0.18035846671896885,0.013331260709165904,0.04630582563793981,0.5856812555278047
+Biak Numfor,PAPUA,Maluku dan Papua,25.73,18.290663801482147,Dominan kesehatan (UHH),0.0,0.0,0.060863253117267924,0.086447152135309,0.1641664440980592,0.0,0.01440713532284496,0.674116015326519
+Sarmi,PAPUA,Maluku dan Papua,15.17,20.37568329244461,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.05972292328735402,0.0,0.0,0.9402770767126459
+Keerom,PAPUA,Maluku dan Papua,17.76,19.81975707565615,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.03213041253710723,0.0,0.0536231658157918,0.9142464216471009
+Waropen,PAPUA,Maluku dan Papua,32.6,22.935977191855887,Dominan kesehatan (UHH),0.0,0.0,0.01156549307033782,0.0,0.08219747980942994,0.0,0.009116788243354733,0.8971202388768775
+Supiori,PAPUA,Maluku dan Papua,42.56,24.486658450540016,Dominan kesehatan (UHH),0.0,0.0,0.010181171013557637,0.0034296542707115173,0.1206435201748832,0.0,0.055336654433448,0.8104090001073996
+Mamberamo Raya,PAPUA,Maluku dan Papua,35.09,28.056611058408016,Dominan kesehatan (UHH),0.0,0.09656031993474805,0.013566217108331204,0.0,0.07328711325215244,0.16833983502749067,0.03160552772115668,0.616640986956121
+Kota Jayapura,PAPUA,Maluku dan Papua,12.03,10.400368802091725,Di bawah nilai dasar,,,,,,,,
+Merauke,PAPUA SELATAN,Maluku dan Papua,11.31,14.449963047483852,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.24758365752606562,0.0,0.04260953373935579,0.7098068087345786
+Boven Digoel,PAPUA SELATAN,Maluku dan Papua,21.96,22.39619738932612,Dominan kesehatan (UHH),0.0,0.0,0.0,0.0,0.07240855082892529,0.0,0.04178010150758179,0.885811347663493
+Mappi,PAPUA SELATAN,Maluku dan Papua,28.46,27.219402245298475,Dominan kesehatan (UHH),0.0,0.060609294156972505,0.0,0.006630984124608523,0.07376413365026814,0.14911936567498765,0.07910162820519334,0.6307745941879698
+Asmat,PAPUA SELATAN,Maluku dan Papua,28.47,28.733230648948435,Dominan kesehatan (UHH),0.0,0.24686516736075934,0.01178132785478919,0.040114661937181245,0.053140117730966434,0.15769536049761992,0.0,0.4904033646186839
+Mimika,PAPUA TENGAH,Maluku dan Papua,13.7,11.521022597307669,Di bawah nilai dasar,,,,,,,,
+Dogiyai,PAPUA TENGAH,Maluku dan Papua,29.34,30.58433298317607,Dominan kesehatan (UHH),0.0,0.22587014446046808,0.009486477609427783,0.181809248197456,0.014405612868860126,0.13871312235758806,0.019639193591036552,0.4100762009151634
+Deiyai,PAPUA TENGAH,Maluku dan Papua,37.29,31.6144623234776,Dominan kesehatan (UHH),0.0,0.23287464505664734,0.0028105495387167182,0.1665977566539961,0.04529342119586227,0.1419072178074149,0.0,0.4105164097473627
+Nabire,PAPUA TENGAH,Maluku dan Papua,22.65,19.155089040227104,Dominan kesehatan (UHH),0.0,0.0,0.004203286701887703,0.0,0.0455203031440117,0.0,0.016500615302476873,0.9337757948516237
+Paniai,PAPUA TENGAH,Maluku dan Papua,36.31,28.49461029157575,Dominan kesehatan (UHH),0.0,0.2736179551331398,0.0,0.11581650703911416,0.0,0.15772513997194612,0.0,0.4528403978558
+Intan Jaya,PAPUA TENGAH,Maluku dan Papua,39.21,31.964065432544448,Dominan kesehatan (UHH),0.0,0.22684720247578985,0.0,0.17344680531429263,0.041157862667763605,0.12957701938460878,0.015387322321066554,0.41358378783647853
+Puncak,PAPUA TENGAH,Maluku dan Papua,36.94,31.79779148630549,Dominan kesehatan (UHH),0.0,0.2283031265721125,0.011657116515522042,0.16964846667317435,0.006972015095216332,0.13548865363999665,0.033081517570067075,0.4148491039339109
+Puncak Jaya,PAPUA TENGAH,Maluku dan Papua,35.46,31.62430075934728,Dominan kesehatan (UHH),0.0,0.22850074835608436,0.008792112306036283,0.1734344877076711,0.045787215090506296,0.13993200130278538,0.0035070355117503872,0.40004639972516626
+Nduga,PAPUA PEGUNUNGAN,Maluku dan Papua,32.89,31.76344776479552,Dominan kesehatan (UHH),0.0,0.2167000273867713,0.009409652326753356,0.16814810256817128,0.04327955630034217,0.1326984553582634,0.032471095726590786,0.39729311033310777
+Jayawijaya,PAPUA PEGUNUNGAN,Maluku dan Papua,29.08,27.187218595476303,Dominan kesehatan (UHH),0.0,0.2392881002874125,0.006582761996070942,0.0,0.01979692762402345,0.13635538486076015,0.052936149629771834,0.5450406756019612
+Lanny Jaya,PAPUA PEGUNUNGAN,Maluku dan Papua,31.59,31.64476257295033,Dominan kesehatan (UHH),0.0,0.21649550430370232,0.011276442765642698,0.16754823628850596,0.04447267381804217,0.1331145711977655,0.031231892097385812,0.3958606795289554
+Tolikara,PAPUA PEGUNUNGAN,Maluku dan Papua,28.75,31.507537640799157,Dominan kesehatan (UHH),0.0,0.22090803165861458,0.00834054117137056,0.16855260130382507,0.04011309325452991,0.13185643537282443,0.03140003890823762,0.3988292583305978
+Mamberamo Tengah,PAPUA PEGUNUNGAN,Maluku dan Papua,32.2,30.175951007076115,Dominan kesehatan (UHH),0.0,0.23929830312707834,0.011236400424005805,0.034389848439817676,0.053264870491884386,0.15563880677513336,0.04041686802050662,0.4657549027215739
+Yalimo,PAPUA PEGUNUNGAN,Maluku dan Papua,27.35,30.61149406302072,Dominan kesehatan (UHH),0.0,0.21878569736314138,0.012189986439052204,0.16402522336544026,0.03844191808047211,0.12210813530959856,0.031657167454164636,0.4127918719881308
+Yahukimo,PAPUA PEGUNUNGAN,Maluku dan Papua,30.61,31.518993863141624,Dominan kesehatan (UHH),0.0,0.21394433027504023,0.009544007878092724,0.16821796901708103,0.04339407477355599,0.1333965779593512,0.032284201926026976,0.3992188381708519
+Pegunungan Bintang,PAPUA PEGUNUNGAN,Maluku dan Papua,25.87,30.080266148000018,Dominan kesehatan (UHH),0.0,0.2493306754623358,0.010358522229286229,0.025564401411387938,0.05347446675785488,0.1597079003629555,0.022185126093905234,0.47937890768227426

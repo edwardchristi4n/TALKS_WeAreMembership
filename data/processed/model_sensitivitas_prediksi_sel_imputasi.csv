@@ -1,0 +1,31 @@
+tahun,kab_kota,var,skenario,nilai_fitur,p0_aktual,prediksi_p0
+2023,Tolikara,sanitasi_layak,knn_k5_dipakai,19.64,31.57,34.21
+2023,Mamberamo Tengah,sanitasi_layak,knn_k5_dipakai,18.71,35.42,33.4
+2023,Yalimo,sanitasi_layak,knn_k5_dipakai,24.59,30.97,33.94
+2023,Tolikara,sanitasi_layak,knn_k3,3.31,31.57,34.86
+2023,Mamberamo Tengah,sanitasi_layak,knn_k3,3.31,35.42,33.47
+2023,Yalimo,sanitasi_layak,knn_k3,13.45,30.97,34.17
+2023,Tolikara,sanitasi_layak,knn_k10,30.28,31.57,34.35
+2023,Mamberamo Tengah,sanitasi_layak,knn_k10,35.14,35.42,32.89
+2023,Yalimo,sanitasi_layak,knn_k10,26.3,30.97,34.2
+2023,Tolikara,sanitasi_layak,iteratif_bayesridge,21.58,31.57,34.1
+2023,Mamberamo Tengah,sanitasi_layak,iteratif_bayesridge,20.21,35.42,33.34
+2023,Yalimo,sanitasi_layak,iteratif_bayesridge,28.04,30.97,33.95
+2023,Tolikara,sanitasi_layak,median_provinsi,12.15,31.57,34.61
+2023,Mamberamo Tengah,sanitasi_layak,median_provinsi,12.15,35.42,33.21
+2023,Yalimo,sanitasi_layak,median_provinsi,12.15,30.97,34.43
+2023,Tolikara,sanitasi_layak,skenario_nihil_0,0.0,31.57,34.75
+2023,Mamberamo Tengah,sanitasi_layak,skenario_nihil_0,0.0,35.42,33.3
+2023,Yalimo,sanitasi_layak,skenario_nihil_0,0.0,30.97,34.56
+2025,Puncak,sanitasi_layak,knn_k5_dipakai,9.83,36.94,31.8
+2025,Lanny Jaya,air_minum_layak,knn_k5_dipakai,44.91,31.59,31.64
+2025,Puncak,sanitasi_layak,knn_k3,10.27,36.94,31.8
+2025,Lanny Jaya,air_minum_layak,knn_k3,35.89,31.59,31.66
+2025,Puncak,sanitasi_layak,knn_k10,25.39,36.94,31.57
+2025,Lanny Jaya,air_minum_layak,knn_k10,49.85,31.59,31.57
+2025,Puncak,sanitasi_layak,iteratif_bayesridge,22.14,36.94,31.76
+2025,Lanny Jaya,air_minum_layak,iteratif_bayesridge,53.4,31.59,31.8
+2025,Puncak,sanitasi_layak,median_provinsi,23.59,36.94,31.71
+2025,Lanny Jaya,air_minum_layak,median_provinsi,31.88,31.59,31.6
+2025,Puncak,sanitasi_layak,skenario_nihil_0,0.0,36.94,31.8
+2025,Lanny Jaya,air_minum_layak,skenario_nihil_0,0.0,31.59,31.66

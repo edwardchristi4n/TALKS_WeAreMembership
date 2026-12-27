@@ -1,0 +1,9 @@
+fitur,arah_hipotesis,alasan,rujukan,arah_bivariat_2025,searah_bivariat,tanggal_dikunci
+rls,negatif,Modal manusia meningkatkan produktivitas dan pendapatan,"Schultz (1961), Becker (1964)",-1.0,True,2026-12-14
+tpt,ambigu,"Pengangguran terbuka tinggi di perkotaan, sedangkan penduduk miskin banyak bekerja di sektor informal",Fields (2011),-1.0,,2026-12-14
+pdrb_per_kapita,negatif,"Kapasitas ekonomi wilayah, efeknya diduga melemah di wilayah ekstraktif","Ravallion (2001), Sachs dan Warner (2001)",-1.0,True,2026-12-14
+pangsa_sektor_primer,positif,Ketergantungan pada sektor berproduktivitas rendah,"Lewis (1954), Christiaensen dkk. (2011)",1.0,True,2026-12-14
+sanitasi_layak,negatif,Deprivasi layanan dasar,"Sen (1999), Alkire dan Foster (2011)",-1.0,True,2026-12-14
+air_minum_layak,negatif,Deprivasi layanan dasar,"Sen (1999), Alkire dan Foster (2011)",-1.0,True,2026-12-14
+uhh,negatif,Kesehatan sebagai modal manusia,Bloom dan Canning (2000),-1.0,True,2026-12-14
+kawasan,berbeda antar kawasan,Perangkap kemiskinan geografis,Jalan dan Ravallion (2002),,,2026-12-14

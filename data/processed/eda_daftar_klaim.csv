@@ -1,0 +1,10 @@
+klaim,bukti,terbukti,bagian
+P0 menceng ke kanan (kemencengan > 1),1.77,True,3
+"P0 berbeda antar kawasan (Kruskal Wallis p < 0,05)",lihat Bagian 3,True,3
+"Wilayah satu provinsi mirip (ICC P0 per provinsi > 0,5)",0.70,True,3
+Log menurunkan kemencengan PDRB per kapita di bawah 1,0.74,True,4
+Pearson turun lebih banyak dari Spearman tanpa wilayah ekstrem (fitur dengan |Pearson| > |Spearman|),"rls, sanitasi_layak, air_minum_layak, uhh",True,5
+TPT kota lebih tinggi dari kabupaten,5.71 vs 3.50,True,5
+P0 kota lebih rendah dari kabupaten,5.22 vs 10.05,True,5
+Tidak ada multikolinearitas serius (VIF < 5),2.33,True,6
+"Urutan P0 stabil antar tahun (rho > 0,9)",0.992,True,7

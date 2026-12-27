@@ -1,0 +1,129 @@
+{
+  "dibuat": "2026-12-21 10:48",
+  "model_terpilih": "random_forest",
+  "target": "p0",
+  "fitur_numerik": [
+    "rls",
+    "tpt",
+    "pdrb_per_kapita",
+    "pangsa_sektor_primer",
+    "sanitasi_layak",
+    "air_minum_layak",
+    "uhh"
+  ],
+  "fitur_kategori": [
+    "kawasan"
+  ],
+  "fitur_log": [
+    "pdrb_per_kapita"
+  ],
+  "skema_validasi": "5 lipatan per provinsi x 3 ulangan, nested GroupKFold(5)",
+  "random_state": 42,
+  "versi": {
+    "python": "3.13.18",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "xgboost": "3.4.1"
+  },
+  "model": {
+    "random_forest_2023": {
+      "berkas": "random_forest_2023.joblib",
+      "parameter": {
+        "model__max_features": 0.66,
+        "model__min_samples_leaf": 5
+      },
+      "fitur_setelah_prapemrosesan": [
+        "pdrb_per_kapita",
+        "rls",
+        "tpt",
+        "pangsa_sektor_primer",
+        "sanitasi_layak",
+        "air_minum_layak",
+        "uhh",
+        "kawasan_Jawa dan Bali",
+        "kawasan_Kalimantan",
+        "kawasan_Maluku dan Papua",
+        "kawasan_Nusa Tenggara",
+        "kawasan_Sulawesi",
+        "kawasan_Sumatera"
+      ],
+      "cv_rmse": 4.319,
+      "cv_mae": 3.365,
+      "cv_r2": 0.517,
+      "oof_r2_gabungan": 0.637
+    },
+    "linear_2023": {
+      "berkas": "linear_2023.joblib",
+      "parameter": {},
+      "fitur_setelah_prapemrosesan": [
+        "pdrb_per_kapita",
+        "rls",
+        "tpt",
+        "pangsa_sektor_primer",
+        "sanitasi_layak",
+        "air_minum_layak",
+        "uhh",
+        "kawasan_Jawa dan Bali",
+        "kawasan_Kalimantan",
+        "kawasan_Maluku dan Papua",
+        "kawasan_Nusa Tenggara",
+        "kawasan_Sulawesi",
+        "kawasan_Sumatera"
+      ],
+      "cv_rmse": 4.652,
+      "cv_mae": 3.586,
+      "cv_r2": 0.416,
+      "oof_r2_gabungan": 0.575
+    },
+    "random_forest_2025": {
+      "berkas": "random_forest_2025.joblib",
+      "parameter": {
+        "model__max_features": 0.33,
+        "model__min_samples_leaf": 5
+      },
+      "fitur_setelah_prapemrosesan": [
+        "pdrb_per_kapita",
+        "rls",
+        "tpt",
+        "pangsa_sektor_primer",
+        "sanitasi_layak",
+        "air_minum_layak",
+        "uhh",
+        "kawasan_Jawa dan Bali",
+        "kawasan_Kalimantan",
+        "kawasan_Maluku dan Papua",
+        "kawasan_Nusa Tenggara",
+        "kawasan_Sulawesi",
+        "kawasan_Sumatera"
+      ],
+      "cv_rmse": 4.167,
+      "cv_mae": 3.105,
+      "cv_r2": 0.512,
+      "oof_r2_gabungan": 0.629
+    },
+    "linear_2025": {
+      "berkas": "linear_2025.joblib",
+      "parameter": {},
+      "fitur_setelah_prapemrosesan": [
+        "pdrb_per_kapita",
+        "rls",
+        "tpt",
+        "pangsa_sektor_primer",
+        "sanitasi_layak",
+        "air_minum_layak",
+        "uhh",
+        "kawasan_Jawa dan Bali",
+        "kawasan_Kalimantan",
+        "kawasan_Maluku dan Papua",
+        "kawasan_Nusa Tenggara",
+        "kawasan_Sulawesi",
+        "kawasan_Sumatera"
+      ],
+      "cv_rmse": 4.422,
+      "cv_mae": 3.26,
+      "cv_r2": 0.427,
+      "oof_r2_gabungan": 0.582
+    }
+  }
+}

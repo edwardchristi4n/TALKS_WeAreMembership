@@ -1,0 +1,5 @@
+tahun,fitur,titik_patah,titik_bawah,titik_atas,perubahan_kemiringan,perubahan_bawah,perubahan_atas,rmse_cv_lurus,rmse_cv_patah,p_cv
+2023,uhh,72.293,70.347,74.13,1.441,0.521,2.223,4.652,4.577,0.076
+2023,pdrb_per_kapita,10.928,9.818,11.34,4.048,2.436,11.958,4.652,4.578,0.213
+2025,uhh,72.795,69.19,75.057,1.184,-1.396,2.055,4.422,4.37,0.183
+2025,pdrb_per_kapita,10.412,9.952,11.604,3.828,-1.817,10.793,4.422,4.41,0.84

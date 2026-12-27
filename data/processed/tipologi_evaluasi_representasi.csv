@@ -1,0 +1,4 @@
+representasi,n_wilayah,n_klaster,proporsi_noise,dbcv,klaster_terbesar_persen,eta2_p0,rata_p0_noise,rata_p0_klaster_terbesar,arah_campuran_persen
+SHAP bertanda,514,2,0.13,0.543,83.658,0.534,23.152,8.396,10.962
+proporsi mutlak,514,2,0.28,-0.04,66.732,0.015,11.753,9.981,25.135
+komposisi pendorong naik,175,2,0.171,0.303,61.714,0.142,13.084,19.435,0.0

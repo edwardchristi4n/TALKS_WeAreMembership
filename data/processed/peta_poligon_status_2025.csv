@@ -1,0 +1,498 @@
+poligon,NAME_1,NAME_2,TYPE_2,anggota,n_anggota,status_peta,ada_tertinggal
+0,Aceh,Aceh Barat,Kabupaten,Aceh Barat,1,campuran,0
+1,Aceh,Aceh Barat Daya,Kabupaten,Aceh Barat Daya,1,kesehatan,0
+2,Aceh,Aceh Besar,Kabupaten,Aceh Besar,1,di bawah nilai dasar,0
+3,Aceh,Aceh Jaya,Kabupaten,Aceh Jaya,1,kesehatan,0
+4,Aceh,Aceh Selatan,Kabupaten,Aceh Selatan,1,kesehatan,0
+5,Aceh,Aceh Singkil,Kabupaten,Aceh Singkil,1,kesehatan,0
+6,Aceh,Aceh Tamiang,Kabupaten,Aceh Tamiang,1,campuran,0
+7,Aceh,Aceh Tengah,Kabupaten,Aceh Tengah,1,campuran,0
+8,Aceh,Aceh Tenggara,Kabupaten,Aceh Tenggara,1,ekonomi,0
+9,Aceh,Aceh Timur,Kabupaten,Aceh Timur,1,campuran,0
+10,Aceh,Aceh Utara,Kabupaten,Aceh Utara,1,campuran,0
+11,Aceh,Banda Aceh,Kota,Kota Banda Aceh,1,di bawah nilai dasar,0
+12,Aceh,Bener Meriah,Kabupaten,Bener Meriah,1,campuran,0
+13,Aceh,Bireuen,Kabupaten,Bireuen,1,di bawah nilai dasar,0
+14,Aceh,Gayo Lues,Kabupaten,Gayo Lues,1,kesehatan,0
+15,Aceh,Langsa,Kota,Kota Langsa,1,di bawah nilai dasar,0
+16,Aceh,Lhokseumawe,Kota,Kota Lhokseumawe,1,di bawah nilai dasar,0
+17,Aceh,Nagan Raya,Kabupaten,Nagan Raya,1,di bawah nilai dasar,0
+18,Aceh,Pidie,Kabupaten,Pidie,1,kesehatan,0
+19,Aceh,Pidie Jaya,Kabupaten,Pidie Jaya,1,ekonomi,0
+20,Aceh,Sabang,Kota,Kota Sabang,1,di bawah nilai dasar,0
+21,Aceh,Simeulue,Kabupaten,Simeulue,1,kesehatan,0
+22,Aceh,Subulussalam,Kota,Kota Subulussalam,1,kesehatan,0
+23,Bali,Badung,Kabupaten,Badung,1,di bawah nilai dasar,0
+24,Bali,Bangli,Kabupaten,Bangli,1,di bawah nilai dasar,0
+25,Bali,Buleleng,Kabupaten,Buleleng,1,di bawah nilai dasar,0
+26,Bali,Denpasar,Kota,Kota Denpasar,1,di bawah nilai dasar,0
+27,Bali,Gianyar,Kabupaten,Gianyar,1,di bawah nilai dasar,0
+28,Bali,Jembrana,Kabupaten,Jembrana,1,di bawah nilai dasar,0
+29,Bali,Karangasem,Kabupaten,Karangasem,1,di bawah nilai dasar,0
+30,Bali,Klungkung,Kabupaten,Klungkung,1,di bawah nilai dasar,0
+31,Bali,Tabanan,Kabupaten,Tabanan,1,di bawah nilai dasar,0
+32,Bangka Belitung,Bangka,Kabupaten,Bangka,1,di bawah nilai dasar,0
+33,Bangka Belitung,Bangka Barat,Kabupaten,Bangka Barat,1,di bawah nilai dasar,0
+34,Bangka Belitung,Bangka Selatan,Kabupaten,Bangka Selatan,1,di bawah nilai dasar,0
+35,Bangka Belitung,Bangka Tengah,Kabupaten,Bangka Tengah,1,di bawah nilai dasar,0
+36,Bangka Belitung,Belitung,Kabupaten,Belitung,1,di bawah nilai dasar,0
+37,Bangka Belitung,Belitung Timur,Kabupaten,Belitung Timur,1,di bawah nilai dasar,0
+38,Bangka Belitung,Pangkalpinang,Kota,Kota Pangkal Pinang,1,di bawah nilai dasar,0
+39,Banten,Cilegon,Kota,Kota Cilegon,1,di bawah nilai dasar,0
+40,Banten,Kota Serang,Kota,Kota Serang,1,di bawah nilai dasar,0
+41,Banten,Kota Tangerang,Kota,Kota Tangerang,1,di bawah nilai dasar,0
+42,Banten,Lebak,Kabupaten,Lebak,1,ekonomi,0
+43,Banten,Pandeglang,Kabupaten,Pandeglang,1,di bawah nilai dasar,0
+44,Banten,Serang,Kabupaten,Serang,1,di bawah nilai dasar,0
+45,Banten,Tangerang,Kabupaten,Tangerang,1,di bawah nilai dasar,0
+46,Banten,Tangerang Selatan,Kota,Kota Tangerang Selatan,1,di bawah nilai dasar,0
+47,Bengkulu,Bengkulu,Kota,Kota Bengkulu,1,di bawah nilai dasar,0
+48,Bengkulu,Bengkulu Selatan,Kabupaten,Bengkulu Selatan,1,campuran,0
+49,Bengkulu,Bengkulu Tengah,Kabupaten,Bengkulu Tengah,1,di bawah nilai dasar,0
+50,Bengkulu,Bengkulu Utara,Kabupaten,Bengkulu Utara,1,di bawah nilai dasar,0
+51,Bengkulu,Kaur,Kabupaten,Kaur,1,campuran,0
+52,Bengkulu,Kepahiang,Kabupaten,Kepahiang,1,di bawah nilai dasar,0
+53,Bengkulu,Lebong,Kabupaten,Lebong,1,campuran,0
+54,Bengkulu,Mukomuko,Kabupaten,Mukomuko,1,di bawah nilai dasar,0
+55,Bengkulu,Rejang Lebong,Kabupaten,Rejang Lebong,1,campuran,0
+56,Bengkulu,Seluma,Kabupaten,Seluma,1,ekonomi,0
+57,Gorontalo,Boalemo,Kabupaten,Boalemo,1,kesehatan,0
+58,Gorontalo,Bone Bolango,Kabupaten,Bone Bolango,1,kesehatan,0
+59,Gorontalo,Gorontalo,Kabupaten,Gorontalo,1,kesehatan,0
+60,Gorontalo,Gorontalo Utara,Kabupaten,Gorontalo Utara,1,kesehatan,0
+61,Gorontalo,Kota Gorontalo,Kota,Kota Gorontalo,1,di bawah nilai dasar,0
+62,Gorontalo,Pohuwato,Kabupaten,Pohuwato,1,kesehatan,0
+63,Jakarta Raya,Jakarta Barat,Kota,Kota Jakarta Barat,1,di bawah nilai dasar,0
+64,Jakarta Raya,Jakarta Pusat,Kota,Kota Jakarta Pusat,1,di bawah nilai dasar,0
+65,Jakarta Raya,Jakarta Selatan,Kota,Kota Jakarta Selatan,1,di bawah nilai dasar,0
+66,Jakarta Raya,Jakarta Timur,Kota,Kota Jakarta Timur,1,di bawah nilai dasar,0
+67,Jakarta Raya,Jakarta Utara,Kota,Kota Jakarta Utara,1,di bawah nilai dasar,0
+68,Jakarta Raya,Kepulauan Seribu,Kabupaten,Kepulauan Seribu,1,di bawah nilai dasar,0
+69,Jambi,Batang Hari,Kabupaten,Batang Hari,1,di bawah nilai dasar,0
+70,Jambi,Bungo,Kabupaten,Bungo,1,di bawah nilai dasar,0
+71,Jambi,Jambi,Kota,Kota Jambi,1,di bawah nilai dasar,0
+72,Jambi,Kerinci,Kabupaten,Kerinci,1,di bawah nilai dasar,0
+73,Jambi,Merangin,Kabupaten,Merangin,1,di bawah nilai dasar,0
+74,Jambi,Muaro Jambi,Kabupaten,Muaro Jambi,1,di bawah nilai dasar,0
+75,Jambi,Sarolangun,Kabupaten,Sarolangun,1,di bawah nilai dasar,0
+76,Jambi,Sungai Penuh,Kota,Kota Sungai Penuh,1,di bawah nilai dasar,0
+77,Jambi,Tanjung Jabung B,Kabupaten,Tanjung Jabung Barat,1,di bawah nilai dasar,0
+78,Jambi,Tanjung Jabung T,Kabupaten,Tanjung Jabung Timur,1,di bawah nilai dasar,0
+79,Jambi,Tebo,Kabupaten,Tebo,1,di bawah nilai dasar,0
+80,Jawa Barat,Bandung,Kabupaten,Bandung,1,di bawah nilai dasar,0
+81,Jawa Barat,Bandung Barat,Kabupaten,Bandung Barat,1,di bawah nilai dasar,0
+82,Jawa Barat,Banjar,Kota,Kota Banjar,1,di bawah nilai dasar,0
+83,Jawa Barat,Bekasi,Kabupaten,Bekasi,1,di bawah nilai dasar,0
+84,Jawa Barat,Bogor,Kabupaten,Bogor,1,di bawah nilai dasar,0
+85,Jawa Barat,Ciamis,Kabupaten,"Ciamis, Pangandaran",2,di bawah nilai dasar,0
+86,Jawa Barat,Cianjur,Kabupaten,Cianjur,1,ekonomi,0
+87,Jawa Barat,Cimahi,Kota,Kota Cimahi,1,di bawah nilai dasar,0
+88,Jawa Barat,Cirebon,Kabupaten,Cirebon,1,di bawah nilai dasar,0
+89,Jawa Barat,Depok,Kota,Kota Depok,1,di bawah nilai dasar,0
+90,Jawa Barat,Garut,Kabupaten,Garut,1,di bawah nilai dasar,0
+91,Jawa Barat,Indramayu,Kabupaten,Indramayu,1,di bawah nilai dasar,0
+92,Jawa Barat,Karawang,Kabupaten,Karawang,1,di bawah nilai dasar,0
+93,Jawa Barat,Kota Bandung,Kota,Kota Bandung,1,di bawah nilai dasar,0
+94,Jawa Barat,Kota Bekasi,Kota,Kota Bekasi,1,di bawah nilai dasar,0
+95,Jawa Barat,Kota Bogor,Kota,Kota Bogor,1,di bawah nilai dasar,0
+96,Jawa Barat,Kota Cirebon,Kota,Kota Cirebon,1,di bawah nilai dasar,0
+97,Jawa Barat,Kota Sukabumi,Kota,Kota Sukabumi,1,di bawah nilai dasar,0
+98,Jawa Barat,Kota Tasikmalaya,Kota,Kota Tasikmalaya,1,di bawah nilai dasar,0
+99,Jawa Barat,Kuningan,Kabupaten,Kuningan,1,di bawah nilai dasar,0
+100,Jawa Barat,Majalengka,Kabupaten,Majalengka,1,di bawah nilai dasar,0
+101,Jawa Barat,Purwakarta,Kabupaten,Purwakarta,1,di bawah nilai dasar,0
+102,Jawa Barat,Subang,Kabupaten,Subang,1,di bawah nilai dasar,0
+103,Jawa Barat,Sukabumi,Kabupaten,Sukabumi,1,di bawah nilai dasar,0
+104,Jawa Barat,Sumedang,Kabupaten,Sumedang,1,di bawah nilai dasar,0
+105,Jawa Barat,Tasikmalaya,Kabupaten,Tasikmalaya,1,ekonomi,0
+106,Jawa Tengah,Banjarnegara,Kabupaten,Banjarnegara,1,ekonomi,0
+107,Jawa Tengah,Banyumas,Kabupaten,Banyumas,1,di bawah nilai dasar,0
+108,Jawa Tengah,Batang,Kabupaten,Batang,1,di bawah nilai dasar,0
+109,Jawa Tengah,Blora,Kabupaten,Blora,1,di bawah nilai dasar,0
+110,Jawa Tengah,Boyolali,Kabupaten,Boyolali,1,di bawah nilai dasar,0
+111,Jawa Tengah,Brebes,Kabupaten,Brebes,1,campuran,0
+112,Jawa Tengah,Cilacap,Kabupaten,Cilacap,1,di bawah nilai dasar,0
+113,Jawa Tengah,Demak,Kabupaten,Demak,1,di bawah nilai dasar,0
+114,Jawa Tengah,Grobogan,Kabupaten,Grobogan,1,ekonomi,0
+115,Jawa Tengah,Jepara,Kabupaten,Jepara,1,di bawah nilai dasar,0
+116,Jawa Tengah,Karanganyar,Kabupaten,Karanganyar,1,di bawah nilai dasar,0
+117,Jawa Tengah,Kebumen,Kabupaten,Kebumen,1,ekonomi,0
+118,Jawa Tengah,Kendal,Kabupaten,Kendal,1,di bawah nilai dasar,0
+119,Jawa Tengah,Klaten,Kabupaten,Klaten,1,di bawah nilai dasar,0
+120,Jawa Tengah,Kota Magelang,Kota,Kota Magelang,1,di bawah nilai dasar,0
+121,Jawa Tengah,Kota Pekalongan,Kota,Kota Pekalongan,1,di bawah nilai dasar,0
+122,Jawa Tengah,Kota Semarang,Kota,Kota Semarang,1,di bawah nilai dasar,0
+123,Jawa Tengah,Kota Tegal,Kota,Kota Tegal,1,di bawah nilai dasar,0
+124,Jawa Tengah,Kudus,Kabupaten,Kudus,1,di bawah nilai dasar,0
+125,Jawa Tengah,Magelang,Kabupaten,Magelang,1,di bawah nilai dasar,0
+126,Jawa Tengah,Pati,Kabupaten,Pati,1,di bawah nilai dasar,0
+127,Jawa Tengah,Pekalongan,Kabupaten,Pekalongan,1,di bawah nilai dasar,0
+128,Jawa Tengah,Pemalang,Kabupaten,Pemalang,1,ekonomi,0
+129,Jawa Tengah,Purbalingga,Kabupaten,Purbalingga,1,di bawah nilai dasar,0
+130,Jawa Tengah,Purworejo,Kabupaten,Purworejo,1,di bawah nilai dasar,0
+131,Jawa Tengah,Rembang,Kabupaten,Rembang,1,di bawah nilai dasar,0
+132,Jawa Tengah,Salatiga,Kota,Kota Salatiga,1,di bawah nilai dasar,0
+133,Jawa Tengah,Semarang,Kabupaten,Semarang,1,di bawah nilai dasar,0
+134,Jawa Tengah,Sragen,Kabupaten,Sragen,1,di bawah nilai dasar,0
+135,Jawa Tengah,Sukoharjo,Kabupaten,Sukoharjo,1,di bawah nilai dasar,0
+136,Jawa Tengah,Surakarta,Kota,Kota Surakarta,1,di bawah nilai dasar,0
+137,Jawa Tengah,Tegal,Kabupaten,Tegal,1,di bawah nilai dasar,0
+138,Jawa Tengah,Temanggung,Kabupaten,Temanggung,1,di bawah nilai dasar,0
+139,Jawa Tengah,Wonogiri,Kabupaten,Wonogiri,1,di bawah nilai dasar,0
+140,Jawa Tengah,Wonosobo,Kabupaten,Wonosobo,1,ekonomi,0
+141,Jawa Timur,Bangkalan,Kabupaten,Bangkalan,1,campuran,0
+142,Jawa Timur,Banyuwangi,Kabupaten,Banyuwangi,1,di bawah nilai dasar,0
+143,Jawa Timur,Batu,Kota,Kota Batu,1,di bawah nilai dasar,0
+144,Jawa Timur,Blitar,Kabupaten,Blitar,1,di bawah nilai dasar,0
+145,Jawa Timur,Bojonegoro,Kabupaten,Bojonegoro,1,di bawah nilai dasar,0
+146,Jawa Timur,Bondowoso,Kabupaten,Bondowoso,1,campuran,0
+147,Jawa Timur,Gresik,Kabupaten,Gresik,1,di bawah nilai dasar,0
+148,Jawa Timur,Jember,Kabupaten,Jember,1,campuran,0
+149,Jawa Timur,Jombang,Kabupaten,Jombang,1,di bawah nilai dasar,0
+150,Jawa Timur,Kediri,Kabupaten,Kediri,1,di bawah nilai dasar,0
+151,Jawa Timur,Kota Blitar,Kota,Kota Blitar,1,di bawah nilai dasar,0
+152,Jawa Timur,Kota Kediri,Kota,Kota Kediri,1,di bawah nilai dasar,0
+153,Jawa Timur,Kota Madiun,Kota,Kota Madiun,1,di bawah nilai dasar,0
+154,Jawa Timur,Kota Malang,Kota,Kota Malang,1,di bawah nilai dasar,0
+155,Jawa Timur,Kota Mojokerto,Kota,Kota Mojokerto,1,di bawah nilai dasar,0
+156,Jawa Timur,Kota Pasuruan,Kota,Kota Pasuruan,1,di bawah nilai dasar,0
+157,Jawa Timur,Kota Probolinggo,Kota,Kota Probolinggo,1,di bawah nilai dasar,0
+158,Jawa Timur,Lamongan,Kabupaten,Lamongan,1,di bawah nilai dasar,0
+159,Jawa Timur,Lumajang,Kabupaten,Lumajang,1,di bawah nilai dasar,0
+160,Jawa Timur,Madiun,Kabupaten,Madiun,1,di bawah nilai dasar,0
+161,Jawa Timur,Magetan,Kabupaten,Magetan,1,di bawah nilai dasar,0
+162,Jawa Timur,Malang,Kabupaten,Malang,1,di bawah nilai dasar,0
+163,Jawa Timur,Mojokerto,Kabupaten,Mojokerto,1,di bawah nilai dasar,0
+164,Jawa Timur,Nganjuk,Kabupaten,Nganjuk,1,di bawah nilai dasar,0
+165,Jawa Timur,Ngawi,Kabupaten,Ngawi,1,ekonomi,0
+166,Jawa Timur,Pacitan,Kabupaten,Pacitan,1,ekonomi,0
+167,Jawa Timur,Pamekasan,Kabupaten,Pamekasan,1,ekonomi,0
+168,Jawa Timur,Pasuruan,Kabupaten,Pasuruan,1,di bawah nilai dasar,0
+169,Jawa Timur,Ponorogo,Kabupaten,Ponorogo,1,di bawah nilai dasar,0
+170,Jawa Timur,Probolinggo,Kabupaten,Probolinggo,1,campuran,0
+171,Jawa Timur,Sampang,Kabupaten,Sampang,1,campuran,0
+172,Jawa Timur,Sidoarjo,Kabupaten,Sidoarjo,1,di bawah nilai dasar,0
+173,Jawa Timur,Situbondo,Kabupaten,Situbondo,1,campuran,0
+174,Jawa Timur,Sumenep,Kabupaten,Sumenep,1,campuran,0
+175,Jawa Timur,Surabaya,Kota,Kota Surabaya,1,di bawah nilai dasar,0
+176,Jawa Timur,Trenggalek,Kabupaten,Trenggalek,1,di bawah nilai dasar,0
+177,Jawa Timur,Tuban,Kabupaten,Tuban,1,di bawah nilai dasar,0
+178,Jawa Timur,Tulungagung,Kabupaten,Tulungagung,1,di bawah nilai dasar,0
+179,Kalimantan Barat,Bengkayang,Kabupaten,Bengkayang,1,di bawah nilai dasar,0
+180,Kalimantan Barat,Kapuas Hulu,Kabupaten,Kapuas Hulu,1,di bawah nilai dasar,0
+181,Kalimantan Barat,Kayong Utara,Kabupaten,Kayong Utara,1,campuran,0
+182,Kalimantan Barat,Ketapang,Kabupaten,Ketapang,1,di bawah nilai dasar,0
+183,Kalimantan Barat,Kota Pontianak,Kota,Kota Pontianak,1,di bawah nilai dasar,0
+184,Kalimantan Barat,Kubu Raya,Kabupaten,Kubu Raya,1,di bawah nilai dasar,0
+185,Kalimantan Barat,Landak,Kabupaten,Landak,1,di bawah nilai dasar,0
+186,Kalimantan Barat,Melawi,Kabupaten,Melawi,1,ekonomi,0
+187,Kalimantan Barat,Pontianak,Kabupaten,Mempawah,1,di bawah nilai dasar,0
+188,Kalimantan Barat,Sambas,Kabupaten,Sambas,1,di bawah nilai dasar,0
+189,Kalimantan Barat,Sanggau,Kabupaten,Sanggau,1,di bawah nilai dasar,0
+190,Kalimantan Barat,Sekadau,Kabupaten,Sekadau,1,di bawah nilai dasar,0
+191,Kalimantan Barat,Singkawang,Kota,Kota Singkawang,1,di bawah nilai dasar,0
+192,Kalimantan Barat,Sintang,Kabupaten,Sintang,1,di bawah nilai dasar,0
+193,Kalimantan Selatan,Balangan,Kabupaten,Balangan,1,di bawah nilai dasar,0
+194,Kalimantan Selatan,Banjar,Kabupaten,Banjar,1,di bawah nilai dasar,0
+195,Kalimantan Selatan,Banjar Baru,Kota,Kota Banjar Baru,1,di bawah nilai dasar,0
+196,Kalimantan Selatan,Banjarmasin,Kota,Kota Banjarmasin,1,di bawah nilai dasar,0
+197,Kalimantan Selatan,Barito Kuala,Kabupaten,Barito Kuala,1,di bawah nilai dasar,0
+198,Kalimantan Selatan,Hulu Sungai Selatan,Kabupaten,Hulu Sungai Selatan,1,di bawah nilai dasar,0
+199,Kalimantan Selatan,Hulu Sungai Tengah,Kabupaten,Hulu Sungai Tengah,1,di bawah nilai dasar,0
+200,Kalimantan Selatan,Hulu Sungai Utara,Kabupaten,Hulu Sungai Utara,1,di bawah nilai dasar,0
+201,Kalimantan Selatan,Kota Baru,Kabupaten,Kota Baru,1,di bawah nilai dasar,0
+202,Kalimantan Selatan,Tabalong,Kabupaten,Tabalong,1,di bawah nilai dasar,0
+203,Kalimantan Selatan,Tanah Bumbu,Kabupaten,Tanah Bumbu,1,di bawah nilai dasar,0
+204,Kalimantan Selatan,Tanah Laut,Kabupaten,Tanah Laut,1,di bawah nilai dasar,0
+205,Kalimantan Selatan,Tapin,Kabupaten,Tapin,1,di bawah nilai dasar,0
+206,Kalimantan Tengah,Barito Selatan,Kabupaten,Barito Selatan,1,di bawah nilai dasar,0
+207,Kalimantan Tengah,Barito Timur,Kabupaten,Barito Timur,1,di bawah nilai dasar,0
+208,Kalimantan Tengah,Barito Utara,Kabupaten,Barito Utara,1,di bawah nilai dasar,0
+209,Kalimantan Tengah,Gunung Mas,Kabupaten,Gunung Mas,1,di bawah nilai dasar,0
+210,Kalimantan Tengah,Kapuas,Kabupaten,Kapuas,1,di bawah nilai dasar,0
+211,Kalimantan Tengah,Katingan,Kabupaten,Katingan,1,di bawah nilai dasar,0
+212,Kalimantan Tengah,Kotawaringin Barat,Kabupaten,Kotawaringin Barat,1,di bawah nilai dasar,0
+213,Kalimantan Tengah,Kotawaringin Timur,Kabupaten,Kotawaringin Timur,1,di bawah nilai dasar,0
+214,Kalimantan Tengah,Lamandau,Kabupaten,Lamandau,1,di bawah nilai dasar,0
+215,Kalimantan Tengah,Murung Raya,Kabupaten,Murung Raya,1,di bawah nilai dasar,0
+216,Kalimantan Tengah,Palangka Raya,Kota,Kota Palangka Raya,1,di bawah nilai dasar,0
+217,Kalimantan Tengah,Pulang Pisau,Kabupaten,Pulang Pisau,1,di bawah nilai dasar,0
+218,Kalimantan Tengah,Seruyan,Kabupaten,Seruyan,1,di bawah nilai dasar,0
+219,Kalimantan Tengah,Sukamara,Kabupaten,Sukamara,1,di bawah nilai dasar,0
+220,Kalimantan Timur,Balikpapan,Kota,Kota Balikpapan,1,di bawah nilai dasar,0
+221,Kalimantan Timur,Berau,Kabupaten,Berau,1,di bawah nilai dasar,0
+222,Kalimantan Timur,Bontang,Kota,Kota Bontang,1,di bawah nilai dasar,0
+223,Kalimantan Timur,Kutai Barat,Kabupaten,"Kutai Barat, Mahakam Ulu",2,di bawah nilai dasar,0
+224,Kalimantan Timur,Kutai Kartanegara,Kabupaten,Kutai Kartanegara,1,di bawah nilai dasar,0
+225,Kalimantan Timur,Kutai Timur,Kabupaten,Kutai Timur,1,di bawah nilai dasar,0
+226,Kalimantan Timur,Paser,Kabupaten,Paser,1,di bawah nilai dasar,0
+227,Kalimantan Timur,Penajam Paser Utara,Kabupaten,Penajam Paser Utara,1,di bawah nilai dasar,0
+228,Kalimantan Timur,Samarinda,Kota,Kota Samarinda,1,di bawah nilai dasar,0
+229,Kalimantan Utara,Bulungan,Kabupaten,Bulungan,1,di bawah nilai dasar,0
+230,Kalimantan Utara,Malinau,Kabupaten,Malinau,1,di bawah nilai dasar,0
+231,Kalimantan Utara,Nunukan,Kabupaten,Nunukan,1,di bawah nilai dasar,0
+232,Kalimantan Utara,Tana Tidung,Kabupaten,Tana Tidung,1,di bawah nilai dasar,0
+233,Kalimantan Utara,Tarakan,Kota,Kota Tarakan,1,di bawah nilai dasar,0
+234,Kepulauan Riau,Batam,Kota,Kota Batam,1,di bawah nilai dasar,0
+235,Kepulauan Riau,Bintan,Kabupaten,Bintan,1,di bawah nilai dasar,0
+236,Kepulauan Riau,Karimun,Kabupaten,Karimun,1,di bawah nilai dasar,0
+237,Kepulauan Riau,Kepulauan Anambas,Kabupaten,Kepulauan Anambas,1,campuran,0
+238,Kepulauan Riau,Lingga,Kabupaten,Lingga,1,di bawah nilai dasar,0
+239,Kepulauan Riau,Natuna,Kabupaten,Natuna,1,di bawah nilai dasar,0
+240,Kepulauan Riau,Tanjungpinang,Kota,Kota Tanjung Pinang,1,di bawah nilai dasar,0
+241,Lampung,Bandar Lampung,Kota,Kota Bandar Lampung,1,di bawah nilai dasar,0
+242,Lampung,Lampung Barat,Kabupaten,"Lampung Barat, Pesisir Barat",2,berbeda,1
+243,Lampung,Lampung Selatan,Kabupaten,Lampung Selatan,1,di bawah nilai dasar,0
+244,Lampung,Lampung Tengah,Kabupaten,Lampung Tengah,1,di bawah nilai dasar,0
+245,Lampung,Lampung Timur,Kabupaten,Lampung Timur,1,di bawah nilai dasar,0
+246,Lampung,Lampung Utara,Kabupaten,Lampung Utara,1,di bawah nilai dasar,0
+247,Lampung,Mesuji,Kabupaten,Mesuji,1,di bawah nilai dasar,0
+248,Lampung,Metro,Kota,Kota Metro,1,di bawah nilai dasar,0
+249,Lampung,Pesawaran,Kabupaten,Pesawaran,1,di bawah nilai dasar,0
+250,Lampung,Pringsewu,Kabupaten,Pringsewu,1,di bawah nilai dasar,0
+251,Lampung,Tanggamus,Kabupaten,Tanggamus,1,di bawah nilai dasar,0
+252,Lampung,Tulang Bawang Barat,Kabupaten,Tulang Bawang Barat,1,di bawah nilai dasar,0
+253,Lampung,Tulangbawang,Kabupaten,Tulangbawang,1,di bawah nilai dasar,0
+254,Lampung,Way Kanan,Kabupaten,Way Kanan,1,di bawah nilai dasar,0
+255,Maluku,Ambon,Kota,Kota Ambon,1,di bawah nilai dasar,0
+256,Maluku,Buru,Kabupaten,Buru,1,kesehatan,0
+257,Maluku,Buru Selatan,Kabupaten,Buru Selatan,1,kesehatan,1
+258,Maluku,Kepulauan Aru,Kabupaten,Kepulauan Aru,1,kesehatan,1
+259,Maluku,Maluku Barat Daya,Kabupaten,Maluku Barat Daya,1,kesehatan,1
+260,Maluku,Maluku Tengah,Kabupaten,Maluku Tengah,1,kesehatan,0
+261,Maluku,Maluku Tenggara,Kabupaten,Maluku Tenggara,1,kesehatan,0
+262,Maluku,Maluku Tenggara Barat,Kabupaten,Maluku Tenggara Barat,1,kesehatan,1
+263,Maluku,Seram Bagian Barat,Kabupaten,Seram Bagian Barat,1,kesehatan,1
+264,Maluku,Seram Bagian Timur,Kabupaten,Seram Bagian Timur,1,kesehatan,1
+265,Maluku,Tual,Kota,Kota Tual,1,kesehatan,0
+266,Maluku Utara,Halmahera Barat,Kabupaten,Halmahera Barat,1,kesehatan,0
+267,Maluku Utara,Halmahera Selatan,Kabupaten,Halmahera Selatan,1,kesehatan,0
+268,Maluku Utara,Halmahera Tengah,Kabupaten,Halmahera Tengah,1,kesehatan,0
+269,Maluku Utara,Halmahera Timur,Kabupaten,Halmahera Timur,1,di bawah nilai dasar,0
+270,Maluku Utara,Halmahera Utara,Kabupaten,Halmahera Utara,1,di bawah nilai dasar,0
+271,Maluku Utara,Kepulauan Sula,Kabupaten,"Kepulauan Sula, Pulau Taliabu",2,kesehatan,1
+272,Maluku Utara,Pulau Morotai,Kabupaten,Pulau Morotai,1,campuran,0
+273,Maluku Utara,Ternate,Kota,Kota Ternate,1,di bawah nilai dasar,0
+274,Maluku Utara,Tidore Kepulauan,Kota,Kota Tidore Kepulauan,1,di bawah nilai dasar,0
+275,Nusa Tenggara Barat,Bima,Kabupaten,Bima,1,ekonomi,0
+276,Nusa Tenggara Barat,Dompu,Kabupaten,Dompu,1,campuran,0
+277,Nusa Tenggara Barat,Kota Bima,Kota,Kota Bima,1,di bawah nilai dasar,0
+278,Nusa Tenggara Barat,Lombok Barat,Kabupaten,Lombok Barat,1,ekonomi,0
+279,Nusa Tenggara Barat,Lombok Tengah,Kabupaten,Lombok Tengah,1,kesehatan,0
+280,Nusa Tenggara Barat,Lombok Timur,Kabupaten,Lombok Timur,1,ekonomi,0
+281,Nusa Tenggara Barat,Lombok Utara,Kabupaten,Lombok Utara,1,kesehatan,1
+282,Nusa Tenggara Barat,Mataram,Kota,Kota Mataram,1,di bawah nilai dasar,0
+283,Nusa Tenggara Barat,Sumbawa,Kabupaten,Sumbawa,1,ekonomi,0
+284,Nusa Tenggara Barat,Sumbawa Barat,Kabupaten,Sumbawa Barat,1,di bawah nilai dasar,0
+285,Nusa Tenggara Timur,Alor,Kabupaten,Alor,1,kesehatan,1
+286,Nusa Tenggara Timur,Belu,Kabupaten,"Belu, Malaka",2,berbeda,1
+287,Nusa Tenggara Timur,Ende,Kabupaten,Ende,1,ekonomi,0
+288,Nusa Tenggara Timur,Flores Timur,Kabupaten,Flores Timur,1,ekonomi,0
+289,Nusa Tenggara Timur,Kota Kupang,Kota,Kota Kupang,1,di bawah nilai dasar,0
+290,Nusa Tenggara Timur,Kupang,Kabupaten,Kupang,1,kesehatan,1
+291,Nusa Tenggara Timur,Lembata,Kabupaten,Lembata,1,ekonomi,1
+292,Nusa Tenggara Timur,Manggarai,Kabupaten,Manggarai,1,ekonomi,0
+293,Nusa Tenggara Timur,Manggarai Barat,Kabupaten,Manggarai Barat,1,ekonomi,0
+294,Nusa Tenggara Timur,Manggarai Timur,Kabupaten,Manggarai Timur,1,ekonomi,1
+295,Nusa Tenggara Timur,Nagekeo,Kabupaten,Nagekeo,1,ekonomi,0
+296,Nusa Tenggara Timur,Ngada,Kabupaten,Ngada,1,ekonomi,0
+297,Nusa Tenggara Timur,Rote Ndao,Kabupaten,Rote Ndao,1,kesehatan,1
+298,Nusa Tenggara Timur,Sabu Raijua,Kabupaten,Sabu Raijua,1,kesehatan,1
+299,Nusa Tenggara Timur,Sikka,Kabupaten,Sikka,1,ekonomi,0
+300,Nusa Tenggara Timur,Sumba Barat,Kabupaten,Sumba Barat,1,kesehatan,1
+301,Nusa Tenggara Timur,Sumba Barat Daya,Kabupaten,Sumba Barat Daya,1,kesehatan,1
+302,Nusa Tenggara Timur,Sumba Tengah,Kabupaten,Sumba Tengah,1,kesehatan,1
+303,Nusa Tenggara Timur,Sumba Timur,Kabupaten,Sumba Timur,1,kesehatan,1
+304,Nusa Tenggara Timur,Timor Tengah Selatan,Kabupaten,Timor Tengah Selatan,1,kesehatan,1
+305,Nusa Tenggara Timur,Timor Tengah Utara,Kabupaten,Timor Tengah Utara,1,kesehatan,0
+306,Papua,Asmat,Kabupaten,Asmat,1,kesehatan,1
+307,Papua,Biak Numfor,Kabupaten,Biak Numfor,1,kesehatan,0
+308,Papua,Boven Digoel,Kabupaten,Boven Digoel,1,kesehatan,1
+309,Papua,Deiyai,Kabupaten,Deiyai,1,kesehatan,1
+310,Papua,Dogiyai,Kabupaten,Dogiyai,1,kesehatan,1
+311,Papua,Intan Jaya,Kabupaten,Intan Jaya,1,kesehatan,1
+312,Papua,Jayapura,Kabupaten,Jayapura,1,kesehatan,0
+313,Papua,Jayawijaya,Kabupaten,Jayawijaya,1,kesehatan,1
+314,Papua,Keerom,Kabupaten,Keerom,1,kesehatan,1
+315,Papua,Kepulauan Yapen,Kabupaten,Kepulauan Yapen,1,kesehatan,0
+316,Papua,Kota Jayapura,Kota,Kota Jayapura,1,di bawah nilai dasar,0
+317,Papua,Lanny Jaya,Kabupaten,Lanny Jaya,1,kesehatan,1
+318,Papua,Mamberamo Raya,Kabupaten,Mamberamo Raya,1,kesehatan,1
+319,Papua,Mamberamo Tengah,Kabupaten,Mamberamo Tengah,1,kesehatan,1
+320,Papua,Mappi,Kabupaten,Mappi,1,kesehatan,1
+321,Papua,Merauke,Kabupaten,Merauke,1,kesehatan,0
+322,Papua,Mimika,Kabupaten,Mimika,1,di bawah nilai dasar,0
+323,Papua,Nabire,Kabupaten,Nabire,1,kesehatan,1
+324,Papua,Nduga,Kabupaten,Nduga,1,kesehatan,1
+325,Papua,Paniai,Kabupaten,Paniai,1,kesehatan,1
+326,Papua,Pegunungan Bintang,Kabupaten,Pegunungan Bintang,1,kesehatan,1
+327,Papua,Puncak,Kabupaten,Puncak,1,kesehatan,1
+328,Papua,Puncak Jaya,Kabupaten,Puncak Jaya,1,kesehatan,1
+329,Papua,Sarmi,Kabupaten,Sarmi,1,kesehatan,0
+330,Papua,Supiori,Kabupaten,Supiori,1,kesehatan,1
+331,Papua,Tolikara,Kabupaten,Tolikara,1,kesehatan,1
+332,Papua,Waropen,Kabupaten,Waropen,1,kesehatan,1
+333,Papua,Yahukimo,Kabupaten,Yahukimo,1,kesehatan,1
+334,Papua,Yalimo,Kabupaten,Yalimo,1,kesehatan,1
+335,Papua Barat,Fakfak,Kabupaten,Fakfak,1,kesehatan,0
+336,Papua Barat,Kaimana,Kabupaten,Kaimana,1,kesehatan,0
+337,Papua Barat,Kota Sorong,Kota,Kota Sorong,1,di bawah nilai dasar,0
+338,Papua Barat,Manokwari,Kabupaten,"Manokwari, Manokwari Selatan, Pegunungan Arfak",3,berbeda,1
+339,Papua Barat,Maybrat,Kabupaten,Maybrat,1,kesehatan,1
+340,Papua Barat,Raja Ampat,Kabupaten,Raja Ampat,1,kesehatan,0
+341,Papua Barat,Sorong,Kabupaten,Sorong,1,kesehatan,1
+342,Papua Barat,Sorong Selatan,Kabupaten,Sorong Selatan,1,kesehatan,1
+343,Papua Barat,Tambrauw,Kabupaten,Tambrauw,1,kesehatan,1
+344,Papua Barat,Teluk Bintuni,Kabupaten,Teluk Bintuni,1,kesehatan,1
+345,Papua Barat,Teluk Wondama,Kabupaten,Teluk Wondama,1,kesehatan,1
+346,Riau,Bengkalis,Kabupaten,Bengkalis,1,di bawah nilai dasar,0
+347,Riau,Dumai,Kota,Kota Dumai,1,di bawah nilai dasar,0
+348,Riau,Indragiri Hilir,Kabupaten,Indragiri Hilir,1,di bawah nilai dasar,0
+349,Riau,Indragiri Hulu,Kabupaten,Indragiri Hulu,1,di bawah nilai dasar,0
+350,Riau,Kampar,Kabupaten,Kampar,1,di bawah nilai dasar,0
+351,Riau,Kepulauan Meranti,Kabupaten,Kepulauan Meranti,1,campuran,0
+352,Riau,Kuantan Singingi,Kabupaten,Kuantan Singingi,1,di bawah nilai dasar,0
+353,Riau,Pekanbaru,Kota,Kota Pekanbaru,1,di bawah nilai dasar,0
+354,Riau,Pelalawan,Kabupaten,Pelalawan,1,di bawah nilai dasar,0
+355,Riau,Rokan Hilir,Kabupaten,Rokan Hilir,1,di bawah nilai dasar,0
+356,Riau,Rokan Hulu,Kabupaten,Rokan Hulu,1,di bawah nilai dasar,0
+357,Riau,Siak,Kabupaten,Siak,1,di bawah nilai dasar,0
+358,Sulawesi Barat,Majene,Kabupaten,Majene,1,kesehatan,0
+359,Sulawesi Barat,Mamasa,Kabupaten,Mamasa,1,ekonomi,0
+360,Sulawesi Barat,Mamuju,Kabupaten,"Mamuju, Mamuju Tengah",2,berbeda,0
+361,Sulawesi Barat,Mamuju Utara,Kabupaten,Mamuju Utara,1,kesehatan,0
+362,Sulawesi Barat,Polewali Mandar,Kabupaten,Polewali Mandar,1,kesehatan,0
+363,Sulawesi Selatan,Bantaeng,Kabupaten,Bantaeng,1,di bawah nilai dasar,0
+364,Sulawesi Selatan,Barru,Kabupaten,Barru,1,di bawah nilai dasar,0
+365,Sulawesi Selatan,Bone,Kabupaten,Bone,1,di bawah nilai dasar,0
+366,Sulawesi Selatan,Bulukumba,Kabupaten,Bulukumba,1,di bawah nilai dasar,0
+367,Sulawesi Selatan,Enrekang,Kabupaten,Enrekang,1,di bawah nilai dasar,0
+368,Sulawesi Selatan,Gowa,Kabupaten,Gowa,1,di bawah nilai dasar,0
+369,Sulawesi Selatan,Jeneponto,Kabupaten,Jeneponto,1,campuran,0
+370,Sulawesi Selatan,Kepulauan Selayar,Kabupaten,Kepulauan Selayar,1,di bawah nilai dasar,0
+371,Sulawesi Selatan,Luwu,Kabupaten,Luwu,1,di bawah nilai dasar,0
+372,Sulawesi Selatan,Luwu Timur,Kabupaten,Luwu Timur,1,di bawah nilai dasar,0
+373,Sulawesi Selatan,Luwu Utara,Kabupaten,Luwu Utara,1,di bawah nilai dasar,0
+374,Sulawesi Selatan,Makassar,Kota,Kota Makassar,1,di bawah nilai dasar,0
+375,Sulawesi Selatan,Maros,Kabupaten,Maros,1,di bawah nilai dasar,0
+376,Sulawesi Selatan,Palopo,Kota,Kota Palopo,1,di bawah nilai dasar,0
+377,Sulawesi Selatan,Pangkajene Dan Kepulauan,Kabupaten,Pangkajene Dan Kepulauan,1,di bawah nilai dasar,0
+378,Sulawesi Selatan,Parepare,Kota,Kota Parepare,1,di bawah nilai dasar,0
+379,Sulawesi Selatan,Pinrang,Kabupaten,Pinrang,1,di bawah nilai dasar,0
+380,Sulawesi Selatan,Sidenreng Rappang,Kabupaten,Sidenreng Rappang,1,di bawah nilai dasar,0
+381,Sulawesi Selatan,Sinjai,Kabupaten,Sinjai,1,di bawah nilai dasar,0
+382,Sulawesi Selatan,Soppeng,Kabupaten,Soppeng,1,di bawah nilai dasar,0
+383,Sulawesi Selatan,Takalar,Kabupaten,Takalar,1,di bawah nilai dasar,0
+384,Sulawesi Selatan,Tana Toraja,Kabupaten,Tana Toraja,1,ekonomi,0
+385,Sulawesi Selatan,Toraja Utara,Kabupaten,Toraja Utara,1,di bawah nilai dasar,0
+386,Sulawesi Selatan,Wajo,Kabupaten,Wajo,1,di bawah nilai dasar,0
+387,Sulawesi Tengah,Banggai,Kabupaten,Banggai,1,di bawah nilai dasar,0
+388,Sulawesi Tengah,Banggai Kepulauan,Kabupaten,"Banggai Kepulauan, Banggai Laut",2,kesehatan,0
+389,Sulawesi Tengah,Buol,Kabupaten,Buol,1,kesehatan,0
+390,Sulawesi Tengah,Donggala,Kabupaten,Donggala,1,kesehatan,1
+391,Sulawesi Tengah,Morowali,Kabupaten,"Morowali, Morowali Utara",2,berbeda,0
+392,Sulawesi Tengah,Palu,Kota,Kota Palu,1,di bawah nilai dasar,0
+393,Sulawesi Tengah,Parigi Moutong,Kabupaten,Parigi Moutong,1,kesehatan,0
+394,Sulawesi Tengah,Poso,Kabupaten,Poso,1,campuran,0
+395,Sulawesi Tengah,Sigi,Kabupaten,Sigi,1,kesehatan,1
+396,Sulawesi Tengah,Tojo Una-Una,Kabupaten,Tojo Una-Una,1,kesehatan,1
+397,Sulawesi Tengah,Toli-Toli,Kabupaten,Toli-Toli,1,kesehatan,0
+398,Sulawesi Tenggara,Bau-Bau,Kota,Kota Baubau,1,di bawah nilai dasar,0
+399,Sulawesi Tenggara,Bombana,Kabupaten,Bombana,1,kesehatan,0
+400,Sulawesi Tenggara,Buton,Kabupaten,"Buton, Buton Tengah, Buton Selatan",3,kesehatan,0
+401,Sulawesi Tenggara,Buton Utara,Kabupaten,Buton Utara,1,kesehatan,0
+402,Sulawesi Tenggara,Kendari,Kota,Kota Kendari,1,di bawah nilai dasar,0
+403,Sulawesi Tenggara,Kolaka,Kabupaten,"Kolaka, Kolaka Timur",2,berbeda,0
+404,Sulawesi Tenggara,Kolaka Utara,Kabupaten,Kolaka Utara,1,kesehatan,0
+405,Sulawesi Tenggara,Konawe,Kabupaten,"Konawe, Konawe Kepulauan",2,berbeda,0
+406,Sulawesi Tenggara,Konawe Selatan,Kabupaten,Konawe Selatan,1,kesehatan,0
+407,Sulawesi Tenggara,Konawe Utara,Kabupaten,Konawe Utara,1,kesehatan,0
+408,Sulawesi Tenggara,Muna,Kabupaten,"Muna, Muna Barat",2,kesehatan,0
+409,Sulawesi Tenggara,Wakatobi,Kabupaten,Wakatobi,1,kesehatan,0
+410,Sulawesi Utara,Bitung,Kota,Kota Bitung,1,di bawah nilai dasar,0
+411,Sulawesi Utara,Bolaang Mongondow,Kabupaten,Bolaang Mongondow,1,di bawah nilai dasar,0
+412,Sulawesi Utara,Bolaang Mongondow Selatan,Kabupaten,Bolaang Mongondow Selatan,1,kesehatan,0
+413,Sulawesi Utara,Bolaang Mongondow Timur,Kabupaten,Bolaang Mongondow Timur,1,di bawah nilai dasar,0
+414,Sulawesi Utara,Bolaang Mongondow Utara,Kabupaten,Bolaang Mongondow Utara,1,di bawah nilai dasar,0
+415,Sulawesi Utara,Kepulauan Sangihe,Kabupaten,Kepulauan Sangihe,1,di bawah nilai dasar,0
+416,Sulawesi Utara,Kepulauan Talaud,Kabupaten,Kepulauan Talaud,1,di bawah nilai dasar,0
+417,Sulawesi Utara,Kotamobagu,Kota,Kota Kotamobagu,1,di bawah nilai dasar,0
+418,Sulawesi Utara,Manado,Kota,Kota Manado,1,di bawah nilai dasar,0
+419,Sulawesi Utara,Minahasa,Kabupaten,Minahasa,1,di bawah nilai dasar,0
+420,Sulawesi Utara,Minahasa Selatan,Kabupaten,Minahasa Selatan,1,di bawah nilai dasar,0
+421,Sulawesi Utara,Minahasa Tenggara,Kabupaten,Minahasa Tenggara,1,di bawah nilai dasar,0
+422,Sulawesi Utara,Minahasa Utara,Kabupaten,Minahasa Utara,1,di bawah nilai dasar,0
+423,Sulawesi Utara,Siau Tagulandang Biaro,Kabupaten,Siau Tagulandang Biaro,1,di bawah nilai dasar,0
+424,Sulawesi Utara,Tomohon,Kota,Kota Tomohon,1,di bawah nilai dasar,0
+425,Sumatera Barat,Agam,Kabupaten,Agam,1,di bawah nilai dasar,0
+426,Sumatera Barat,Bukittinggi,Kota,Kota Bukittinggi,1,di bawah nilai dasar,0
+427,Sumatera Barat,Dharmasraya,Kabupaten,Dharmasraya,1,di bawah nilai dasar,0
+428,Sumatera Barat,Kepulauan Mentawai,Kabupaten,Kepulauan Mentawai,1,kesehatan,1
+429,Sumatera Barat,Kota Solok,Kota,Kota Solok,1,di bawah nilai dasar,0
+430,Sumatera Barat,Lima Puluh Kota,Kabupaten,Lima Puluh Kota,1,di bawah nilai dasar,0
+431,Sumatera Barat,Padang,Kota,Kota Padang,1,di bawah nilai dasar,0
+432,Sumatera Barat,Padang Panjang,Kota,Kota Padang Panjang,1,di bawah nilai dasar,0
+433,Sumatera Barat,Padang Pariaman,Kabupaten,Padang Pariaman,1,di bawah nilai dasar,0
+434,Sumatera Barat,Pariaman,Kota,Kota Pariaman,1,di bawah nilai dasar,0
+435,Sumatera Barat,Pasaman,Kabupaten,Pasaman,1,di bawah nilai dasar,0
+436,Sumatera Barat,Pasaman Barat,Kabupaten,Pasaman Barat,1,di bawah nilai dasar,0
+437,Sumatera Barat,Payakumbuh,Kota,Kota Payakumbuh,1,di bawah nilai dasar,0
+438,Sumatera Barat,Pesisir Selatan,Kabupaten,Pesisir Selatan,1,di bawah nilai dasar,0
+439,Sumatera Barat,Sawahlunto,Kota,Kota Sawah Lunto,1,di bawah nilai dasar,0
+440,Sumatera Barat,Sijunjung,Kabupaten,Sijunjung,1,di bawah nilai dasar,0
+441,Sumatera Barat,Solok,Kabupaten,Solok,1,di bawah nilai dasar,0
+442,Sumatera Barat,Solok Selatan,Kabupaten,Solok Selatan,1,di bawah nilai dasar,0
+443,Sumatera Barat,Tanah Datar,Kabupaten,Tanah Datar,1,di bawah nilai dasar,0
+444,Sumatera Selatan,Banyu Asin,Kabupaten,Banyu Asin,1,di bawah nilai dasar,0
+445,Sumatera Selatan,Empat Lawang,Kabupaten,Empat Lawang,1,kesehatan,0
+446,Sumatera Selatan,Lahat,Kabupaten,Lahat,1,di bawah nilai dasar,0
+447,Sumatera Selatan,Lubuklinggau,Kota,Kota Lubuklinggau,1,di bawah nilai dasar,0
+448,Sumatera Selatan,Muara Enim,Kabupaten,"Muara Enim, Penukal Abab Lematang Ilir",2,di bawah nilai dasar,0
+449,Sumatera Selatan,Musi Banyuasin,Kabupaten,Musi Banyuasin,1,di bawah nilai dasar,0
+450,Sumatera Selatan,Musi Rawas,Kabupaten,"Musi Rawas, Musi Rawas Utara",2,berbeda,1
+451,Sumatera Selatan,Ogan Ilir,Kabupaten,Ogan Ilir,1,ekonomi,0
+452,Sumatera Selatan,Ogan Komering Ilir,Kabupaten,Ogan Komering Ilir,1,di bawah nilai dasar,0
+453,Sumatera Selatan,Ogan Komering Ulu,Kabupaten,Ogan Komering Ulu,1,di bawah nilai dasar,0
+454,Sumatera Selatan,Ogan Komering Ulu Selatan,Kabupaten,Ogan Komering Ulu Selatan,1,ekonomi,0
+455,Sumatera Selatan,Ogan Komering Ulu Timur,Kabupaten,Ogan Komering Ulu Timur,1,di bawah nilai dasar,0
+456,Sumatera Selatan,Pagar Alam,Kota,Kota Pagar Alam,1,di bawah nilai dasar,0
+457,Sumatera Selatan,Palembang,Kota,Kota Palembang,1,di bawah nilai dasar,0
+458,Sumatera Selatan,Prabumulih,Kota,Kota Prabumulih,1,di bawah nilai dasar,0
+459,Sumatera Utara,Asahan,Kabupaten,Asahan,1,di bawah nilai dasar,0
+460,Sumatera Utara,Batu Bara,Kabupaten,Batu Bara,1,di bawah nilai dasar,0
+461,Sumatera Utara,Dairi,Kabupaten,Dairi,1,di bawah nilai dasar,0
+462,Sumatera Utara,Deli Serdang,Kabupaten,Deli Serdang,1,di bawah nilai dasar,0
+463,Sumatera Utara,Gunungsitoli,Kota,Kota Gunungsitoli,1,di bawah nilai dasar,0
+464,Sumatera Utara,Humbang Hasundutan,Kabupaten,Humbang Hasundutan,1,di bawah nilai dasar,0
+465,Sumatera Utara,Karo,Kabupaten,Karo,1,di bawah nilai dasar,0
+466,Sumatera Utara,Kota Binjai,Kota,Kota Binjai,1,di bawah nilai dasar,0
+467,Sumatera Utara,Kota Medan,Kota,Kota Medan,1,di bawah nilai dasar,0
+468,Sumatera Utara,Kota Tanjungbalai,Kota,Kota Tanjung Balai,1,di bawah nilai dasar,0
+469,Sumatera Utara,Labuhanbatu,Kabupaten,Labuhan Batu,1,di bawah nilai dasar,0
+470,Sumatera Utara,Labuhanbatu Selatan,Kabupaten,Labuhan Batu Selatan,1,di bawah nilai dasar,0
+471,Sumatera Utara,Labuhanbatu Utara,Kabupaten,Labuhan Batu Utara,1,di bawah nilai dasar,0
+472,Sumatera Utara,Langkat,Kabupaten,Langkat,1,di bawah nilai dasar,0
+473,Sumatera Utara,Mandailing Natal,Kabupaten,Mandailing Natal,1,di bawah nilai dasar,0
+474,Sumatera Utara,Nias,Kabupaten,Nias,1,campuran,1
+475,Sumatera Utara,Nias Barat,Kabupaten,Nias Barat,1,ekonomi,1
+476,Sumatera Utara,Nias Selatan,Kabupaten,Nias Selatan,1,campuran,1
+477,Sumatera Utara,Nias Utara,Kabupaten,Nias Utara,1,ekonomi,1
+478,Sumatera Utara,Padang Lawas,Kabupaten,Padang Lawas,1,kesehatan,0
+479,Sumatera Utara,Padang Lawas Utara,Kabupaten,Padang Lawas Utara,1,di bawah nilai dasar,0
+480,Sumatera Utara,Padangsidimpuan,Kota,Kota Padangsidimpuan,1,di bawah nilai dasar,0
+481,Sumatera Utara,Pakpak Barat,Kabupaten,Pakpak Bharat,1,campuran,0
+482,Sumatera Utara,Pematangsiantar,Kota,Kota Pematang Siantar,1,di bawah nilai dasar,0
+483,Sumatera Utara,Samosir,Kabupaten,Samosir,1,di bawah nilai dasar,0
+484,Sumatera Utara,Serdang Bedagai,Kabupaten,Serdang Bedagai,1,di bawah nilai dasar,0
+485,Sumatera Utara,Sibolga,Kota,Kota Sibolga,1,di bawah nilai dasar,0
+486,Sumatera Utara,Simalungun,Kabupaten,Simalungun,1,di bawah nilai dasar,0
+487,Sumatera Utara,Tapanuli Selatan,Kabupaten,Tapanuli Selatan,1,di bawah nilai dasar,0
+488,Sumatera Utara,Tapanuli Tengah,Kabupaten,Tapanuli Tengah,1,di bawah nilai dasar,0
+489,Sumatera Utara,Tapanuli Utara,Kabupaten,Tapanuli Utara,1,di bawah nilai dasar,0
+490,Sumatera Utara,Tebingtinggi,Kota,Kota Tebing Tinggi,1,di bawah nilai dasar,0
+491,Sumatera Utara,Toba Samosir,Kabupaten,Toba Samosir,1,di bawah nilai dasar,0
+492,Yogyakarta,Bantul,Kabupaten,Bantul,1,di bawah nilai dasar,0
+493,Yogyakarta,Gunung Kidul,Kabupaten,Gunung Kidul,1,ekonomi,0
+494,Yogyakarta,Kota Yogyakarta,Kota,Kota Yogyakarta,1,di bawah nilai dasar,0
+495,Yogyakarta,Kulon Progo,Kabupaten,Kulon Progo,1,di bawah nilai dasar,0
+496,Yogyakarta,Sleman,Kabupaten,Sleman,1,di bawah nilai dasar,0

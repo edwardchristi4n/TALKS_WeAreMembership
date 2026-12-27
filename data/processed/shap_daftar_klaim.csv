@@ -1,0 +1,12 @@
+klaim,bukti,terbukti,bagian
+Aditivitas SHAP terpenuhi untuk semua wilayah,selisih < 1e-6,True,2
+UHH adalah kontributor global terbesar di kedua tahun,"2023: uhh, 2025: uhh",True,3
+Peringkat pertama stabil di semua sampel bootstrap,1.00,True,3
+Arah SHAP sesuai hipotesis untuk semua fitur berhipotesis tegas (2025),semua sesuai,True,4
+"Arah SHAP pangsa primer positif, berbeda dengan koefisien linear","rho +0.58, koef -0.115",True,4
+"Kontribusi UHH tidak berupa garis lurus (R2 linear < 0,8)",R2 0.82,False,5
+"Kontribusi UHH berbeda antar kawasan (Kruskal p < 0,05)",p 0.0000,True,6
+UHH menaikkan P0 rata rata di Maluku dan Papua,+4.76,True,6
+"Peringkat kepentingan global stabil antar tahun (rho > 0,8)",0.95,True,7
+"SHAP UHH per wilayah stabil antar tahun (rho > 0,8)",0.97,True,7
+Rentang SHAP akibat pilihan imputasi di bawah 1 poin persen,maks 0.60,True,8

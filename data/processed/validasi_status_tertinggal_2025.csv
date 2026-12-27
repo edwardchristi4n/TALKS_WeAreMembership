@@ -1,0 +1,515 @@
+kab_kota,provinsi,kawasan,p0,tipe,kota,tertinggal
+Simeulue,ACEH,Sumatera,15.52,kesehatan,False,0
+Aceh Singkil,ACEH,Sumatera,17.07,kesehatan,False,0
+Aceh Selatan,ACEH,Sumatera,9.89,kesehatan,False,0
+Aceh Tenggara,ACEH,Sumatera,9.78,ekonomi,False,0
+Aceh Timur,ACEH,Sumatera,11.24,campuran,False,0
+Aceh Tengah,ACEH,Sumatera,12.29,campuran,False,0
+Aceh Barat,ACEH,Sumatera,15.5,campuran,False,0
+Aceh Besar,ACEH,Sumatera,11.05,di bawah nilai dasar,False,0
+Pidie,ACEH,Sumatera,16.46,kesehatan,False,0
+Bireuen,ACEH,Sumatera,10.3,di bawah nilai dasar,False,0
+Aceh Utara,ACEH,Sumatera,14.27,campuran,False,0
+Aceh Barat Daya,ACEH,Sumatera,13.3,kesehatan,False,0
+Gayo Lues,ACEH,Sumatera,16.77,kesehatan,False,0
+Aceh Tamiang,ACEH,Sumatera,10.84,campuran,False,0
+Nagan Raya,ACEH,Sumatera,15.42,di bawah nilai dasar,False,0
+Aceh Jaya,ACEH,Sumatera,10.37,kesehatan,False,0
+Bener Meriah,ACEH,Sumatera,16.2,campuran,False,0
+Pidie Jaya,ACEH,Sumatera,16.12,ekonomi,False,0
+Kota Banda Aceh,ACEH,Sumatera,5.45,di bawah nilai dasar,True,0
+Kota Sabang,ACEH,Sumatera,12.75,di bawah nilai dasar,True,0
+Kota Langsa,ACEH,Sumatera,8.59,di bawah nilai dasar,True,0
+Kota Lhokseumawe,ACEH,Sumatera,9.01,di bawah nilai dasar,True,0
+Kota Subulussalam,ACEH,Sumatera,13.88,kesehatan,True,0
+Nias,SUMATERA UTARA,Sumatera,14.51,campuran,False,1
+Mandailing Natal,SUMATERA UTARA,Sumatera,7.91,di bawah nilai dasar,False,0
+Tapanuli Selatan,SUMATERA UTARA,Sumatera,6.16,di bawah nilai dasar,False,0
+Tapanuli Tengah,SUMATERA UTARA,Sumatera,11.03,di bawah nilai dasar,False,0
+Tapanuli Utara,SUMATERA UTARA,Sumatera,7.47,di bawah nilai dasar,False,0
+Toba Samosir,SUMATERA UTARA,Sumatera,7.21,di bawah nilai dasar,False,0
+Labuhan Batu,SUMATERA UTARA,Sumatera,7.37,di bawah nilai dasar,False,0
+Asahan,SUMATERA UTARA,Sumatera,7.18,di bawah nilai dasar,False,0
+Simalungun,SUMATERA UTARA,Sumatera,6.91,di bawah nilai dasar,False,0
+Dairi,SUMATERA UTARA,Sumatera,6.98,di bawah nilai dasar,False,0
+Karo,SUMATERA UTARA,Sumatera,6.66,di bawah nilai dasar,False,0
+Deli Serdang,SUMATERA UTARA,Sumatera,3.11,di bawah nilai dasar,False,0
+Langkat,SUMATERA UTARA,Sumatera,8.42,di bawah nilai dasar,False,0
+Nias Selatan,SUMATERA UTARA,Sumatera,16.16,campuran,False,1
+Humbang Hasundutan,SUMATERA UTARA,Sumatera,7.8,di bawah nilai dasar,False,0
+Pakpak Bharat,SUMATERA UTARA,Sumatera,6.4,campuran,False,0
+Samosir,SUMATERA UTARA,Sumatera,10.79,di bawah nilai dasar,False,0
+Serdang Bedagai,SUMATERA UTARA,Sumatera,6.18,di bawah nilai dasar,False,0
+Batu Bara,SUMATERA UTARA,Sumatera,10.1,di bawah nilai dasar,False,0
+Padang Lawas Utara,SUMATERA UTARA,Sumatera,8.04,di bawah nilai dasar,False,0
+Padang Lawas,SUMATERA UTARA,Sumatera,7.32,kesehatan,False,0
+Labuhan Batu Selatan,SUMATERA UTARA,Sumatera,6.8,di bawah nilai dasar,False,0
+Labuhan Batu Utara,SUMATERA UTARA,Sumatera,8.42,di bawah nilai dasar,False,0
+Nias Utara,SUMATERA UTARA,Sumatera,20.79,ekonomi,False,1
+Nias Barat,SUMATERA UTARA,Sumatera,22.47,ekonomi,False,1
+Kota Sibolga,SUMATERA UTARA,Sumatera,10.28,di bawah nilai dasar,True,0
+Kota Tanjung Balai,SUMATERA UTARA,Sumatera,10.67,di bawah nilai dasar,True,0
+Kota Pematang Siantar,SUMATERA UTARA,Sumatera,6.24,di bawah nilai dasar,True,0
+Kota Tebing Tinggi,SUMATERA UTARA,Sumatera,8.74,di bawah nilai dasar,True,0
+Kota Medan,SUMATERA UTARA,Sumatera,7.25,di bawah nilai dasar,True,0
+Kota Binjai,SUMATERA UTARA,Sumatera,4.71,di bawah nilai dasar,True,0
+Kota Padangsidimpuan,SUMATERA UTARA,Sumatera,5.61,di bawah nilai dasar,True,0
+Kota Gunungsitoli,SUMATERA UTARA,Sumatera,13.85,di bawah nilai dasar,True,0
+Kepulauan Mentawai,SUMATERA BARAT,Sumatera,13.22,kesehatan,False,1
+Pesisir Selatan,SUMATERA BARAT,Sumatera,6.52,di bawah nilai dasar,False,0
+Solok,SUMATERA BARAT,Sumatera,6.52,di bawah nilai dasar,False,0
+Sijunjung,SUMATERA BARAT,Sumatera,5.15,di bawah nilai dasar,False,0
+Tanah Datar,SUMATERA BARAT,Sumatera,3.59,di bawah nilai dasar,False,0
+Padang Pariaman,SUMATERA BARAT,Sumatera,5.86,di bawah nilai dasar,False,0
+Agam,SUMATERA BARAT,Sumatera,5.97,di bawah nilai dasar,False,0
+Lima Puluh Kota,SUMATERA BARAT,Sumatera,6.1,di bawah nilai dasar,False,0
+Pasaman,SUMATERA BARAT,Sumatera,6.02,di bawah nilai dasar,False,0
+Solok Selatan,SUMATERA BARAT,Sumatera,6.0,di bawah nilai dasar,False,0
+Dharmasraya,SUMATERA BARAT,Sumatera,4.61,di bawah nilai dasar,False,0
+Pasaman Barat,SUMATERA BARAT,Sumatera,6.3,di bawah nilai dasar,False,0
+Kota Padang,SUMATERA BARAT,Sumatera,3.63,di bawah nilai dasar,True,0
+Kota Solok,SUMATERA BARAT,Sumatera,2.91,di bawah nilai dasar,True,0
+Kota Sawah Lunto,SUMATERA BARAT,Sumatera,2.72,di bawah nilai dasar,True,0
+Kota Padang Panjang,SUMATERA BARAT,Sumatera,4.97,di bawah nilai dasar,True,0
+Kota Bukittinggi,SUMATERA BARAT,Sumatera,3.78,di bawah nilai dasar,True,0
+Kota Payakumbuh,SUMATERA BARAT,Sumatera,4.95,di bawah nilai dasar,True,0
+Kota Pariaman,SUMATERA BARAT,Sumatera,3.83,di bawah nilai dasar,True,0
+Kuantan Singingi,RIAU,Sumatera,6.99,di bawah nilai dasar,False,0
+Indragiri Hulu,RIAU,Sumatera,5.83,di bawah nilai dasar,False,0
+Indragiri Hilir,RIAU,Sumatera,4.95,di bawah nilai dasar,False,0
+Pelalawan,RIAU,Sumatera,7.24,di bawah nilai dasar,False,0
+Siak,RIAU,Sumatera,4.4,di bawah nilai dasar,False,0
+Kampar,RIAU,Sumatera,6.29,di bawah nilai dasar,False,0
+Rokan Hulu,RIAU,Sumatera,8.71,di bawah nilai dasar,False,0
+Bengkalis,RIAU,Sumatera,6.08,di bawah nilai dasar,False,0
+Rokan Hilir,RIAU,Sumatera,7.16,di bawah nilai dasar,False,0
+Kepulauan Meranti,RIAU,Sumatera,20.51,campuran,False,0
+Kota Pekanbaru,RIAU,Sumatera,3.19,di bawah nilai dasar,True,0
+Kota Dumai,RIAU,Sumatera,3.08,di bawah nilai dasar,True,0
+Kerinci,JAMBI,Sumatera,7.48,di bawah nilai dasar,False,0
+Merangin,JAMBI,Sumatera,8.07,di bawah nilai dasar,False,0
+Sarolangun,JAMBI,Sumatera,8.74,di bawah nilai dasar,False,0
+Batang Hari,JAMBI,Sumatera,8.27,di bawah nilai dasar,False,0
+Muaro Jambi,JAMBI,Sumatera,4.32,di bawah nilai dasar,False,0
+Tanjung Jabung Timur,JAMBI,Sumatera,9.96,di bawah nilai dasar,False,0
+Tanjung Jabung Barat,JAMBI,Sumatera,9.67,di bawah nilai dasar,False,0
+Tebo,JAMBI,Sumatera,5.97,di bawah nilai dasar,False,0
+Bungo,JAMBI,Sumatera,5.17,di bawah nilai dasar,False,0
+Kota Jambi,JAMBI,Sumatera,7.69,di bawah nilai dasar,True,0
+Kota Sungai Penuh,JAMBI,Sumatera,3.23,di bawah nilai dasar,True,0
+Ogan Komering Ulu,SUMATERA SELATAN,Sumatera,10.08,di bawah nilai dasar,False,0
+Ogan Komering Ilir,SUMATERA SELATAN,Sumatera,11.84,di bawah nilai dasar,False,0
+Muara Enim,SUMATERA SELATAN,Sumatera,9.45,di bawah nilai dasar,False,0
+Lahat,SUMATERA SELATAN,Sumatera,13.69,di bawah nilai dasar,False,0
+Musi Rawas,SUMATERA SELATAN,Sumatera,12.67,di bawah nilai dasar,False,0
+Musi Banyuasin,SUMATERA SELATAN,Sumatera,9.97,di bawah nilai dasar,False,0
+Banyu Asin,SUMATERA SELATAN,Sumatera,8.48,di bawah nilai dasar,False,0
+Ogan Komering Ulu Selatan,SUMATERA SELATAN,Sumatera,9.17,ekonomi,False,0
+Ogan Komering Ulu Timur,SUMATERA SELATAN,Sumatera,8.86,di bawah nilai dasar,False,0
+Ogan Ilir,SUMATERA SELATAN,Sumatera,11.69,ekonomi,False,0
+Empat Lawang,SUMATERA SELATAN,Sumatera,10.48,kesehatan,False,0
+Penukal Abab Lematang Ilir,SUMATERA SELATAN,Sumatera,9.27,di bawah nilai dasar,False,0
+Musi Rawas Utara,SUMATERA SELATAN,Sumatera,15.25,campuran,False,1
+Kota Palembang,SUMATERA SELATAN,Sumatera,9.04,di bawah nilai dasar,True,0
+Kota Prabumulih,SUMATERA SELATAN,Sumatera,9.75,di bawah nilai dasar,True,0
+Kota Pagar Alam,SUMATERA SELATAN,Sumatera,7.7,di bawah nilai dasar,True,0
+Kota Lubuklinggau,SUMATERA SELATAN,Sumatera,10.49,di bawah nilai dasar,True,0
+Bengkulu Selatan,BENGKULU,Sumatera,15.72,campuran,False,0
+Rejang Lebong,BENGKULU,Sumatera,11.71,campuran,False,0
+Bengkulu Utara,BENGKULU,Sumatera,10.07,di bawah nilai dasar,False,0
+Kaur,BENGKULU,Sumatera,15.82,campuran,False,0
+Seluma,BENGKULU,Sumatera,15.98,ekonomi,False,0
+Mukomuko,BENGKULU,Sumatera,10.05,di bawah nilai dasar,False,0
+Lebong,BENGKULU,Sumatera,10.1,campuran,False,0
+Kepahiang,BENGKULU,Sumatera,10.38,di bawah nilai dasar,False,0
+Bengkulu Tengah,BENGKULU,Sumatera,9.74,di bawah nilai dasar,False,0
+Kota Bengkulu,BENGKULU,Sumatera,11.91,di bawah nilai dasar,True,0
+Lampung Barat,LAMPUNG,Sumatera,9.93,di bawah nilai dasar,False,0
+Tanggamus,LAMPUNG,Sumatera,10.1,di bawah nilai dasar,False,0
+Lampung Selatan,LAMPUNG,Sumatera,12.05,di bawah nilai dasar,False,0
+Lampung Timur,LAMPUNG,Sumatera,12.15,di bawah nilai dasar,False,0
+Lampung Tengah,LAMPUNG,Sumatera,9.59,di bawah nilai dasar,False,0
+Lampung Utara,LAMPUNG,Sumatera,15.78,di bawah nilai dasar,False,0
+Way Kanan,LAMPUNG,Sumatera,9.36,di bawah nilai dasar,False,0
+Tulangbawang,LAMPUNG,Sumatera,7.54,di bawah nilai dasar,False,0
+Pesawaran,LAMPUNG,Sumatera,10.93,di bawah nilai dasar,False,0
+Pringsewu,LAMPUNG,Sumatera,7.6,di bawah nilai dasar,False,0
+Mesuji,LAMPUNG,Sumatera,5.92,di bawah nilai dasar,False,0
+Tulang Bawang Barat,LAMPUNG,Sumatera,6.72,di bawah nilai dasar,False,0
+Pesisir Barat,LAMPUNG,Sumatera,12.13,ekonomi,False,1
+Kota Bandar Lampung,LAMPUNG,Sumatera,6.95,di bawah nilai dasar,True,0
+Kota Metro,LAMPUNG,Sumatera,6.44,di bawah nilai dasar,True,0
+Bangka,KEP. BANGKA BELITUNG,Sumatera,4.71,di bawah nilai dasar,False,0
+Belitung,KEP. BANGKA BELITUNG,Sumatera,6.44,di bawah nilai dasar,False,0
+Bangka Barat,KEP. BANGKA BELITUNG,Sumatera,2.92,di bawah nilai dasar,False,0
+Bangka Tengah,KEP. BANGKA BELITUNG,Sumatera,6.7,di bawah nilai dasar,False,0
+Bangka Selatan,KEP. BANGKA BELITUNG,Sumatera,4.17,di bawah nilai dasar,False,0
+Belitung Timur,KEP. BANGKA BELITUNG,Sumatera,6.69,di bawah nilai dasar,False,0
+Kota Pangkal Pinang,KEP. BANGKA BELITUNG,Sumatera,4.5,di bawah nilai dasar,True,0
+Karimun,KEPULAUAN RIAU,Sumatera,5.16,di bawah nilai dasar,False,0
+Bintan,KEPULAUAN RIAU,Sumatera,4.77,di bawah nilai dasar,False,0
+Natuna,KEPULAUAN RIAU,Sumatera,4.81,di bawah nilai dasar,False,0
+Lingga,KEPULAUAN RIAU,Sumatera,9.12,di bawah nilai dasar,False,0
+Kepulauan Anambas,KEPULAUAN RIAU,Sumatera,6.35,campuran,False,0
+Kota Batam,KEPULAUAN RIAU,Sumatera,3.81,di bawah nilai dasar,True,0
+Kota Tanjung Pinang,KEPULAUAN RIAU,Sumatera,5.96,di bawah nilai dasar,True,0
+Kepulauan Seribu,DKI JAKARTA,Jawa dan Bali,12.37,di bawah nilai dasar,False,0
+Kota Jakarta Selatan,DKI JAKARTA,Jawa dan Bali,3.23,di bawah nilai dasar,True,0
+Kota Jakarta Timur,DKI JAKARTA,Jawa dan Bali,3.94,di bawah nilai dasar,True,0
+Kota Jakarta Pusat,DKI JAKARTA,Jawa dan Bali,4.7,di bawah nilai dasar,True,0
+Kota Jakarta Barat,DKI JAKARTA,Jawa dan Bali,3.91,di bawah nilai dasar,True,0
+Kota Jakarta Utara,DKI JAKARTA,Jawa dan Bali,6.33,di bawah nilai dasar,True,0
+Bogor,JAWA BARAT,Jawa dan Bali,6.26,di bawah nilai dasar,False,0
+Sukabumi,JAWA BARAT,Jawa dan Bali,6.41,di bawah nilai dasar,False,0
+Cianjur,JAWA BARAT,Jawa dan Bali,9.82,ekonomi,False,0
+Bandung,JAWA BARAT,Jawa dan Bali,6.04,di bawah nilai dasar,False,0
+Garut,JAWA BARAT,Jawa dan Bali,9.39,di bawah nilai dasar,False,0
+Tasikmalaya,JAWA BARAT,Jawa dan Bali,10.15,ekonomi,False,0
+Ciamis,JAWA BARAT,Jawa dan Bali,7.19,di bawah nilai dasar,False,0
+Kuningan,JAWA BARAT,Jawa dan Bali,10.74,di bawah nilai dasar,False,0
+Cirebon,JAWA BARAT,Jawa dan Bali,10.23,di bawah nilai dasar,False,0
+Majalengka,JAWA BARAT,Jawa dan Bali,10.31,di bawah nilai dasar,False,0
+Sumedang,JAWA BARAT,Jawa dan Bali,8.81,di bawah nilai dasar,False,0
+Indramayu,JAWA BARAT,Jawa dan Bali,11.02,di bawah nilai dasar,False,0
+Subang,JAWA BARAT,Jawa dan Bali,9.23,di bawah nilai dasar,False,0
+Purwakarta,JAWA BARAT,Jawa dan Bali,7.87,di bawah nilai dasar,False,0
+Karawang,JAWA BARAT,Jawa dan Bali,7.08,di bawah nilai dasar,False,0
+Bekasi,JAWA BARAT,Jawa dan Bali,4.36,di bawah nilai dasar,False,0
+Bandung Barat,JAWA BARAT,Jawa dan Bali,9.87,di bawah nilai dasar,False,0
+Pangandaran,JAWA BARAT,Jawa dan Bali,8.03,di bawah nilai dasar,False,0
+Kota Bogor,JAWA BARAT,Jawa dan Bali,5.89,di bawah nilai dasar,True,0
+Kota Sukabumi,JAWA BARAT,Jawa dan Bali,6.9,di bawah nilai dasar,True,0
+Kota Bandung,JAWA BARAT,Jawa dan Bali,3.78,di bawah nilai dasar,True,0
+Kota Cirebon,JAWA BARAT,Jawa dan Bali,8.66,di bawah nilai dasar,True,0
+Kota Bekasi,JAWA BARAT,Jawa dan Bali,3.96,di bawah nilai dasar,True,0
+Kota Depok,JAWA BARAT,Jawa dan Bali,2.31,di bawah nilai dasar,True,0
+Kota Cimahi,JAWA BARAT,Jawa dan Bali,4.2,di bawah nilai dasar,True,0
+Kota Tasikmalaya,JAWA BARAT,Jawa dan Bali,10.84,di bawah nilai dasar,True,0
+Kota Banjar,JAWA BARAT,Jawa dan Bali,5.73,di bawah nilai dasar,True,0
+Cilacap,JAWA TENGAH,Jawa dan Bali,9.41,di bawah nilai dasar,False,0
+Banyumas,JAWA TENGAH,Jawa dan Bali,11.15,di bawah nilai dasar,False,0
+Purbalingga,JAWA TENGAH,Jawa dan Bali,12.55,di bawah nilai dasar,False,0
+Banjarnegara,JAWA TENGAH,Jawa dan Bali,13.28,ekonomi,False,0
+Kebumen,JAWA TENGAH,Jawa dan Bali,13.58,ekonomi,False,0
+Purworejo,JAWA TENGAH,Jawa dan Bali,10.06,di bawah nilai dasar,False,0
+Wonosobo,JAWA TENGAH,Jawa dan Bali,13.34,ekonomi,False,0
+Magelang,JAWA TENGAH,Jawa dan Bali,9.9,di bawah nilai dasar,False,0
+Boyolali,JAWA TENGAH,Jawa dan Bali,8.71,di bawah nilai dasar,False,0
+Klaten,JAWA TENGAH,Jawa dan Bali,11.0,di bawah nilai dasar,False,0
+Sukoharjo,JAWA TENGAH,Jawa dan Bali,6.83,di bawah nilai dasar,False,0
+Wonogiri,JAWA TENGAH,Jawa dan Bali,9.59,di bawah nilai dasar,False,0
+Karanganyar,JAWA TENGAH,Jawa dan Bali,8.48,di bawah nilai dasar,False,0
+Sragen,JAWA TENGAH,Jawa dan Bali,11.22,di bawah nilai dasar,False,0
+Grobogan,JAWA TENGAH,Jawa dan Bali,10.63,ekonomi,False,0
+Blora,JAWA TENGAH,Jawa dan Bali,10.58,di bawah nilai dasar,False,0
+Rembang,JAWA TENGAH,Jawa dan Bali,13.01,di bawah nilai dasar,False,0
+Pati,JAWA TENGAH,Jawa dan Bali,8.24,di bawah nilai dasar,False,0
+Kudus,JAWA TENGAH,Jawa dan Bali,6.59,di bawah nilai dasar,False,0
+Jepara,JAWA TENGAH,Jawa dan Bali,5.79,di bawah nilai dasar,False,0
+Demak,JAWA TENGAH,Jawa dan Bali,10.87,di bawah nilai dasar,False,0
+Semarang,JAWA TENGAH,Jawa dan Bali,6.3,di bawah nilai dasar,False,0
+Temanggung,JAWA TENGAH,Jawa dan Bali,7.78,di bawah nilai dasar,False,0
+Kendal,JAWA TENGAH,Jawa dan Bali,8.4,di bawah nilai dasar,False,0
+Batang,JAWA TENGAH,Jawa dan Bali,7.79,di bawah nilai dasar,False,0
+Pekalongan,JAWA TENGAH,Jawa dan Bali,8.05,di bawah nilai dasar,False,0
+Pemalang,JAWA TENGAH,Jawa dan Bali,13.32,ekonomi,False,0
+Tegal,JAWA TENGAH,Jawa dan Bali,6.16,di bawah nilai dasar,False,0
+Brebes,JAWA TENGAH,Jawa dan Bali,14.15,campuran,False,0
+Kota Magelang,JAWA TENGAH,Jawa dan Bali,5.68,di bawah nilai dasar,True,0
+Kota Surakarta,JAWA TENGAH,Jawa dan Bali,7.69,di bawah nilai dasar,True,0
+Kota Salatiga,JAWA TENGAH,Jawa dan Bali,4.2,di bawah nilai dasar,True,0
+Kota Semarang,JAWA TENGAH,Jawa dan Bali,3.8,di bawah nilai dasar,True,0
+Kota Pekalongan,JAWA TENGAH,Jawa dan Bali,6.14,di bawah nilai dasar,True,0
+Kota Tegal,JAWA TENGAH,Jawa dan Bali,7.28,di bawah nilai dasar,True,0
+Kulon Progo,D I YOGYAKARTA,Jawa dan Bali,14.53,di bawah nilai dasar,False,0
+Bantul,D I YOGYAKARTA,Jawa dan Bali,11.54,di bawah nilai dasar,False,0
+Gunung Kidul,D I YOGYAKARTA,Jawa dan Bali,14.15,ekonomi,False,0
+Sleman,D I YOGYAKARTA,Jawa dan Bali,6.71,di bawah nilai dasar,False,0
+Kota Yogyakarta,D I YOGYAKARTA,Jawa dan Bali,6.14,di bawah nilai dasar,True,0
+Pacitan,JAWA TIMUR,Jawa dan Bali,12.97,ekonomi,False,0
+Ponorogo,JAWA TIMUR,Jawa dan Bali,8.86,di bawah nilai dasar,False,0
+Trenggalek,JAWA TIMUR,Jawa dan Bali,10.29,di bawah nilai dasar,False,0
+Tulungagung,JAWA TIMUR,Jawa dan Bali,5.96,di bawah nilai dasar,False,0
+Blitar,JAWA TIMUR,Jawa dan Bali,7.57,di bawah nilai dasar,False,0
+Kediri,JAWA TIMUR,Jawa dan Bali,9.81,di bawah nilai dasar,False,0
+Malang,JAWA TIMUR,Jawa dan Bali,8.78,di bawah nilai dasar,False,0
+Lumajang,JAWA TIMUR,Jawa dan Bali,8.6,di bawah nilai dasar,False,0
+Jember,JAWA TIMUR,Jawa dan Bali,8.67,campuran,False,0
+Banyuwangi,JAWA TIMUR,Jawa dan Bali,6.13,di bawah nilai dasar,False,0
+Bondowoso,JAWA TIMUR,Jawa dan Bali,12.2,campuran,False,0
+Situbondo,JAWA TIMUR,Jawa dan Bali,11.17,campuran,False,0
+Probolinggo,JAWA TIMUR,Jawa dan Bali,16.31,campuran,False,0
+Pasuruan,JAWA TIMUR,Jawa dan Bali,8.21,di bawah nilai dasar,False,0
+Sidoarjo,JAWA TIMUR,Jawa dan Bali,4.4,di bawah nilai dasar,False,0
+Mojokerto,JAWA TIMUR,Jawa dan Bali,8.79,di bawah nilai dasar,False,0
+Jombang,JAWA TIMUR,Jawa dan Bali,8.36,di bawah nilai dasar,False,0
+Nganjuk,JAWA TIMUR,Jawa dan Bali,10.06,di bawah nilai dasar,False,0
+Madiun,JAWA TIMUR,Jawa dan Bali,10.4,di bawah nilai dasar,False,0
+Magetan,JAWA TIMUR,Jawa dan Bali,9.14,di bawah nilai dasar,False,0
+Ngawi,JAWA TIMUR,Jawa dan Bali,13.62,ekonomi,False,0
+Bojonegoro,JAWA TIMUR,Jawa dan Bali,11.49,di bawah nilai dasar,False,0
+Tuban,JAWA TIMUR,Jawa dan Bali,14.13,di bawah nilai dasar,False,0
+Lamongan,JAWA TIMUR,Jawa dan Bali,12.03,di bawah nilai dasar,False,0
+Gresik,JAWA TIMUR,Jawa dan Bali,9.95,di bawah nilai dasar,False,0
+Bangkalan,JAWA TIMUR,Jawa dan Bali,18.25,campuran,False,0
+Sampang,JAWA TIMUR,Jawa dan Bali,20.61,campuran,False,0
+Pamekasan,JAWA TIMUR,Jawa dan Bali,12.77,ekonomi,False,0
+Sumenep,JAWA TIMUR,Jawa dan Bali,17.02,campuran,False,0
+Kota Kediri,JAWA TIMUR,Jawa dan Bali,6.04,di bawah nilai dasar,True,0
+Kota Blitar,JAWA TIMUR,Jawa dan Bali,6.6,di bawah nilai dasar,True,0
+Kota Malang,JAWA TIMUR,Jawa dan Bali,3.85,di bawah nilai dasar,True,0
+Kota Probolinggo,JAWA TIMUR,Jawa dan Bali,5.69,di bawah nilai dasar,True,0
+Kota Pasuruan,JAWA TIMUR,Jawa dan Bali,6.18,di bawah nilai dasar,True,0
+Kota Mojokerto,JAWA TIMUR,Jawa dan Bali,5.05,di bawah nilai dasar,True,0
+Kota Madiun,JAWA TIMUR,Jawa dan Bali,3.89,di bawah nilai dasar,True,0
+Kota Surabaya,JAWA TIMUR,Jawa dan Bali,3.56,di bawah nilai dasar,True,0
+Kota Batu,JAWA TIMUR,Jawa dan Bali,2.86,di bawah nilai dasar,True,0
+Pandeglang,BANTEN,Jawa dan Bali,8.51,di bawah nilai dasar,False,0
+Lebak,BANTEN,Jawa dan Bali,8.03,ekonomi,False,0
+Tangerang,BANTEN,Jawa dan Bali,6.42,di bawah nilai dasar,False,0
+Serang,BANTEN,Jawa dan Bali,4.48,di bawah nilai dasar,False,0
+Kota Tangerang,BANTEN,Jawa dan Bali,5.19,di bawah nilai dasar,True,0
+Kota Cilegon,BANTEN,Jawa dan Bali,3.44,di bawah nilai dasar,True,0
+Kota Serang,BANTEN,Jawa dan Bali,5.51,di bawah nilai dasar,True,0
+Kota Tangerang Selatan,BANTEN,Jawa dan Bali,2.39,di bawah nilai dasar,True,0
+Jembrana,BALI,Jawa dan Bali,4.33,di bawah nilai dasar,False,0
+Tabanan,BALI,Jawa dan Bali,4.23,di bawah nilai dasar,False,0
+Badung,BALI,Jawa dan Bali,1.9,di bawah nilai dasar,False,0
+Gianyar,BALI,Jawa dan Bali,3.71,di bawah nilai dasar,False,0
+Klungkung,BALI,Jawa dan Bali,5.18,di bawah nilai dasar,False,0
+Bangli,BALI,Jawa dan Bali,4.83,di bawah nilai dasar,False,0
+Karangasem,BALI,Jawa dan Bali,6.4,di bawah nilai dasar,False,0
+Buleleng,BALI,Jawa dan Bali,5.2,di bawah nilai dasar,False,0
+Kota Denpasar,BALI,Jawa dan Bali,2.16,di bawah nilai dasar,True,0
+Lombok Barat,NUSA TENGGARA BARAT,Nusa Tenggara,11.9,ekonomi,False,0
+Lombok Tengah,NUSA TENGGARA BARAT,Nusa Tenggara,10.68,kesehatan,False,0
+Lombok Timur,NUSA TENGGARA BARAT,Nusa Tenggara,13.53,ekonomi,False,0
+Sumbawa,NUSA TENGGARA BARAT,Nusa Tenggara,11.79,ekonomi,False,0
+Dompu,NUSA TENGGARA BARAT,Nusa Tenggara,11.15,campuran,False,0
+Bima,NUSA TENGGARA BARAT,Nusa Tenggara,12.59,ekonomi,False,0
+Sumbawa Barat,NUSA TENGGARA BARAT,Nusa Tenggara,10.98,di bawah nilai dasar,False,0
+Lombok Utara,NUSA TENGGARA BARAT,Nusa Tenggara,20.74,kesehatan,False,1
+Kota Mataram,NUSA TENGGARA BARAT,Nusa Tenggara,7.15,di bawah nilai dasar,True,0
+Kota Bima,NUSA TENGGARA BARAT,Nusa Tenggara,7.33,di bawah nilai dasar,True,0
+Sumba Barat,NUSA TENGGARA TIMUR,Nusa Tenggara,26.47,kesehatan,False,1
+Sumba Timur,NUSA TENGGARA TIMUR,Nusa Tenggara,25.64,kesehatan,False,1
+Kupang,NUSA TENGGARA TIMUR,Nusa Tenggara,20.32,kesehatan,False,1
+Timor Tengah Selatan,NUSA TENGGARA TIMUR,Nusa Tenggara,24.5,kesehatan,False,1
+Timor Tengah Utara,NUSA TENGGARA TIMUR,Nusa Tenggara,20.17,kesehatan,False,0
+Belu,NUSA TENGGARA TIMUR,Nusa Tenggara,12.79,ekonomi,False,1
+Alor,NUSA TENGGARA TIMUR,Nusa Tenggara,18.29,kesehatan,False,1
+Lembata,NUSA TENGGARA TIMUR,Nusa Tenggara,23.27,ekonomi,False,1
+Flores Timur,NUSA TENGGARA TIMUR,Nusa Tenggara,10.88,ekonomi,False,0
+Sikka,NUSA TENGGARA TIMUR,Nusa Tenggara,11.25,ekonomi,False,0
+Ende,NUSA TENGGARA TIMUR,Nusa Tenggara,21.31,ekonomi,False,0
+Ngada,NUSA TENGGARA TIMUR,Nusa Tenggara,11.22,ekonomi,False,0
+Manggarai,NUSA TENGGARA TIMUR,Nusa Tenggara,18.1,ekonomi,False,0
+Rote Ndao,NUSA TENGGARA TIMUR,Nusa Tenggara,24.37,kesehatan,False,1
+Manggarai Barat,NUSA TENGGARA TIMUR,Nusa Tenggara,16.09,ekonomi,False,0
+Sumba Tengah,NUSA TENGGARA TIMUR,Nusa Tenggara,29.23,kesehatan,False,1
+Sumba Barat Daya,NUSA TENGGARA TIMUR,Nusa Tenggara,25.66,kesehatan,False,1
+Nagekeo,NUSA TENGGARA TIMUR,Nusa Tenggara,12.18,ekonomi,False,0
+Manggarai Timur,NUSA TENGGARA TIMUR,Nusa Tenggara,23.51,ekonomi,False,1
+Sabu Raijua,NUSA TENGGARA TIMUR,Nusa Tenggara,27.18,kesehatan,False,1
+Malaka,NUSA TENGGARA TIMUR,Nusa Tenggara,13.52,kesehatan,False,1
+Kota Kupang,NUSA TENGGARA TIMUR,Nusa Tenggara,7.57,di bawah nilai dasar,True,0
+Sambas,KALIMANTAN BARAT,Kalimantan,6.37,di bawah nilai dasar,False,0
+Bengkayang,KALIMANTAN BARAT,Kalimantan,5.83,di bawah nilai dasar,False,0
+Landak,KALIMANTAN BARAT,Kalimantan,8.9,di bawah nilai dasar,False,0
+Mempawah,KALIMANTAN BARAT,Kalimantan,4.49,di bawah nilai dasar,False,0
+Sanggau,KALIMANTAN BARAT,Kalimantan,4.61,di bawah nilai dasar,False,0
+Ketapang,KALIMANTAN BARAT,Kalimantan,8.44,di bawah nilai dasar,False,0
+Sintang,KALIMANTAN BARAT,Kalimantan,7.93,di bawah nilai dasar,False,0
+Kapuas Hulu,KALIMANTAN BARAT,Kalimantan,6.86,di bawah nilai dasar,False,0
+Sekadau,KALIMANTAN BARAT,Kalimantan,5.61,di bawah nilai dasar,False,0
+Melawi,KALIMANTAN BARAT,Kalimantan,10.51,ekonomi,False,0
+Kayong Utara,KALIMANTAN BARAT,Kalimantan,8.75,campuran,False,0
+Kubu Raya,KALIMANTAN BARAT,Kalimantan,3.99,di bawah nilai dasar,False,0
+Kota Pontianak,KALIMANTAN BARAT,Kalimantan,4.0,di bawah nilai dasar,True,0
+Kota Singkawang,KALIMANTAN BARAT,Kalimantan,4.28,di bawah nilai dasar,True,0
+Kotawaringin Barat,KALIMANTAN TENGAH,Kalimantan,4.27,di bawah nilai dasar,False,0
+Kotawaringin Timur,KALIMANTAN TENGAH,Kalimantan,5.83,di bawah nilai dasar,False,0
+Kapuas,KALIMANTAN TENGAH,Kalimantan,5.48,di bawah nilai dasar,False,0
+Barito Selatan,KALIMANTAN TENGAH,Kalimantan,4.94,di bawah nilai dasar,False,0
+Barito Utara,KALIMANTAN TENGAH,Kalimantan,5.52,di bawah nilai dasar,False,0
+Sukamara,KALIMANTAN TENGAH,Kalimantan,4.02,di bawah nilai dasar,False,0
+Lamandau,KALIMANTAN TENGAH,Kalimantan,3.33,di bawah nilai dasar,False,0
+Seruyan,KALIMANTAN TENGAH,Kalimantan,6.72,di bawah nilai dasar,False,0
+Katingan,KALIMANTAN TENGAH,Kalimantan,5.3,di bawah nilai dasar,False,0
+Pulang Pisau,KALIMANTAN TENGAH,Kalimantan,4.79,di bawah nilai dasar,False,0
+Gunung Mas,KALIMANTAN TENGAH,Kalimantan,5.48,di bawah nilai dasar,False,0
+Barito Timur,KALIMANTAN TENGAH,Kalimantan,6.1,di bawah nilai dasar,False,0
+Murung Raya,KALIMANTAN TENGAH,Kalimantan,6.19,di bawah nilai dasar,False,0
+Kota Palangka Raya,KALIMANTAN TENGAH,Kalimantan,3.62,di bawah nilai dasar,True,0
+Tanah Laut,KALIMANTAN SELATAN,Kalimantan,3.0,di bawah nilai dasar,False,0
+Kota Baru,KALIMANTAN SELATAN,Kalimantan,4.39,di bawah nilai dasar,False,0
+Banjar,KALIMANTAN SELATAN,Kalimantan,2.74,di bawah nilai dasar,False,0
+Barito Kuala,KALIMANTAN SELATAN,Kalimantan,4.31,di bawah nilai dasar,False,0
+Tapin,KALIMANTAN SELATAN,Kalimantan,2.91,di bawah nilai dasar,False,0
+Hulu Sungai Selatan,KALIMANTAN SELATAN,Kalimantan,3.12,di bawah nilai dasar,False,0
+Hulu Sungai Tengah,KALIMANTAN SELATAN,Kalimantan,5.03,di bawah nilai dasar,False,0
+Hulu Sungai Utara,KALIMANTAN SELATAN,Kalimantan,4.81,di bawah nilai dasar,False,0
+Tabalong,KALIMANTAN SELATAN,Kalimantan,4.67,di bawah nilai dasar,False,0
+Tanah Bumbu,KALIMANTAN SELATAN,Kalimantan,3.13,di bawah nilai dasar,False,0
+Balangan,KALIMANTAN SELATAN,Kalimantan,4.64,di bawah nilai dasar,False,0
+Kota Banjarmasin,KALIMANTAN SELATAN,Kalimantan,4.52,di bawah nilai dasar,True,0
+Kota Banjar Baru,KALIMANTAN SELATAN,Kalimantan,3.44,di bawah nilai dasar,True,0
+Paser,KALIMANTAN TIMUR,Kalimantan,8.13,di bawah nilai dasar,False,0
+Kutai Barat,KALIMANTAN TIMUR,Kalimantan,8.72,di bawah nilai dasar,False,0
+Kutai Kartanegara,KALIMANTAN TIMUR,Kalimantan,6.72,di bawah nilai dasar,False,0
+Kutai Timur,KALIMANTAN TIMUR,Kalimantan,8.07,di bawah nilai dasar,False,0
+Berau,KALIMANTAN TIMUR,Kalimantan,4.44,di bawah nilai dasar,False,0
+Penajam Paser Utara,KALIMANTAN TIMUR,Kalimantan,5.78,di bawah nilai dasar,False,0
+Mahakam Ulu,KALIMANTAN TIMUR,Kalimantan,10.09,di bawah nilai dasar,False,0
+Kota Balikpapan,KALIMANTAN TIMUR,Kalimantan,1.97,di bawah nilai dasar,True,0
+Kota Samarinda,KALIMANTAN TIMUR,Kalimantan,3.45,di bawah nilai dasar,True,0
+Kota Bontang,KALIMANTAN TIMUR,Kalimantan,3.21,di bawah nilai dasar,True,0
+Malinau,KALIMANTAN UTARA,Kalimantan,5.56,di bawah nilai dasar,False,0
+Bulungan,KALIMANTAN UTARA,Kalimantan,7.26,di bawah nilai dasar,False,0
+Tana Tidung,KALIMANTAN UTARA,Kalimantan,4.56,di bawah nilai dasar,False,0
+Nunukan,KALIMANTAN UTARA,Kalimantan,5.27,di bawah nilai dasar,False,0
+Kota Tarakan,KALIMANTAN UTARA,Kalimantan,5.03,di bawah nilai dasar,True,0
+Bolaang Mongondow,SULAWESI UTARA,Sulawesi,6.98,di bawah nilai dasar,False,0
+Minahasa,SULAWESI UTARA,Sulawesi,5.88,di bawah nilai dasar,False,0
+Kepulauan Sangihe,SULAWESI UTARA,Sulawesi,10.91,di bawah nilai dasar,False,0
+Kepulauan Talaud,SULAWESI UTARA,Sulawesi,8.34,di bawah nilai dasar,False,0
+Minahasa Selatan,SULAWESI UTARA,Sulawesi,8.26,di bawah nilai dasar,False,0
+Minahasa Utara,SULAWESI UTARA,Sulawesi,6.05,di bawah nilai dasar,False,0
+Bolaang Mongondow Utara,SULAWESI UTARA,Sulawesi,7.15,di bawah nilai dasar,False,0
+Siau Tagulandang Biaro,SULAWESI UTARA,Sulawesi,8.32,di bawah nilai dasar,False,0
+Minahasa Tenggara,SULAWESI UTARA,Sulawesi,10.31,di bawah nilai dasar,False,0
+Bolaang Mongondow Selatan,SULAWESI UTARA,Sulawesi,10.52,kesehatan,False,0
+Bolaang Mongondow Timur,SULAWESI UTARA,Sulawesi,5.32,di bawah nilai dasar,False,0
+Kota Manado,SULAWESI UTARA,Sulawesi,4.99,di bawah nilai dasar,True,0
+Kota Bitung,SULAWESI UTARA,Sulawesi,5.81,di bawah nilai dasar,True,0
+Kota Tomohon,SULAWESI UTARA,Sulawesi,4.86,di bawah nilai dasar,True,0
+Kota Kotamobagu,SULAWESI UTARA,Sulawesi,5.14,di bawah nilai dasar,True,0
+Banggai Kepulauan,SULAWESI TENGAH,Sulawesi,11.49,kesehatan,False,0
+Banggai,SULAWESI TENGAH,Sulawesi,6.23,di bawah nilai dasar,False,0
+Morowali,SULAWESI TENGAH,Sulawesi,10.38,kesehatan,False,0
+Poso,SULAWESI TENGAH,Sulawesi,12.9,campuran,False,0
+Donggala,SULAWESI TENGAH,Sulawesi,14.66,kesehatan,False,1
+Toli-Toli,SULAWESI TENGAH,Sulawesi,12.2,kesehatan,False,0
+Buol,SULAWESI TENGAH,Sulawesi,12.48,kesehatan,False,0
+Parigi Moutong,SULAWESI TENGAH,Sulawesi,13.51,kesehatan,False,0
+Tojo Una-Una,SULAWESI TENGAH,Sulawesi,14.67,kesehatan,False,1
+Sigi,SULAWESI TENGAH,Sulawesi,10.47,kesehatan,False,1
+Banggai Laut,SULAWESI TENGAH,Sulawesi,12.71,kesehatan,False,0
+Morowali Utara,SULAWESI TENGAH,Sulawesi,10.38,di bawah nilai dasar,False,0
+Kota Palu,SULAWESI TENGAH,Sulawesi,5.26,di bawah nilai dasar,True,0
+Kepulauan Selayar,SULAWESI SELATAN,Sulawesi,10.61,di bawah nilai dasar,False,0
+Bulukumba,SULAWESI SELATAN,Sulawesi,6.06,di bawah nilai dasar,False,0
+Bantaeng,SULAWESI SELATAN,Sulawesi,7.68,di bawah nilai dasar,False,0
+Jeneponto,SULAWESI SELATAN,Sulawesi,11.42,campuran,False,0
+Takalar,SULAWESI SELATAN,Sulawesi,7.27,di bawah nilai dasar,False,0
+Gowa,SULAWESI SELATAN,Sulawesi,6.64,di bawah nilai dasar,False,0
+Sinjai,SULAWESI SELATAN,Sulawesi,7.41,di bawah nilai dasar,False,0
+Maros,SULAWESI SELATAN,Sulawesi,8.9,di bawah nilai dasar,False,0
+Pangkajene Dan Kepulauan,SULAWESI SELATAN,Sulawesi,11.6,di bawah nilai dasar,False,0
+Barru,SULAWESI SELATAN,Sulawesi,8.0,di bawah nilai dasar,False,0
+Bone,SULAWESI SELATAN,Sulawesi,9.13,di bawah nilai dasar,False,0
+Soppeng,SULAWESI SELATAN,Sulawesi,6.65,di bawah nilai dasar,False,0
+Wajo,SULAWESI SELATAN,Sulawesi,5.86,di bawah nilai dasar,False,0
+Sidenreng Rappang,SULAWESI SELATAN,Sulawesi,4.91,di bawah nilai dasar,False,0
+Pinrang,SULAWESI SELATAN,Sulawesi,8.38,di bawah nilai dasar,False,0
+Enrekang,SULAWESI SELATAN,Sulawesi,10.73,di bawah nilai dasar,False,0
+Luwu,SULAWESI SELATAN,Sulawesi,10.97,di bawah nilai dasar,False,0
+Tana Toraja,SULAWESI SELATAN,Sulawesi,10.54,ekonomi,False,0
+Luwu Utara,SULAWESI SELATAN,Sulawesi,10.74,di bawah nilai dasar,False,0
+Luwu Timur,SULAWESI SELATAN,Sulawesi,5.79,di bawah nilai dasar,False,0
+Toraja Utara,SULAWESI SELATAN,Sulawesi,10.05,di bawah nilai dasar,False,0
+Kota Makassar,SULAWESI SELATAN,Sulawesi,4.43,di bawah nilai dasar,True,0
+Kota Parepare,SULAWESI SELATAN,Sulawesi,4.44,di bawah nilai dasar,True,0
+Kota Palopo,SULAWESI SELATAN,Sulawesi,7.18,di bawah nilai dasar,True,0
+Buton,SULAWESI TENGGARA,Sulawesi,13.46,kesehatan,False,0
+Muna,SULAWESI TENGGARA,Sulawesi,12.4,kesehatan,False,0
+Konawe,SULAWESI TENGGARA,Sulawesi,12.78,di bawah nilai dasar,False,0
+Kolaka,SULAWESI TENGGARA,Sulawesi,10.19,di bawah nilai dasar,False,0
+Konawe Selatan,SULAWESI TENGGARA,Sulawesi,11.18,kesehatan,False,0
+Bombana,SULAWESI TENGGARA,Sulawesi,10.14,kesehatan,False,0
+Wakatobi,SULAWESI TENGGARA,Sulawesi,13.4,kesehatan,False,0
+Kolaka Utara,SULAWESI TENGGARA,Sulawesi,12.94,kesehatan,False,0
+Buton Utara,SULAWESI TENGGARA,Sulawesi,13.22,kesehatan,False,0
+Konawe Utara,SULAWESI TENGGARA,Sulawesi,11.89,kesehatan,False,0
+Kolaka Timur,SULAWESI TENGGARA,Sulawesi,12.57,campuran,False,0
+Konawe Kepulauan,SULAWESI TENGGARA,Sulawesi,14.42,kesehatan,False,0
+Muna Barat,SULAWESI TENGGARA,Sulawesi,12.83,kesehatan,False,0
+Buton Tengah,SULAWESI TENGGARA,Sulawesi,13.4,kesehatan,False,0
+Buton Selatan,SULAWESI TENGGARA,Sulawesi,13.64,kesehatan,False,0
+Kota Kendari,SULAWESI TENGGARA,Sulawesi,4.18,di bawah nilai dasar,True,0
+Kota Baubau,SULAWESI TENGGARA,Sulawesi,6.83,di bawah nilai dasar,True,0
+Boalemo,GORONTALO,Sulawesi,16.37,kesehatan,False,0
+Gorontalo,GORONTALO,Sulawesi,14.89,kesehatan,False,0
+Pohuwato,GORONTALO,Sulawesi,15.24,kesehatan,False,0
+Bone Bolango,GORONTALO,Sulawesi,13.16,kesehatan,False,0
+Gorontalo Utara,GORONTALO,Sulawesi,15.89,kesehatan,False,0
+Kota Gorontalo,GORONTALO,Sulawesi,5.31,di bawah nilai dasar,True,0
+Majene,SULAWESI BARAT,Sulawesi,12.98,kesehatan,False,0
+Polewali Mandar,SULAWESI BARAT,Sulawesi,14.02,kesehatan,False,0
+Mamasa,SULAWESI BARAT,Sulawesi,13.66,ekonomi,False,0
+Mamuju,SULAWESI BARAT,Sulawesi,6.99,di bawah nilai dasar,False,0
+Mamuju Utara,SULAWESI BARAT,Sulawesi,4.96,kesehatan,False,0
+Mamuju Tengah,SULAWESI BARAT,Sulawesi,7.22,kesehatan,False,0
+Maluku Tenggara Barat,MALUKU,Maluku dan Papua,23.38,kesehatan,False,1
+Maluku Tenggara,MALUKU,Maluku dan Papua,21.16,kesehatan,False,0
+Maluku Tengah,MALUKU,Maluku dan Papua,16.71,kesehatan,False,0
+Buru,MALUKU,Maluku dan Papua,15.11,kesehatan,False,0
+Kepulauan Aru,MALUKU,Maluku dan Papua,23.1,kesehatan,False,1
+Seram Bagian Barat,MALUKU,Maluku dan Papua,21.85,kesehatan,False,1
+Seram Bagian Timur,MALUKU,Maluku dan Papua,20.9,kesehatan,False,1
+Maluku Barat Daya,MALUKU,Maluku dan Papua,27.65,kesehatan,False,1
+Buru Selatan,MALUKU,Maluku dan Papua,14.84,kesehatan,False,1
+Kota Ambon,MALUKU,Maluku dan Papua,4.34,di bawah nilai dasar,True,0
+Kota Tual,MALUKU,Maluku dan Papua,19.39,kesehatan,True,0
+Halmahera Barat,MALUKU UTARA,Maluku dan Papua,7.9,kesehatan,False,0
+Halmahera Tengah,MALUKU UTARA,Maluku dan Papua,9.16,kesehatan,False,0
+Kepulauan Sula,MALUKU UTARA,Maluku dan Papua,7.65,kesehatan,False,1
+Halmahera Selatan,MALUKU UTARA,Maluku dan Papua,4.81,kesehatan,False,0
+Halmahera Utara,MALUKU UTARA,Maluku dan Papua,4.35,di bawah nilai dasar,False,0
+Halmahera Timur,MALUKU UTARA,Maluku dan Papua,10.54,di bawah nilai dasar,False,0
+Pulau Morotai,MALUKU UTARA,Maluku dan Papua,4.49,campuran,False,0
+Pulau Taliabu,MALUKU UTARA,Maluku dan Papua,6.63,kesehatan,False,1
+Kota Ternate,MALUKU UTARA,Maluku dan Papua,3.34,di bawah nilai dasar,True,0
+Kota Tidore Kepulauan,MALUKU UTARA,Maluku dan Papua,6.54,di bawah nilai dasar,True,0
+Fakfak,PAPUA BARAT,Maluku dan Papua,19.86,kesehatan,False,0
+Kaimana,PAPUA BARAT,Maluku dan Papua,13.83,kesehatan,False,0
+Teluk Wondama,PAPUA BARAT,Maluku dan Papua,27.57,kesehatan,False,1
+Teluk Bintuni,PAPUA BARAT,Maluku dan Papua,25.34,kesehatan,False,1
+Manokwari,PAPUA BARAT,Maluku dan Papua,17.38,di bawah nilai dasar,False,0
+Manokwari Selatan,PAPUA BARAT,Maluku dan Papua,26.52,kesehatan,False,1
+Pegunungan Arfak,PAPUA BARAT,Maluku dan Papua,30.88,kesehatan,False,1
+Raja Ampat,PAPUA BARAT DAYA,Maluku dan Papua,16.57,kesehatan,False,0
+Sorong,PAPUA BARAT DAYA,Maluku dan Papua,25.1,kesehatan,False,1
+Sorong Selatan,PAPUA BARAT DAYA,Maluku dan Papua,17.66,kesehatan,False,1
+Maybrat,PAPUA BARAT DAYA,Maluku dan Papua,29.0,kesehatan,False,1
+Tambrauw,PAPUA BARAT DAYA,Maluku dan Papua,28.94,kesehatan,False,1
+Kota Sorong,PAPUA BARAT DAYA,Maluku dan Papua,13.55,di bawah nilai dasar,True,0
+Jayapura,PAPUA,Maluku dan Papua,13.03,kesehatan,False,0
+Kepulauan Yapen,PAPUA,Maluku dan Papua,28.0,kesehatan,False,0
+Biak Numfor,PAPUA,Maluku dan Papua,25.73,kesehatan,False,0
+Sarmi,PAPUA,Maluku dan Papua,15.17,kesehatan,False,0
+Keerom,PAPUA,Maluku dan Papua,17.76,kesehatan,False,1
+Waropen,PAPUA,Maluku dan Papua,32.6,kesehatan,False,1
+Supiori,PAPUA,Maluku dan Papua,42.56,kesehatan,False,1
+Mamberamo Raya,PAPUA,Maluku dan Papua,35.09,kesehatan,False,1
+Kota Jayapura,PAPUA,Maluku dan Papua,12.03,di bawah nilai dasar,True,0
+Merauke,PAPUA SELATAN,Maluku dan Papua,11.31,kesehatan,False,0
+Boven Digoel,PAPUA SELATAN,Maluku dan Papua,21.96,kesehatan,False,1
+Mappi,PAPUA SELATAN,Maluku dan Papua,28.46,kesehatan,False,1
+Asmat,PAPUA SELATAN,Maluku dan Papua,28.47,kesehatan,False,1
+Mimika,PAPUA TENGAH,Maluku dan Papua,13.7,di bawah nilai dasar,False,0
+Dogiyai,PAPUA TENGAH,Maluku dan Papua,29.34,kesehatan,False,1
+Deiyai,PAPUA TENGAH,Maluku dan Papua,37.29,kesehatan,False,1
+Nabire,PAPUA TENGAH,Maluku dan Papua,22.65,kesehatan,False,1
+Paniai,PAPUA TENGAH,Maluku dan Papua,36.31,kesehatan,False,1
+Intan Jaya,PAPUA TENGAH,Maluku dan Papua,39.21,kesehatan,False,1
+Puncak,PAPUA TENGAH,Maluku dan Papua,36.94,kesehatan,False,1
+Puncak Jaya,PAPUA TENGAH,Maluku dan Papua,35.46,kesehatan,False,1
+Nduga,PAPUA PEGUNUNGAN,Maluku dan Papua,32.89,kesehatan,False,1
+Jayawijaya,PAPUA PEGUNUNGAN,Maluku dan Papua,29.08,kesehatan,False,1
+Lanny Jaya,PAPUA PEGUNUNGAN,Maluku dan Papua,31.59,kesehatan,False,1
+Tolikara,PAPUA PEGUNUNGAN,Maluku dan Papua,28.75,kesehatan,False,1
+Mamberamo Tengah,PAPUA PEGUNUNGAN,Maluku dan Papua,32.2,kesehatan,False,1
+Yalimo,PAPUA PEGUNUNGAN,Maluku dan Papua,27.35,kesehatan,False,1
+Yahukimo,PAPUA PEGUNUNGAN,Maluku dan Papua,30.61,kesehatan,False,1
+Pegunungan Bintang,PAPUA PEGUNUNGAN,Maluku dan Papua,25.87,kesehatan,False,1

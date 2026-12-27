@@ -1,0 +1,15 @@
+tahun,fitur,rho_fitur_shap,hipotesis,shap_sesuai_hipotesis,koefisien_linear,shap_searah_linear
+2023,rls,-0.742,negatif,True,-1.321,True
+2023,tpt,-0.214,ambigu,,-0.359,True
+2023,pdrb_per_kapita,-0.93,negatif,True,-0.61,True
+2023,pangsa_sektor_primer,0.55,positif,True,-0.132,False
+2023,sanitasi_layak,0.086,negatif,False,-0.728,False
+2023,air_minum_layak,-0.181,negatif,True,-0.205,True
+2023,uhh,-0.933,negatif,True,-2.41,True
+2025,rls,-0.732,negatif,True,-1.186,True
+2025,tpt,-0.71,ambigu,,-0.161,True
+2025,pdrb_per_kapita,-0.948,negatif,True,-0.644,True
+2025,pangsa_sektor_primer,0.58,positif,True,-0.115,False
+2025,sanitasi_layak,-0.738,negatif,True,-0.774,True
+2025,air_minum_layak,-0.469,negatif,True,-0.031,True
+2025,uhh,-0.931,negatif,True,-2.406,True

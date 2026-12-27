@@ -1,0 +1,15 @@
+tahun,fitur,koefisien,ik95_bawah,ik95_atas,hipotesis,arah_titik_sesuai,sesuai_hipotesis
+2023,rls,-1.321,-2.376,-0.297,negatif,True,True
+2023,tpt,-0.359,-0.917,0.123,ambigu,,tidak signifikan
+2023,pdrb_per_kapita,-0.61,-1.195,0.141,negatif,True,tidak signifikan
+2023,pangsa_sektor_primer,-0.132,-0.846,0.634,positif,False,tidak signifikan
+2023,sanitasi_layak,-0.728,-1.748,0.072,negatif,True,tidak signifikan
+2023,air_minum_layak,-0.205,-1.045,0.494,negatif,True,tidak signifikan
+2023,uhh,-2.41,-3.218,-1.035,negatif,True,True
+2025,rls,-1.186,-2.15,-0.375,negatif,True,True
+2025,tpt,-0.161,-0.703,0.328,ambigu,,tidak signifikan
+2025,pdrb_per_kapita,-0.644,-1.05,-0.065,negatif,True,True
+2025,pangsa_sektor_primer,-0.115,-0.789,0.555,positif,False,tidak signifikan
+2025,sanitasi_layak,-0.774,-1.737,-0.003,negatif,True,True
+2025,air_minum_layak,-0.031,-0.838,0.55,negatif,True,tidak signifikan
+2025,uhh,-2.406,-3.063,-1.189,negatif,True,True

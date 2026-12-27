@@ -1,0 +1,5 @@
+tahun,variabel,n_kota,n_kabupaten,median_kota,median_kabupaten,p_mann_whitney
+2023,tpt,98,416,6.06,3.52,0.0
+2023,p0,98,416,5.995,11.03,0.0
+2025,tpt,98,416,5.705,3.5,0.0
+2025,p0,98,416,5.225,10.055,0.0

@@ -1,0 +1,7 @@
+uji,model,rmse,mae,r2
+spasial 2025 (Bagian 5),linear,4.422,3.26,0.427
+spasial temporal,linear,4.429,3.289,0.428
+temporal,linear,3.84,2.811,0.692
+spasial 2025 (Bagian 5),random_forest,4.167,3.105,0.512
+spasial temporal,random_forest,4.229,3.151,0.502
+temporal,random_forest,3.422,2.47,0.756

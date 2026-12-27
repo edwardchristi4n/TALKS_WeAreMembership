@@ -1,0 +1,515 @@
+kab_kota,provinsi,p0,tipe,frek_uhh,frek_pdrb_per_kapita,frek_campuran,frek_bawah,frek_uhh_dominan
+Simeulue,ACEH,15.52,uhh,0.979,0.005,0.0,0.0,0.995
+Aceh Singkil,ACEH,17.07,uhh,0.932,0.01,0.021,0.0,0.969
+Aceh Selatan,ACEH,9.89,uhh,0.948,0.01,0.0,0.026,0.964
+Aceh Tenggara,ACEH,9.78,pdrb_per_kapita,0.052,0.526,0.068,0.328,0.062
+Aceh Timur,ACEH,11.24,campuran,0.161,0.172,0.312,0.292,0.177
+Aceh Tengah,ACEH,12.29,campuran,0.13,0.099,0.427,0.297,0.146
+Aceh Barat,ACEH,15.5,campuran,0.422,0.0,0.281,0.286,0.427
+Aceh Besar,ACEH,11.05,bawah,0.031,0.094,0.188,0.677,0.036
+Pidie,ACEH,16.46,uhh,0.974,0.005,0.01,0.0,0.984
+Bireuen,ACEH,10.3,bawah,0.0,0.047,0.016,0.932,0.0
+Aceh Utara,ACEH,14.27,campuran,0.089,0.057,0.568,0.234,0.104
+Aceh Barat Daya,ACEH,13.3,uhh,0.974,0.01,0.0,0.0,0.99
+Gayo Lues,ACEH,16.77,uhh,0.969,0.005,0.016,0.0,0.979
+Aceh Tamiang,ACEH,10.84,campuran,0.016,0.141,0.203,0.583,0.026
+Nagan Raya,ACEH,15.42,bawah,0.099,0.0,0.484,0.406,0.099
+Aceh Jaya,ACEH,10.37,uhh,0.964,0.01,0.0,0.01,0.979
+Bener Meriah,ACEH,16.2,campuran,0.078,0.182,0.469,0.151,0.094
+Pidie Jaya,ACEH,16.12,pdrb_per_kapita,0.073,0.708,0.073,0.089,0.089
+Kota Banda Aceh,ACEH,5.45,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Sabang,ACEH,12.75,bawah,0.0,0.01,0.062,0.922,0.0
+Kota Langsa,ACEH,8.59,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Lhokseumawe,ACEH,9.01,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Subulussalam,ACEH,13.88,uhh,0.943,0.01,0.01,0.0,0.979
+Nias,SUMATERA UTARA,14.51,campuran,0.073,0.0,0.885,0.0,0.083
+Mandailing Natal,SUMATERA UTARA,7.91,bawah,0.302,0.016,0.328,0.302,0.312
+Tapanuli Selatan,SUMATERA UTARA,6.16,bawah,0.385,0.0,0.047,0.562,0.385
+Tapanuli Tengah,SUMATERA UTARA,11.03,bawah,0.344,0.089,0.203,0.307,0.359
+Tapanuli Utara,SUMATERA UTARA,7.47,bawah,0.0,0.052,0.026,0.88,0.005
+Toba Samosir,SUMATERA UTARA,7.21,bawah,0.0,0.0,0.01,0.99,0.0
+Labuhan Batu,SUMATERA UTARA,7.37,bawah,0.0,0.0,0.0,1.0,0.0
+Asahan,SUMATERA UTARA,7.18,bawah,0.0,0.0,0.0,1.0,0.0
+Simalungun,SUMATERA UTARA,6.91,bawah,0.0,0.0,0.0,1.0,0.0
+Dairi,SUMATERA UTARA,6.98,bawah,0.0,0.047,0.016,0.885,0.0
+Karo,SUMATERA UTARA,6.66,bawah,0.0,0.0,0.0,1.0,0.0
+Deli Serdang,SUMATERA UTARA,3.11,bawah,0.0,0.0,0.0,1.0,0.0
+Langkat,SUMATERA UTARA,8.42,bawah,0.0,0.0,0.0,1.0,0.0
+Nias Selatan,SUMATERA UTARA,16.16,campuran,0.219,0.036,0.698,0.0,0.229
+Humbang Hasundutan,SUMATERA UTARA,7.8,bawah,0.0,0.016,0.036,0.896,0.0
+Pakpak Bharat,SUMATERA UTARA,6.4,campuran,0.047,0.24,0.234,0.354,0.062
+Samosir,SUMATERA UTARA,10.79,bawah,0.0,0.031,0.057,0.859,0.0
+Serdang Bedagai,SUMATERA UTARA,6.18,bawah,0.0,0.0,0.0,1.0,0.0
+Batu Bara,SUMATERA UTARA,10.1,bawah,0.0,0.0,0.0,1.0,0.0
+Padang Lawas Utara,SUMATERA UTARA,8.04,bawah,0.333,0.0,0.005,0.661,0.333
+Padang Lawas,SUMATERA UTARA,7.32,uhh,0.62,0.0,0.021,0.354,0.625
+Labuhan Batu Selatan,SUMATERA UTARA,6.8,bawah,0.0,0.0,0.005,0.995,0.0
+Labuhan Batu Utara,SUMATERA UTARA,8.42,bawah,0.0,0.0,0.0,1.0,0.0
+Nias Utara,SUMATERA UTARA,20.79,pdrb_per_kapita,0.094,0.286,0.469,0.01,0.109
+Nias Barat,SUMATERA UTARA,22.47,pdrb_per_kapita,0.094,0.51,0.266,0.0,0.104
+Kota Sibolga,SUMATERA UTARA,10.28,bawah,0.0,0.0,0.005,0.984,0.0
+Kota Tanjung Balai,SUMATERA UTARA,10.67,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Pematang Siantar,SUMATERA UTARA,6.24,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Tebing Tinggi,SUMATERA UTARA,8.74,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Medan,SUMATERA UTARA,7.25,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Binjai,SUMATERA UTARA,4.71,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Padangsidimpuan,SUMATERA UTARA,5.61,bawah,0.0,0.005,0.026,0.927,0.0
+Kota Gunungsitoli,SUMATERA UTARA,13.85,bawah,0.005,0.052,0.365,0.505,0.005
+Kepulauan Mentawai,SUMATERA BARAT,13.22,uhh,0.833,0.0,0.01,0.156,0.833
+Pesisir Selatan,SUMATERA BARAT,6.52,bawah,0.021,0.109,0.031,0.818,0.026
+Solok,SUMATERA BARAT,6.52,bawah,0.016,0.016,0.208,0.698,0.021
+Sijunjung,SUMATERA BARAT,5.15,bawah,0.021,0.031,0.073,0.859,0.021
+Tanah Datar,SUMATERA BARAT,3.59,bawah,0.0,0.036,0.031,0.911,0.0
+Padang Pariaman,SUMATERA BARAT,5.86,bawah,0.0,0.0,0.0,1.0,0.0
+Agam,SUMATERA BARAT,5.97,bawah,0.0,0.016,0.0,0.984,0.0
+Lima Puluh Kota,SUMATERA BARAT,6.1,bawah,0.0,0.0,0.021,0.974,0.0
+Pasaman,SUMATERA BARAT,6.02,bawah,0.026,0.026,0.198,0.667,0.036
+Solok Selatan,SUMATERA BARAT,6.0,bawah,0.021,0.042,0.229,0.63,0.031
+Dharmasraya,SUMATERA BARAT,4.61,bawah,0.0,0.0,0.005,0.995,0.0
+Pasaman Barat,SUMATERA BARAT,6.3,bawah,0.073,0.062,0.109,0.719,0.083
+Kota Padang,SUMATERA BARAT,3.63,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Solok,SUMATERA BARAT,2.91,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Sawah Lunto,SUMATERA BARAT,2.72,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Padang Panjang,SUMATERA BARAT,4.97,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Bukittinggi,SUMATERA BARAT,3.78,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Payakumbuh,SUMATERA BARAT,4.95,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Pariaman,SUMATERA BARAT,3.83,bawah,0.0,0.0,0.0,1.0,0.0
+Kuantan Singingi,RIAU,6.99,bawah,0.0,0.0,0.026,0.964,0.0
+Indragiri Hulu,RIAU,5.83,bawah,0.0,0.0,0.0,1.0,0.0
+Indragiri Hilir,RIAU,4.95,bawah,0.01,0.0,0.068,0.911,0.01
+Pelalawan,RIAU,7.24,bawah,0.0,0.0,0.0,1.0,0.0
+Siak,RIAU,4.4,bawah,0.0,0.0,0.0,1.0,0.0
+Kampar,RIAU,6.29,bawah,0.0,0.0,0.0,1.0,0.0
+Rokan Hulu,RIAU,8.71,bawah,0.0,0.0,0.0,1.0,0.0
+Bengkalis,RIAU,6.08,bawah,0.0,0.0,0.0,1.0,0.0
+Rokan Hilir,RIAU,7.16,bawah,0.0,0.0,0.0,1.0,0.0
+Kepulauan Meranti,RIAU,20.51,campuran,0.234,0.0,0.385,0.359,0.245
+Kota Pekanbaru,RIAU,3.19,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Dumai,RIAU,3.08,bawah,0.0,0.0,0.0,1.0,0.0
+Kerinci,JAMBI,7.48,bawah,0.0,0.0,0.0,0.995,0.0
+Merangin,JAMBI,8.07,bawah,0.0,0.0,0.0,1.0,0.0
+Sarolangun,JAMBI,8.74,bawah,0.0,0.0,0.0,1.0,0.0
+Batang Hari,JAMBI,8.27,bawah,0.0,0.0,0.0,1.0,0.0
+Muaro Jambi,JAMBI,4.32,bawah,0.0,0.0,0.0,1.0,0.0
+Tanjung Jabung Timur,JAMBI,9.96,bawah,0.0,0.0,0.052,0.938,0.0
+Tanjung Jabung Barat,JAMBI,9.67,bawah,0.0,0.0,0.005,0.984,0.0
+Tebo,JAMBI,5.97,bawah,0.0,0.0,0.026,0.958,0.0
+Bungo,JAMBI,5.17,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Jambi,JAMBI,7.69,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Sungai Penuh,JAMBI,3.23,bawah,0.0,0.0,0.0,1.0,0.0
+Ogan Komering Ulu,SUMATERA SELATAN,10.08,bawah,0.0,0.0,0.005,0.995,0.0
+Ogan Komering Ilir,SUMATERA SELATAN,11.84,bawah,0.0,0.0,0.146,0.823,0.0
+Muara Enim,SUMATERA SELATAN,9.45,bawah,0.0,0.0,0.0,1.0,0.0
+Lahat,SUMATERA SELATAN,13.69,bawah,0.0,0.0,0.307,0.651,0.0
+Musi Rawas,SUMATERA SELATAN,12.67,bawah,0.0,0.0,0.37,0.583,0.0
+Musi Banyuasin,SUMATERA SELATAN,9.97,bawah,0.0,0.0,0.0,1.0,0.0
+Banyu Asin,SUMATERA SELATAN,8.48,bawah,0.0,0.01,0.031,0.943,0.0
+Ogan Komering Ulu Selatan,SUMATERA SELATAN,9.17,pdrb_per_kapita,0.042,0.63,0.016,0.271,0.042
+Ogan Komering Ulu Timur,SUMATERA SELATAN,8.86,bawah,0.005,0.036,0.005,0.943,0.005
+Ogan Ilir,SUMATERA SELATAN,11.69,pdrb_per_kapita,0.021,0.234,0.172,0.479,0.026
+Empat Lawang,SUMATERA SELATAN,10.48,uhh,0.583,0.167,0.198,0.0,0.625
+Penukal Abab Lematang Ilir,SUMATERA SELATAN,9.27,bawah,0.0,0.021,0.068,0.906,0.0
+Musi Rawas Utara,SUMATERA SELATAN,15.25,campuran,0.036,0.073,0.505,0.318,0.042
+Kota Palembang,SUMATERA SELATAN,9.04,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Prabumulih,SUMATERA SELATAN,9.75,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Pagar Alam,SUMATERA SELATAN,7.7,bawah,0.021,0.458,0.01,0.495,0.021
+Kota Lubuklinggau,SUMATERA SELATAN,10.49,bawah,0.0,0.005,0.0,0.995,0.0
+Bengkulu Selatan,BENGKULU,15.72,campuran,0.078,0.156,0.302,0.354,0.094
+Rejang Lebong,BENGKULU,11.71,campuran,0.016,0.12,0.198,0.594,0.021
+Bengkulu Utara,BENGKULU,10.07,bawah,0.016,0.099,0.208,0.625,0.026
+Kaur,BENGKULU,15.82,campuran,0.062,0.193,0.396,0.255,0.078
+Seluma,BENGKULU,15.98,pdrb_per_kapita,0.089,0.698,0.115,0.005,0.104
+Mukomuko,BENGKULU,10.05,bawah,0.0,0.188,0.109,0.635,0.0
+Lebong,BENGKULU,10.1,campuran,0.01,0.036,0.568,0.297,0.01
+Kepahiang,BENGKULU,10.38,bawah,0.036,0.109,0.198,0.599,0.052
+Bengkulu Tengah,BENGKULU,9.74,bawah,0.005,0.0,0.224,0.766,0.005
+Kota Bengkulu,BENGKULU,11.91,bawah,0.0,0.0,0.0,1.0,0.0
+Lampung Barat,LAMPUNG,9.93,bawah,0.005,0.219,0.057,0.667,0.005
+Tanggamus,LAMPUNG,10.1,bawah,0.005,0.182,0.089,0.677,0.01
+Lampung Selatan,LAMPUNG,12.05,bawah,0.0,0.0,0.036,0.964,0.0
+Lampung Timur,LAMPUNG,12.15,bawah,0.01,0.125,0.156,0.651,0.01
+Lampung Tengah,LAMPUNG,9.59,bawah,0.0,0.0,0.0,1.0,0.0
+Lampung Utara,LAMPUNG,15.78,bawah,0.021,0.104,0.214,0.62,0.021
+Way Kanan,LAMPUNG,9.36,bawah,0.0,0.031,0.005,0.964,0.0
+Tulangbawang,LAMPUNG,7.54,bawah,0.0,0.0,0.0,1.0,0.0
+Pesawaran,LAMPUNG,10.93,bawah,0.0,0.026,0.021,0.953,0.0
+Pringsewu,LAMPUNG,7.6,bawah,0.0,0.0,0.0,1.0,0.0
+Mesuji,LAMPUNG,5.92,bawah,0.0,0.0,0.005,0.974,0.0
+Tulang Bawang Barat,LAMPUNG,6.72,bawah,0.0,0.0,0.0,1.0,0.0
+Pesisir Barat,LAMPUNG,12.13,pdrb_per_kapita,0.021,0.245,0.177,0.469,0.031
+Kota Bandar Lampung,LAMPUNG,6.95,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Metro,LAMPUNG,6.44,bawah,0.0,0.0,0.0,1.0,0.0
+Bangka,KEP. BANGKA BELITUNG,4.71,bawah,0.0,0.0,0.0,1.0,0.0
+Belitung,KEP. BANGKA BELITUNG,6.44,bawah,0.0,0.0,0.0,1.0,0.0
+Bangka Barat,KEP. BANGKA BELITUNG,2.92,bawah,0.167,0.0,0.036,0.797,0.167
+Bangka Tengah,KEP. BANGKA BELITUNG,6.7,bawah,0.0,0.0,0.0,1.0,0.0
+Bangka Selatan,KEP. BANGKA BELITUNG,4.17,bawah,0.203,0.0,0.203,0.594,0.203
+Belitung Timur,KEP. BANGKA BELITUNG,6.69,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Pangkal Pinang,KEP. BANGKA BELITUNG,4.5,bawah,0.0,0.0,0.0,1.0,0.0
+Karimun,KEPULAUAN RIAU,5.16,bawah,0.0,0.0,0.0,1.0,0.0
+Bintan,KEPULAUAN RIAU,4.77,bawah,0.0,0.0,0.0,1.0,0.0
+Natuna,KEPULAUAN RIAU,4.81,bawah,0.0,0.0,0.0,1.0,0.0
+Lingga,KEPULAUAN RIAU,9.12,bawah,0.0,0.0,0.0,1.0,0.0
+Kepulauan Anambas,KEPULAUAN RIAU,6.35,campuran,0.0,0.005,0.688,0.26,0.0
+Kota Batam,KEPULAUAN RIAU,3.81,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Tanjung Pinang,KEPULAUAN RIAU,5.96,bawah,0.0,0.0,0.0,1.0,0.0
+Kepulauan Seribu,DKI JAKARTA,12.37,bawah,0.0,0.0,0.016,0.979,0.0
+Kota Jakarta Selatan,DKI JAKARTA,3.23,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Jakarta Timur,DKI JAKARTA,3.94,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Jakarta Pusat,DKI JAKARTA,4.7,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Jakarta Barat,DKI JAKARTA,3.91,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Jakarta Utara,DKI JAKARTA,6.33,bawah,0.0,0.0,0.0,1.0,0.0
+Bogor,JAWA BARAT,6.26,bawah,0.0,0.0,0.0,1.0,0.0
+Sukabumi,JAWA BARAT,6.41,bawah,0.0,0.057,0.125,0.76,0.0
+Cianjur,JAWA BARAT,9.82,pdrb_per_kapita,0.031,0.578,0.089,0.229,0.036
+Bandung,JAWA BARAT,6.04,bawah,0.0,0.0,0.0,1.0,0.0
+Garut,JAWA BARAT,9.39,bawah,0.021,0.281,0.115,0.526,0.021
+Tasikmalaya,JAWA BARAT,10.15,pdrb_per_kapita,0.031,0.479,0.135,0.297,0.031
+Ciamis,JAWA BARAT,7.19,bawah,0.0,0.0,0.0,1.0,0.0
+Kuningan,JAWA BARAT,10.74,bawah,0.0,0.042,0.026,0.932,0.0
+Cirebon,JAWA BARAT,10.23,bawah,0.0,0.109,0.01,0.88,0.0
+Majalengka,JAWA BARAT,10.31,bawah,0.0,0.042,0.005,0.932,0.0
+Sumedang,JAWA BARAT,8.81,bawah,0.0,0.0,0.0,1.0,0.0
+Indramayu,JAWA BARAT,11.02,bawah,0.0,0.0,0.036,0.958,0.0
+Subang,JAWA BARAT,9.23,bawah,0.0,0.016,0.005,0.979,0.0
+Purwakarta,JAWA BARAT,7.87,bawah,0.0,0.0,0.0,1.0,0.0
+Karawang,JAWA BARAT,7.08,bawah,0.0,0.0,0.0,1.0,0.0
+Bekasi,JAWA BARAT,4.36,bawah,0.0,0.0,0.0,1.0,0.0
+Bandung Barat,JAWA BARAT,9.87,bawah,0.0,0.01,0.036,0.906,0.0
+Pangandaran,JAWA BARAT,8.03,bawah,0.0,0.083,0.042,0.839,0.0
+Kota Bogor,JAWA BARAT,5.89,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Sukabumi,JAWA BARAT,6.9,bawah,0.0,0.0,0.021,0.958,0.0
+Kota Bandung,JAWA BARAT,3.78,bawah,0.0,0.0,0.0,0.995,0.0
+Kota Cirebon,JAWA BARAT,8.66,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Bekasi,JAWA BARAT,3.96,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Depok,JAWA BARAT,2.31,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Cimahi,JAWA BARAT,4.2,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Tasikmalaya,JAWA BARAT,10.84,bawah,0.0,0.005,0.01,0.964,0.0
+Kota Banjar,JAWA BARAT,5.73,bawah,0.0,0.031,0.0,0.969,0.0
+Cilacap,JAWA TENGAH,9.41,bawah,0.0,0.0,0.0,1.0,0.0
+Banyumas,JAWA TENGAH,11.15,bawah,0.0,0.021,0.031,0.948,0.0
+Purbalingga,JAWA TENGAH,12.55,bawah,0.026,0.188,0.281,0.448,0.036
+Banjarnegara,JAWA TENGAH,13.28,pdrb_per_kapita,0.031,0.349,0.354,0.167,0.042
+Kebumen,JAWA TENGAH,13.58,pdrb_per_kapita,0.047,0.521,0.031,0.38,0.047
+Purworejo,JAWA TENGAH,10.06,bawah,0.0,0.031,0.0,0.969,0.0
+Wonosobo,JAWA TENGAH,13.34,pdrb_per_kapita,0.031,0.344,0.375,0.161,0.042
+Magelang,JAWA TENGAH,9.9,bawah,0.0,0.016,0.0,0.979,0.0
+Boyolali,JAWA TENGAH,8.71,bawah,0.0,0.0,0.0,0.995,0.0
+Klaten,JAWA TENGAH,11.0,bawah,0.0,0.0,0.0,1.0,0.0
+Sukoharjo,JAWA TENGAH,6.83,bawah,0.0,0.0,0.0,1.0,0.0
+Wonogiri,JAWA TENGAH,9.59,bawah,0.0,0.135,0.036,0.776,0.0
+Karanganyar,JAWA TENGAH,8.48,bawah,0.0,0.0,0.0,1.0,0.0
+Sragen,JAWA TENGAH,11.22,bawah,0.0,0.0,0.0,0.995,0.0
+Grobogan,JAWA TENGAH,10.63,pdrb_per_kapita,0.052,0.74,0.031,0.115,0.062
+Blora,JAWA TENGAH,10.58,bawah,0.0,0.146,0.115,0.708,0.0
+Rembang,JAWA TENGAH,13.01,bawah,0.01,0.198,0.172,0.542,0.01
+Pati,JAWA TENGAH,8.24,bawah,0.0,0.0,0.0,1.0,0.0
+Kudus,JAWA TENGAH,6.59,bawah,0.0,0.0,0.0,1.0,0.0
+Jepara,JAWA TENGAH,5.79,bawah,0.0,0.0,0.0,1.0,0.0
+Demak,JAWA TENGAH,10.87,bawah,0.005,0.083,0.0,0.906,0.005
+Semarang,JAWA TENGAH,6.3,bawah,0.0,0.0,0.0,1.0,0.0
+Temanggung,JAWA TENGAH,7.78,bawah,0.0,0.047,0.047,0.87,0.0
+Kendal,JAWA TENGAH,8.4,bawah,0.0,0.0,0.0,1.0,0.0
+Batang,JAWA TENGAH,7.79,bawah,0.0,0.0,0.005,0.995,0.0
+Pekalongan,JAWA TENGAH,8.05,bawah,0.01,0.177,0.01,0.786,0.01
+Pemalang,JAWA TENGAH,13.32,pdrb_per_kapita,0.047,0.474,0.406,0.031,0.052
+Tegal,JAWA TENGAH,6.16,bawah,0.0,0.042,0.016,0.943,0.0
+Brebes,JAWA TENGAH,14.15,campuran,0.031,0.151,0.677,0.104,0.031
+Kota Magelang,JAWA TENGAH,5.68,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Surakarta,JAWA TENGAH,7.69,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Salatiga,JAWA TENGAH,4.2,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Semarang,JAWA TENGAH,3.8,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Pekalongan,JAWA TENGAH,6.14,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Tegal,JAWA TENGAH,7.28,bawah,0.0,0.0,0.0,1.0,0.0
+Kulon Progo,D I YOGYAKARTA,14.53,bawah,0.005,0.219,0.156,0.536,0.01
+Bantul,D I YOGYAKARTA,11.54,bawah,0.0,0.078,0.01,0.896,0.005
+Gunung Kidul,D I YOGYAKARTA,14.15,pdrb_per_kapita,0.005,0.25,0.214,0.443,0.01
+Sleman,D I YOGYAKARTA,6.71,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Yogyakarta,D I YOGYAKARTA,6.14,bawah,0.0,0.0,0.0,1.0,0.0
+Pacitan,JAWA TIMUR,12.97,pdrb_per_kapita,0.005,0.24,0.188,0.484,0.01
+Ponorogo,JAWA TIMUR,8.86,bawah,0.016,0.245,0.01,0.724,0.016
+Trenggalek,JAWA TIMUR,10.29,bawah,0.0,0.115,0.016,0.859,0.0
+Tulungagung,JAWA TIMUR,5.96,bawah,0.0,0.0,0.0,1.0,0.0
+Blitar,JAWA TIMUR,7.57,bawah,0.0,0.0,0.0,1.0,0.0
+Kediri,JAWA TIMUR,9.81,bawah,0.0,0.016,0.0,0.984,0.0
+Malang,JAWA TIMUR,8.78,bawah,0.0,0.0,0.0,1.0,0.0
+Lumajang,JAWA TIMUR,8.6,bawah,0.0,0.062,0.13,0.776,0.0
+Jember,JAWA TIMUR,8.67,campuran,0.0,0.01,0.609,0.354,0.0
+Banyuwangi,JAWA TIMUR,6.13,bawah,0.0,0.0,0.0,1.0,0.0
+Bondowoso,JAWA TIMUR,12.2,campuran,0.01,0.026,0.911,0.005,0.01
+Situbondo,JAWA TIMUR,11.17,campuran,0.016,0.089,0.635,0.193,0.026
+Probolinggo,JAWA TIMUR,16.31,campuran,0.0,0.01,0.906,0.052,0.0
+Pasuruan,JAWA TIMUR,8.21,bawah,0.0,0.0,0.0,1.0,0.0
+Sidoarjo,JAWA TIMUR,4.4,bawah,0.0,0.0,0.0,1.0,0.0
+Mojokerto,JAWA TIMUR,8.79,bawah,0.0,0.0,0.0,1.0,0.0
+Jombang,JAWA TIMUR,8.36,bawah,0.0,0.021,0.0,0.974,0.0
+Nganjuk,JAWA TIMUR,10.06,bawah,0.0,0.01,0.0,0.99,0.0
+Madiun,JAWA TIMUR,10.4,bawah,0.0,0.073,0.01,0.901,0.0
+Magetan,JAWA TIMUR,9.14,bawah,0.0,0.016,0.0,0.979,0.0
+Ngawi,JAWA TIMUR,13.62,pdrb_per_kapita,0.052,0.609,0.047,0.214,0.062
+Bojonegoro,JAWA TIMUR,11.49,bawah,0.0,0.0,0.042,0.958,0.0
+Tuban,JAWA TIMUR,14.13,bawah,0.0,0.0,0.12,0.87,0.0
+Lamongan,JAWA TIMUR,12.03,bawah,0.0,0.135,0.073,0.776,0.0
+Gresik,JAWA TIMUR,9.95,bawah,0.0,0.0,0.0,1.0,0.0
+Bangkalan,JAWA TIMUR,18.25,campuran,0.016,0.083,0.875,0.0,0.016
+Sampang,JAWA TIMUR,20.61,campuran,0.01,0.083,0.88,0.0,0.01
+Pamekasan,JAWA TIMUR,12.77,pdrb_per_kapita,0.057,0.714,0.094,0.047,0.068
+Sumenep,JAWA TIMUR,17.02,campuran,0.0,0.005,0.948,0.016,0.0
+Kota Kediri,JAWA TIMUR,6.04,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Blitar,JAWA TIMUR,6.6,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Malang,JAWA TIMUR,3.85,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Probolinggo,JAWA TIMUR,5.69,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Pasuruan,JAWA TIMUR,6.18,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Mojokerto,JAWA TIMUR,5.05,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Madiun,JAWA TIMUR,3.89,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Surabaya,JAWA TIMUR,3.56,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Batu,JAWA TIMUR,2.86,bawah,0.0,0.0,0.0,1.0,0.0
+Pandeglang,BANTEN,8.51,bawah,0.026,0.448,0.099,0.391,0.026
+Lebak,BANTEN,8.03,pdrb_per_kapita,0.036,0.38,0.302,0.24,0.047
+Tangerang,BANTEN,6.42,bawah,0.0,0.0,0.0,1.0,0.0
+Serang,BANTEN,4.48,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Tangerang,BANTEN,5.19,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Cilegon,BANTEN,3.44,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Serang,BANTEN,5.51,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Tangerang Selatan,BANTEN,2.39,bawah,0.0,0.0,0.0,1.0,0.0
+Jembrana,BALI,4.33,bawah,0.0,0.0,0.021,0.974,0.0
+Tabanan,BALI,4.23,bawah,0.0,0.0,0.0,1.0,0.0
+Badung,BALI,1.9,bawah,0.0,0.0,0.0,1.0,0.0
+Gianyar,BALI,3.71,bawah,0.0,0.0,0.0,1.0,0.0
+Klungkung,BALI,5.18,bawah,0.0,0.0,0.021,0.974,0.0
+Bangli,BALI,4.83,bawah,0.0,0.078,0.083,0.771,0.0
+Karangasem,BALI,6.4,bawah,0.0,0.005,0.172,0.802,0.0
+Buleleng,BALI,5.2,bawah,0.0,0.0,0.052,0.938,0.0
+Kota Denpasar,BALI,2.16,bawah,0.0,0.0,0.0,1.0,0.0
+Lombok Barat,NUSA TENGGARA BARAT,11.9,pdrb_per_kapita,0.068,0.75,0.083,0.0,0.083
+Lombok Tengah,NUSA TENGGARA BARAT,10.68,uhh,0.573,0.198,0.188,0.0,0.609
+Lombok Timur,NUSA TENGGARA BARAT,13.53,pdrb_per_kapita,0.161,0.661,0.125,0.0,0.177
+Sumbawa,NUSA TENGGARA BARAT,11.79,pdrb_per_kapita,0.078,0.328,0.349,0.109,0.094
+Dompu,NUSA TENGGARA BARAT,11.15,campuran,0.458,0.104,0.333,0.036,0.474
+Bima,NUSA TENGGARA BARAT,12.59,pdrb_per_kapita,0.281,0.552,0.115,0.0,0.302
+Sumbawa Barat,NUSA TENGGARA BARAT,10.98,bawah,0.0,0.0,0.042,0.953,0.0
+Lombok Utara,NUSA TENGGARA BARAT,20.74,uhh,0.526,0.13,0.286,0.0,0.578
+Kota Mataram,NUSA TENGGARA BARAT,7.15,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Bima,NUSA TENGGARA BARAT,7.33,bawah,0.0,0.0,0.0,1.0,0.0
+Sumba Barat,NUSA TENGGARA TIMUR,26.47,uhh,0.589,0.146,0.219,0.0,0.62
+Sumba Timur,NUSA TENGGARA TIMUR,25.64,uhh,0.74,0.062,0.146,0.01,0.776
+Kupang,NUSA TENGGARA TIMUR,20.32,uhh,0.938,0.01,0.016,0.0,0.974
+Timor Tengah Selatan,NUSA TENGGARA TIMUR,24.5,uhh,0.651,0.115,0.182,0.0,0.703
+Timor Tengah Utara,NUSA TENGGARA TIMUR,20.17,uhh,0.484,0.224,0.25,0.0,0.516
+Belu,NUSA TENGGARA TIMUR,12.79,pdrb_per_kapita,0.026,0.568,0.026,0.359,0.026
+Alor,NUSA TENGGARA TIMUR,18.29,uhh,0.427,0.24,0.297,0.0,0.453
+Lembata,NUSA TENGGARA TIMUR,23.27,pdrb_per_kapita,0.062,0.74,0.135,0.0,0.073
+Flores Timur,NUSA TENGGARA TIMUR,10.88,pdrb_per_kapita,0.021,0.432,0.01,0.516,0.021
+Sikka,NUSA TENGGARA TIMUR,11.25,pdrb_per_kapita,0.052,0.76,0.052,0.047,0.062
+Ende,NUSA TENGGARA TIMUR,21.31,pdrb_per_kapita,0.078,0.766,0.062,0.01,0.094
+Ngada,NUSA TENGGARA TIMUR,11.22,pdrb_per_kapita,0.026,0.635,0.005,0.281,0.026
+Manggarai,NUSA TENGGARA TIMUR,18.1,pdrb_per_kapita,0.068,0.745,0.13,0.0,0.078
+Rote Ndao,NUSA TENGGARA TIMUR,24.37,uhh,0.932,0.01,0.021,0.0,0.969
+Manggarai Barat,NUSA TENGGARA TIMUR,16.09,pdrb_per_kapita,0.062,0.755,0.125,0.0,0.078
+Sumba Tengah,NUSA TENGGARA TIMUR,29.23,uhh,0.891,0.01,0.052,0.0,0.938
+Sumba Barat Daya,NUSA TENGGARA TIMUR,25.66,uhh,0.833,0.01,0.078,0.0,0.911
+Nagekeo,NUSA TENGGARA TIMUR,12.18,pdrb_per_kapita,0.068,0.766,0.099,0.0,0.083
+Manggarai Timur,NUSA TENGGARA TIMUR,23.51,pdrb_per_kapita,0.073,0.771,0.094,0.0,0.083
+Sabu Raijua,NUSA TENGGARA TIMUR,27.18,uhh,0.911,0.01,0.031,0.0,0.958
+Malaka,NUSA TENGGARA TIMUR,13.52,uhh,0.615,0.167,0.172,0.0,0.656
+Kota Kupang,NUSA TENGGARA TIMUR,7.57,bawah,0.0,0.0,0.0,1.0,0.0
+Sambas,KALIMANTAN BARAT,6.37,bawah,0.0,0.0,0.0,1.0,0.0
+Bengkayang,KALIMANTAN BARAT,5.83,bawah,0.0,0.0,0.0,0.995,0.0
+Landak,KALIMANTAN BARAT,8.9,bawah,0.0,0.083,0.01,0.875,0.005
+Mempawah,KALIMANTAN BARAT,4.49,bawah,0.0,0.0,0.0,1.0,0.0
+Sanggau,KALIMANTAN BARAT,4.61,bawah,0.0,0.0,0.0,1.0,0.0
+Ketapang,KALIMANTAN BARAT,8.44,bawah,0.0,0.0,0.0,1.0,0.0
+Sintang,KALIMANTAN BARAT,7.93,bawah,0.0,0.005,0.0,0.99,0.0
+Kapuas Hulu,KALIMANTAN BARAT,6.86,bawah,0.0,0.0,0.0,1.0,0.0
+Sekadau,KALIMANTAN BARAT,5.61,bawah,0.0,0.01,0.021,0.953,0.005
+Melawi,KALIMANTAN BARAT,10.51,pdrb_per_kapita,0.036,0.464,0.057,0.406,0.036
+Kayong Utara,KALIMANTAN BARAT,8.75,campuran,0.0,0.005,0.656,0.328,0.005
+Kubu Raya,KALIMANTAN BARAT,3.99,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Pontianak,KALIMANTAN BARAT,4.0,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Singkawang,KALIMANTAN BARAT,4.28,bawah,0.0,0.0,0.0,1.0,0.0
+Kotawaringin Barat,KALIMANTAN TENGAH,4.27,bawah,0.0,0.0,0.0,1.0,0.0
+Kotawaringin Timur,KALIMANTAN TENGAH,5.83,bawah,0.0,0.0,0.0,1.0,0.0
+Kapuas,KALIMANTAN TENGAH,5.48,bawah,0.0,0.0,0.0,0.995,0.0
+Barito Selatan,KALIMANTAN TENGAH,4.94,bawah,0.0,0.0,0.0,1.0,0.0
+Barito Utara,KALIMANTAN TENGAH,5.52,bawah,0.0,0.0,0.0,1.0,0.0
+Sukamara,KALIMANTAN TENGAH,4.02,bawah,0.0,0.0,0.0,1.0,0.0
+Lamandau,KALIMANTAN TENGAH,3.33,bawah,0.0,0.0,0.0,1.0,0.0
+Seruyan,KALIMANTAN TENGAH,6.72,bawah,0.0,0.0,0.0,1.0,0.0
+Katingan,KALIMANTAN TENGAH,5.3,bawah,0.0,0.0,0.0,1.0,0.0
+Pulang Pisau,KALIMANTAN TENGAH,4.79,bawah,0.0,0.0,0.005,0.995,0.0
+Gunung Mas,KALIMANTAN TENGAH,5.48,bawah,0.0,0.0,0.0,1.0,0.0
+Barito Timur,KALIMANTAN TENGAH,6.1,bawah,0.016,0.0,0.01,0.969,0.016
+Murung Raya,KALIMANTAN TENGAH,6.19,bawah,0.0,0.0,0.0,0.995,0.0
+Kota Palangka Raya,KALIMANTAN TENGAH,3.62,bawah,0.0,0.0,0.0,1.0,0.0
+Tanah Laut,KALIMANTAN SELATAN,3.0,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Baru,KALIMANTAN SELATAN,4.39,bawah,0.0,0.0,0.0,1.0,0.0
+Banjar,KALIMANTAN SELATAN,2.74,bawah,0.0,0.036,0.021,0.911,0.005
+Barito Kuala,KALIMANTAN SELATAN,4.31,bawah,0.005,0.073,0.193,0.677,0.01
+Tapin,KALIMANTAN SELATAN,2.91,bawah,0.0,0.0,0.0,1.0,0.0
+Hulu Sungai Selatan,KALIMANTAN SELATAN,3.12,bawah,0.026,0.042,0.052,0.844,0.036
+Hulu Sungai Tengah,KALIMANTAN SELATAN,5.03,bawah,0.01,0.104,0.073,0.776,0.021
+Hulu Sungai Utara,KALIMANTAN SELATAN,4.81,bawah,0.036,0.292,0.052,0.609,0.036
+Tabalong,KALIMANTAN SELATAN,4.67,bawah,0.0,0.0,0.0,1.0,0.0
+Tanah Bumbu,KALIMANTAN SELATAN,3.13,bawah,0.0,0.0,0.0,1.0,0.0
+Balangan,KALIMANTAN SELATAN,4.64,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Banjarmasin,KALIMANTAN SELATAN,4.52,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Banjar Baru,KALIMANTAN SELATAN,3.44,bawah,0.0,0.0,0.0,1.0,0.0
+Paser,KALIMANTAN TIMUR,8.13,bawah,0.0,0.0,0.0,1.0,0.0
+Kutai Barat,KALIMANTAN TIMUR,8.72,bawah,0.0,0.0,0.0,1.0,0.0
+Kutai Kartanegara,KALIMANTAN TIMUR,6.72,bawah,0.0,0.0,0.0,1.0,0.0
+Kutai Timur,KALIMANTAN TIMUR,8.07,bawah,0.0,0.0,0.0,1.0,0.0
+Berau,KALIMANTAN TIMUR,4.44,bawah,0.0,0.0,0.0,1.0,0.0
+Penajam Paser Utara,KALIMANTAN TIMUR,5.78,bawah,0.0,0.0,0.0,1.0,0.0
+Mahakam Ulu,KALIMANTAN TIMUR,10.09,bawah,0.0,0.0,0.005,0.995,0.0
+Kota Balikpapan,KALIMANTAN TIMUR,1.97,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Samarinda,KALIMANTAN TIMUR,3.45,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Bontang,KALIMANTAN TIMUR,3.21,bawah,0.0,0.0,0.0,1.0,0.0
+Malinau,KALIMANTAN UTARA,5.56,bawah,0.0,0.0,0.005,0.99,0.0
+Bulungan,KALIMANTAN UTARA,7.26,bawah,0.0,0.0,0.0,1.0,0.0
+Tana Tidung,KALIMANTAN UTARA,4.56,bawah,0.0,0.0,0.0,1.0,0.0
+Nunukan,KALIMANTAN UTARA,5.27,bawah,0.01,0.0,0.026,0.953,0.01
+Kota Tarakan,KALIMANTAN UTARA,5.03,bawah,0.0,0.0,0.0,1.0,0.0
+Bolaang Mongondow,SULAWESI UTARA,6.98,bawah,0.068,0.036,0.083,0.781,0.073
+Minahasa,SULAWESI UTARA,5.88,bawah,0.0,0.0,0.0,1.0,0.0
+Kepulauan Sangihe,SULAWESI UTARA,10.91,bawah,0.0,0.021,0.042,0.917,0.0
+Kepulauan Talaud,SULAWESI UTARA,8.34,bawah,0.005,0.099,0.016,0.87,0.005
+Minahasa Selatan,SULAWESI UTARA,8.26,bawah,0.0,0.0,0.0,1.0,0.0
+Minahasa Utara,SULAWESI UTARA,6.05,bawah,0.0,0.0,0.0,1.0,0.0
+Bolaang Mongondow Utara,SULAWESI UTARA,7.15,bawah,0.0,0.031,0.078,0.833,0.005
+Siau Tagulandang Biaro,SULAWESI UTARA,8.32,bawah,0.0,0.0,0.0,0.99,0.0
+Minahasa Tenggara,SULAWESI UTARA,10.31,bawah,0.0,0.0,0.005,0.995,0.0
+Bolaang Mongondow Selatan,SULAWESI UTARA,10.52,uhh,0.969,0.005,0.0,0.01,0.984
+Bolaang Mongondow Timur,SULAWESI UTARA,5.32,bawah,0.0,0.021,0.099,0.839,0.0
+Kota Manado,SULAWESI UTARA,4.99,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Bitung,SULAWESI UTARA,5.81,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Tomohon,SULAWESI UTARA,4.86,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Kotamobagu,SULAWESI UTARA,5.14,bawah,0.0,0.0,0.0,1.0,0.0
+Banggai Kepulauan,SULAWESI TENGAH,11.49,uhh,0.979,0.005,0.0,0.0,0.995
+Banggai,SULAWESI TENGAH,6.23,bawah,0.005,0.0,0.005,0.99,0.005
+Morowali,SULAWESI TENGAH,10.38,uhh,0.927,0.0,0.005,0.057,0.938
+Poso,SULAWESI TENGAH,12.9,campuran,0.057,0.068,0.469,0.323,0.062
+Donggala,SULAWESI TENGAH,14.66,uhh,0.964,0.0,0.016,0.01,0.974
+Toli-Toli,SULAWESI TENGAH,12.2,uhh,0.958,0.005,0.016,0.005,0.974
+Buol,SULAWESI TENGAH,12.48,uhh,0.927,0.0,0.01,0.052,0.938
+Parigi Moutong,SULAWESI TENGAH,13.51,uhh,0.979,0.005,0.0,0.0,0.995
+Tojo Una-Una,SULAWESI TENGAH,14.67,uhh,0.969,0.005,0.01,0.0,0.984
+Sigi,SULAWESI TENGAH,10.47,uhh,0.938,0.005,0.016,0.026,0.953
+Banggai Laut,SULAWESI TENGAH,12.71,uhh,0.958,0.005,0.021,0.0,0.974
+Morowali Utara,SULAWESI TENGAH,10.38,bawah,0.0,0.0,0.005,0.995,0.0
+Kota Palu,SULAWESI TENGAH,5.26,bawah,0.0,0.0,0.0,1.0,0.0
+Kepulauan Selayar,SULAWESI SELATAN,10.61,bawah,0.0,0.0,0.016,0.979,0.0
+Bulukumba,SULAWESI SELATAN,6.06,bawah,0.0,0.01,0.005,0.969,0.0
+Bantaeng,SULAWESI SELATAN,7.68,bawah,0.01,0.0,0.047,0.932,0.01
+Jeneponto,SULAWESI SELATAN,11.42,campuran,0.005,0.161,0.526,0.229,0.01
+Takalar,SULAWESI SELATAN,7.27,bawah,0.0,0.021,0.026,0.948,0.005
+Gowa,SULAWESI SELATAN,6.64,bawah,0.0,0.0,0.0,1.0,0.0
+Sinjai,SULAWESI SELATAN,7.41,bawah,0.0,0.0,0.026,0.964,0.0
+Maros,SULAWESI SELATAN,8.9,bawah,0.0,0.0,0.0,1.0,0.0
+Pangkajene Dan Kepulauan,SULAWESI SELATAN,11.6,bawah,0.0,0.0,0.01,0.99,0.0
+Barru,SULAWESI SELATAN,8.0,bawah,0.005,0.0,0.0,0.995,0.005
+Bone,SULAWESI SELATAN,9.13,bawah,0.0,0.0,0.01,0.979,0.0
+Soppeng,SULAWESI SELATAN,6.65,bawah,0.0,0.0,0.0,1.0,0.0
+Wajo,SULAWESI SELATAN,5.86,bawah,0.0,0.0,0.0,1.0,0.0
+Sidenreng Rappang,SULAWESI SELATAN,4.91,bawah,0.0,0.0,0.0,1.0,0.0
+Pinrang,SULAWESI SELATAN,8.38,bawah,0.0,0.0,0.0,1.0,0.0
+Enrekang,SULAWESI SELATAN,10.73,bawah,0.0,0.021,0.047,0.896,0.0
+Luwu,SULAWESI SELATAN,10.97,bawah,0.0,0.0,0.031,0.969,0.0
+Tana Toraja,SULAWESI SELATAN,10.54,pdrb_per_kapita,0.0,0.151,0.083,0.729,0.005
+Luwu Utara,SULAWESI SELATAN,10.74,bawah,0.0,0.0,0.036,0.958,0.0
+Luwu Timur,SULAWESI SELATAN,5.79,bawah,0.0,0.0,0.0,1.0,0.0
+Toraja Utara,SULAWESI SELATAN,10.05,bawah,0.0,0.016,0.021,0.948,0.0
+Kota Makassar,SULAWESI SELATAN,4.43,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Parepare,SULAWESI SELATAN,4.44,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Palopo,SULAWESI SELATAN,7.18,bawah,0.0,0.0,0.0,1.0,0.0
+Buton,SULAWESI TENGGARA,13.46,uhh,0.979,0.005,0.0,0.0,0.995
+Muna,SULAWESI TENGGARA,12.4,uhh,0.969,0.005,0.005,0.005,0.984
+Konawe,SULAWESI TENGGARA,12.78,bawah,0.016,0.0,0.151,0.818,0.016
+Kolaka,SULAWESI TENGGARA,10.19,bawah,0.0,0.0,0.01,0.984,0.0
+Konawe Selatan,SULAWESI TENGGARA,11.18,uhh,0.682,0.0,0.177,0.125,0.688
+Bombana,SULAWESI TENGGARA,10.14,uhh,0.953,0.0,0.01,0.021,0.969
+Wakatobi,SULAWESI TENGGARA,13.4,uhh,0.964,0.0,0.0,0.021,0.979
+Kolaka Utara,SULAWESI TENGGARA,12.94,uhh,0.938,0.0,0.016,0.036,0.948
+Buton Utara,SULAWESI TENGGARA,13.22,uhh,0.953,0.0,0.01,0.026,0.964
+Konawe Utara,SULAWESI TENGGARA,11.89,uhh,0.922,0.0,0.005,0.057,0.938
+Kolaka Timur,SULAWESI TENGGARA,12.57,campuran,0.026,0.089,0.516,0.266,0.042
+Konawe Kepulauan,SULAWESI TENGGARA,14.42,uhh,0.979,0.005,0.0,0.0,0.995
+Muna Barat,SULAWESI TENGGARA,12.83,uhh,0.969,0.01,0.005,0.0,0.984
+Buton Tengah,SULAWESI TENGGARA,13.4,uhh,0.885,0.036,0.031,0.0,0.932
+Buton Selatan,SULAWESI TENGGARA,13.64,uhh,0.979,0.005,0.0,0.0,0.995
+Kota Kendari,SULAWESI TENGGARA,4.18,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Baubau,SULAWESI TENGGARA,6.83,bawah,0.0,0.0,0.0,1.0,0.0
+Boalemo,GORONTALO,16.37,uhh,0.885,0.005,0.089,0.0,0.906
+Gorontalo,GORONTALO,14.89,uhh,0.979,0.005,0.0,0.0,0.995
+Pohuwato,GORONTALO,15.24,uhh,0.979,0.005,0.0,0.0,0.995
+Bone Bolango,GORONTALO,13.16,uhh,0.974,0.01,0.0,0.0,0.99
+Gorontalo Utara,GORONTALO,15.89,uhh,0.979,0.005,0.0,0.0,0.995
+Kota Gorontalo,GORONTALO,5.31,bawah,0.0,0.0,0.0,1.0,0.0
+Majene,SULAWESI BARAT,12.98,uhh,0.974,0.01,0.0,0.0,0.99
+Polewali Mandar,SULAWESI BARAT,14.02,uhh,0.969,0.01,0.005,0.0,0.984
+Mamasa,SULAWESI BARAT,13.66,pdrb_per_kapita,0.125,0.703,0.109,0.0,0.141
+Mamuju,SULAWESI BARAT,6.99,bawah,0.005,0.0,0.005,0.99,0.005
+Mamuju Utara,SULAWESI BARAT,4.96,uhh,0.573,0.0,0.0,0.427,0.573
+Mamuju Tengah,SULAWESI BARAT,7.22,uhh,0.958,0.0,0.0,0.026,0.974
+Maluku Tenggara Barat,MALUKU,23.38,uhh,0.958,0.01,0.01,0.0,0.979
+Maluku Tenggara,MALUKU,21.16,uhh,0.885,0.01,0.036,0.062,0.891
+Maluku Tengah,MALUKU,16.71,uhh,0.828,0.026,0.099,0.021,0.854
+Buru,MALUKU,15.11,uhh,0.891,0.021,0.052,0.0,0.927
+Kepulauan Aru,MALUKU,23.1,uhh,0.469,0.0,0.516,0.0,0.469
+Seram Bagian Barat,MALUKU,21.85,uhh,0.479,0.229,0.245,0.0,0.516
+Seram Bagian Timur,MALUKU,20.9,uhh,0.938,0.01,0.016,0.0,0.974
+Maluku Barat Daya,MALUKU,27.65,uhh,0.979,0.005,0.0,0.0,0.995
+Buru Selatan,MALUKU,14.84,uhh,0.901,0.026,0.031,0.0,0.943
+Kota Ambon,MALUKU,4.34,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Tual,MALUKU,19.39,uhh,0.495,0.073,0.172,0.255,0.5
+Halmahera Barat,MALUKU UTARA,7.9,uhh,0.526,0.135,0.208,0.099,0.552
+Halmahera Tengah,MALUKU UTARA,9.16,uhh,0.724,0.0,0.005,0.271,0.724
+Kepulauan Sula,MALUKU UTARA,7.65,uhh,0.979,0.005,0.0,0.0,0.995
+Halmahera Selatan,MALUKU UTARA,4.81,uhh,0.479,0.0,0.005,0.516,0.479
+Halmahera Utara,MALUKU UTARA,4.35,bawah,0.104,0.057,0.078,0.745,0.104
+Halmahera Timur,MALUKU UTARA,10.54,bawah,0.146,0.0,0.026,0.828,0.146
+Pulau Morotai,MALUKU UTARA,4.49,campuran,0.484,0.083,0.115,0.292,0.51
+Pulau Taliabu,MALUKU UTARA,6.63,uhh,0.969,0.005,0.0,0.01,0.984
+Kota Ternate,MALUKU UTARA,3.34,bawah,0.0,0.0,0.0,1.0,0.0
+Kota Tidore Kepulauan,MALUKU UTARA,6.54,bawah,0.005,0.021,0.01,0.964,0.005
+Fakfak,PAPUA BARAT,19.86,uhh,0.797,0.0,0.073,0.13,0.797
+Kaimana,PAPUA BARAT,13.83,uhh,0.979,0.005,0.0,0.0,0.995
+Teluk Wondama,PAPUA BARAT,27.57,uhh,0.964,0.005,0.021,0.0,0.974
+Teluk Bintuni,PAPUA BARAT,25.34,uhh,0.979,0.005,0.0,0.0,0.995
+Manokwari,PAPUA BARAT,17.38,bawah,0.021,0.0,0.083,0.896,0.021
+Manokwari Selatan,PAPUA BARAT,26.52,uhh,0.938,0.01,0.016,0.0,0.974
+Pegunungan Arfak,PAPUA BARAT,30.88,uhh,0.729,0.005,0.115,0.0,0.875
+Raja Ampat,PAPUA BARAT DAYA,16.57,uhh,0.979,0.005,0.0,0.0,0.995
+Sorong,PAPUA BARAT DAYA,25.1,uhh,0.974,0.005,0.0,0.005,0.99
+Sorong Selatan,PAPUA BARAT DAYA,17.66,uhh,0.974,0.005,0.01,0.0,0.984
+Maybrat,PAPUA BARAT DAYA,29.0,uhh,0.917,0.01,0.036,0.0,0.953
+Tambrauw,PAPUA BARAT DAYA,28.94,uhh,0.719,0.005,0.125,0.0,0.865
+Kota Sorong,PAPUA BARAT DAYA,13.55,bawah,0.0,0.0,0.0,1.0,0.0
+Jayapura,PAPUA,13.03,uhh,0.812,0.0,0.01,0.172,0.818
+Kepulauan Yapen,PAPUA,28.0,uhh,0.917,0.005,0.026,0.042,0.927
+Biak Numfor,PAPUA,25.73,uhh,0.917,0.005,0.005,0.068,0.922
+Sarmi,PAPUA,15.17,uhh,0.979,0.005,0.0,0.0,0.995
+Keerom,PAPUA,17.76,uhh,0.979,0.005,0.0,0.0,0.995
+Waropen,PAPUA,32.6,uhh,0.979,0.005,0.0,0.0,0.995
+Supiori,PAPUA,42.56,uhh,0.974,0.005,0.005,0.0,0.99
+Mamberamo Raya,PAPUA,35.09,uhh,0.719,0.005,0.24,0.0,0.755
+Kota Jayapura,PAPUA,12.03,bawah,0.016,0.0,0.0,0.984,0.016
+Merauke,PAPUA SELATAN,11.31,uhh,0.641,0.0,0.026,0.333,0.641
+Boven Digoel,PAPUA SELATAN,21.96,uhh,0.979,0.005,0.0,0.0,0.995
+Mappi,PAPUA SELATAN,28.46,uhh,0.76,0.005,0.224,0.0,0.771
+Asmat,PAPUA SELATAN,28.47,uhh,0.719,0.005,0.042,0.0,0.938
+Mimika,PAPUA TENGAH,13.7,bawah,0.005,0.0,0.021,0.974,0.005
+Dogiyai,PAPUA TENGAH,29.34,uhh,0.729,0.005,0.005,0.0,0.974
+Deiyai,PAPUA TENGAH,37.29,uhh,0.729,0.005,0.005,0.0,0.974
+Nabire,PAPUA TENGAH,22.65,uhh,0.979,0.005,0.0,0.0,0.995
+Paniai,PAPUA TENGAH,36.31,uhh,0.729,0.005,0.01,0.0,0.969
+Intan Jaya,PAPUA TENGAH,39.21,uhh,0.729,0.005,0.005,0.0,0.974
+Puncak,PAPUA TENGAH,36.94,uhh,0.729,0.005,0.005,0.0,0.974
+Puncak Jaya,PAPUA TENGAH,35.46,uhh,0.729,0.005,0.005,0.0,0.974
+Nduga,PAPUA PEGUNUNGAN,32.89,uhh,0.729,0.005,0.005,0.0,0.974
+Jayawijaya,PAPUA PEGUNUNGAN,29.08,uhh,0.693,0.005,0.104,0.0,0.875
+Lanny Jaya,PAPUA PEGUNUNGAN,31.59,uhh,0.729,0.005,0.005,0.0,0.974
+Tolikara,PAPUA PEGUNUNGAN,28.75,uhh,0.729,0.005,0.005,0.0,0.974
+Mamberamo Tengah,PAPUA PEGUNUNGAN,32.2,uhh,0.724,0.005,0.021,0.0,0.958
+Yalimo,PAPUA PEGUNUNGAN,27.35,uhh,0.729,0.005,0.005,0.0,0.974
+Yahukimo,PAPUA PEGUNUNGAN,30.61,uhh,0.729,0.005,0.005,0.0,0.974
+Pegunungan Bintang,PAPUA PEGUNUNGAN,25.87,uhh,0.724,0.005,0.031,0.0,0.948

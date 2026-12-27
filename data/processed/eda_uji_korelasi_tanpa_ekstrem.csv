@@ -1,0 +1,8 @@
+fitur,pearson_semua,pearson_tanpa_ekstrem,spearman_semua,spearman_tanpa_ekstrem,turun_pearson,turun_spearman,pearson_lebih_kuat
+rls,-0.53,-0.333,-0.407,-0.33,0.197,0.077,True
+tpt,-0.242,-0.233,-0.305,-0.279,0.009,0.026,False
+pdrb_per_kapita,-0.497,-0.399,-0.547,-0.49,0.098,0.057,False
+pangsa_sektor_primer,0.131,0.311,0.278,0.353,-0.18,-0.075,False
+sanitasi_layak,-0.582,-0.295,-0.412,-0.328,0.287,0.084,True
+air_minum_layak,-0.386,-0.11,-0.282,-0.192,0.276,0.09,True
+uhh,-0.724,-0.547,-0.574,-0.488,0.177,0.086,True

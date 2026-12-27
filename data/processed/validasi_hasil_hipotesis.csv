@@ -1,0 +1,6 @@
+kode,bukti,didukung,hipotesis
+H1,"OR 1.97 [0.62, 6.29], p LR 0.2426, p permutasi 0.1887",False,"Di antara kabupaten tertipologi, tipe kesehatan lebih sering berstatus daerah tertinggal daripada tipe ekonomi setelah P0 dikontrol"
+H2,"OR per 0,1 1.09 [0.97, 1.23], p LR 0.1534",False,Porsi UHH dalam komposisi pendorong naik berasosiasi positif dengan status daerah tertinggal setelah P0 dikontrol
+H3,rho negatif di 6 dari 6 kawasan,True,Hubungan UHH dengan P0 tetap negatif di dalam kawasan
+H4,"selisih RMSE +0.404, p terkoreksi 0.0344",True,Membuang UHH memperburuk model walaupun kawasan tetap ada
+H5,porsi interaksi kawasan 5.7%,True,"Kontribusi UHH terutama berupa efek utama, bukan interaksi dengan kawasan"

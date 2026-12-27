@@ -1,0 +1,7 @@
+varian,n_klaster,proporsi_noise,dbcv,ukuran_klaster,ari_dengan_utama
+"Euclidean, minPts 10",2,0.114,0.319,"[110, 45]",0.904
+"Euclidean, minPts 12",2,0.149,0.31,"[108, 41]",0.932
+"Euclidean, minPts 14",2,0.171,0.303,"[108, 37]",1.0
+"Euclidean, minPts 16",2,0.137,0.313,"[109, 42]",0.942
+"Euclidean, minPts 20",2,0.24,0.386,"[98, 35]",0.809
+"Hellinger, minPts 14",2,0.103,0.303,"[110, 47]",0.848

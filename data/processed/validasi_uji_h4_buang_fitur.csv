@@ -1,0 +1,6 @@
+varian,rmse_rata,rmse_sd,selisih_vs_penuh,lebih_buruk_di_lipatan,p_terkoreksi
+penuh,4.151919,1.063053,0.0,0,
+tanpa UHH,4.556234,1.273377,0.404315,13,0.034442
+UHH dalam kawasan,4.408772,1.296605,0.256853,12,0.125837
+tanpa kawasan,4.220969,0.99167,0.06905,9,0.685536
+tanpa UHH dan kawasan,5.040256,1.390748,0.888337,14,0.054317
